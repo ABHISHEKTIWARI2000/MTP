@@ -1,0 +1,118 @@
+(* Types and channels *)
+
+(* Secure channel - private prevents attackers from accessing *)
+free c: channel .
+
+free SecretZ_a, Secretk_a, SecretZ_b, Secretk_b: bitstring [private].
+
+
+(* SharedEncrypt(msg, key): Authenticated encryption of 'msg' using symmetric key 'key' *)
+fun SharedEncrypt(bitstring, bitstring):bitstring.
+
+(* SharedDecrypt(ciphertext, key): Decrypt 'ciphertext' using symmetric key 'key' *)
+fun SharedDecrypt(bitstring, bitstring):bitstring
+reduc
+   forall key:bitstring, message:bitstring;
+      SharedDecrypt(SharedEncrypt(message, key), key) = message.
+
+(* Cryptographic primitives *)
+fun hash(bitstring): bitstring. (* Hash function *)
+fun XOR(bitstring, bitstring): bitstring. (* XOR operation *)
+reduc forall m: bitstring, n: bitstring; xorRev(XOR(m,n),m)=n.
+
+
+
+(* Accumulator*)
+fun acc(bitstring, bitstring):bitstring.
+fun accDel(bitstring, bitstring):bitstring
+reduc forall tag: bitstring, x:bitstring; accDel(acc(tag, x), x)=tag.
+
+(* Concatenate two parameters *)
+fun concat(bitstring, bitstring): bitstring.
+reduc forall m: bitstring, n: bitstring; getfirst(concat(m, n)) = m.
+reduc forall m: bitstring, n: bitstring; getsecond(concat(m, n)) = n.
+
+
+
+(* Private constants *)
+free N: bitstring [private]. (* Shared modulus *)
+
+(* Secrecy queries *)
+query attacker (SecretZ_a).
+query attacker (Secretk_a).
+query attacker (SecretZ_b).
+query attacker (Secretk_b).
+
+(* Events for verification *)
+event AuthRequestbyA(bitstring). (* Node A sends an authentication request *)
+event AuthRequestbyB(bitstring). (* Node B responds to the request *)
+event AuthenticatedA(bitstring). (* Node A sends an authentication request *)
+event AuthenticatedB(bitstring). 
+
+query id:bitstring; event(AuthenticatedA(id)) ==> event(AuthRequestbyA(id)).
+query id:bitstring; event(AuthenticatedB(id)) ==> event(AuthRequestbyB(id)).
+
+
+(* Node A Process *)
+let processNodeA() =
+    new NonceA: bitstring; (* Generate NonceA *)
+    new tA: bitstring; (* Timestamp tA *)
+    new W_a: bitstring;
+    new x_a: bitstring;
+    new IDA: bitstring;
+    new IDB: bitstring;
+    
+    let Z_a = acc(W_a, x_a) in (* Compute ZA = WA^NonceA mod N *)
+    let K_a = hash(concat(concat(concat(Z_a, IDA), IDB), NonceA)) in
+    let M_a = XOR(K_a, Z_a) in (* Compute MA = KA XOR ZA *)
+    let SC_a = concat(concat(M_a, NonceA), IDA) in
+    out(c, SC_a); (* Send MA, NonceA, and IDA to Node B *)
+    event AuthRequestbyA(IDA);
+
+    in(c, (sc_b : bitstring)); (* Receive MB and IDB from Node B *)
+    let MB = getfirst(getfirst(sc_b)) in
+    let NonceB = getsecond(getfirst(sc_b)) in
+    let IDB = getsecond(sc_b) in 
+    let KB_star = xorRev(MB, Z_a) in (* Derive KB* from MB and ZB *)
+    let KA_prime = hash(concat(concat(concat(concat(Z_a, IDB), IDA), NonceB), NonceA)) in
+
+    if KB_star = KA_prime then
+        event AuthenticatedB(IDB);
+        new ACK: bitstring;
+        out(c, ACK); (* Send acknowledgment to Node B *)
+    out(c, SharedEncrypt(SecretZ_a, Z_a));
+    out(c, SharedEncrypt(Secretk_a, K_a)).
+
+
+(* Node B Process *)
+let processNodeB() = 
+    in(c, (sc_a : bitstring));
+    let MA = getfirst(getfirst(sc_a)) in
+    let NonceA = getsecond(getfirst(sc_a)) in
+    let IDA = getsecond(sc_a) in 
+    
+    new NonceB: bitstring; (* Generate NonceB *)
+    new tB: bitstring; (* Timestamp tB *)
+    new w_b: bitstring;
+    new x_b: bitstring;
+    new IDB: bitstring;
+    
+    let Z_b = acc(w_b, x_b) in 
+    let KA_star = xorRev(MA, Z_b) in 
+    let KB = hash(concat(concat(concat(Z_b, IDA), IDB), NonceA)) in
+
+    if KA_star = KB then
+        event AuthenticatedA(IDA);
+        let MB = XOR(KB, Z_b) in 
+        let KB_star = hash(concat(concat(concat(concat(Z_b, IDB), IDA), NonceB),NonceA)) in
+  let sc_b = concat(concat(MB, NonceB), IDB) in
+        out(c, sc_b);
+        event AuthRequestbyB(IDB);
+        
+        in(c, ACK: bitstring); 
+    out(c, SharedEncrypt(SecretZ_b, Z_b));
+    out(c, SharedEncrypt(Secretk_b, KB)).
+
+(* Main Process *)
+process
+    (!processNodeA() | !processNodeB())

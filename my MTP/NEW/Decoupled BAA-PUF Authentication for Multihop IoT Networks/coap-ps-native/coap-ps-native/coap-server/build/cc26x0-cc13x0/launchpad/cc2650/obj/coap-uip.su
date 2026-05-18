@@ -1,0 +1,14 @@
+../../../os/net/app-layer/coap/coap-uip.c:452:1:process_thread_coap_engine	24	static
+../../../os/net/app-layer/coap/coap-uip.c:99:1:coap_endpoint_log	8	static
+../../../os/net/app-layer/coap/coap-uip.c:115:1:coap_endpoint_print	8	static
+../../../os/net/app-layer/coap/coap-uip.c:131:1:coap_endpoint_snprint	24	static
+../../../os/net/app-layer/coap/coap-uip.c:159:1:coap_endpoint_copy	4	static
+../../../os/net/app-layer/coap/coap-uip.c:168:1:coap_endpoint_cmp	16	static
+../../../os/net/app-layer/coap/coap-uip.c:206:1:coap_endpoint_parse	72	static
+../../../os/net/app-layer/coap/coap-uip.c:249:1:coap_endpoint_is_secure	0	static
+../../../os/net/app-layer/coap/coap-uip.c:255:1:coap_endpoint_is_connected	8	static
+../../../os/net/app-layer/coap/coap-uip.c:284:1:coap_endpoint_connect	0	static
+../../../os/net/app-layer/coap/coap-uip.c:359:1:coap_endpoint_disconnect	0	static
+../../../os/net/app-layer/coap/coap-uip.c:367:1:coap_databuf	0	static
+../../../os/net/app-layer/coap/coap-uip.c:373:1:coap_transport_init	0	static
+../../../os/net/app-layer/coap/coap-uip.c:416:1:coap_sendto	24	static

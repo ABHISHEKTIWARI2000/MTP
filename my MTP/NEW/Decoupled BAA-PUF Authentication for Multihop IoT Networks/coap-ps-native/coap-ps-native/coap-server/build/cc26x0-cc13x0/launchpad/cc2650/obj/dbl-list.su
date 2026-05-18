@@ -1,0 +1,10 @@
+../../../os/lib/dbl-list.c:54:1:dbl_list_init	0	static
+../../../os/lib/dbl-list.c:60:1:dbl_list_head	0	static
+../../../os/lib/dbl-list.c:66:1:dbl_list_tail	0	static
+../../../os/lib/dbl-list.c:80:1:dbl_list_remove	0	static
+../../../os/lib/dbl-list.c:111:1:dbl_list_add_head	16	static
+../../../os/lib/dbl-list.c:136:1:dbl_list_add_tail	16	static
+../../../os/lib/dbl-list.c:161:1:dbl_list_add_after	16	static
+../../../os/lib/dbl-list.c:180:1:dbl_list_add_before	16	static
+../../../os/lib/dbl-list.c:204:1:dbl_list_length	0	static
+../../../os/lib/dbl-list.c:221:1:dbl_list_is_empty	0	static

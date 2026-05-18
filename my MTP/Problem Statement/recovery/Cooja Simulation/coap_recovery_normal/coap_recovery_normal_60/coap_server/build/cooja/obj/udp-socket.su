@@ -1,0 +1,8 @@
+../../../os/net/ipv6/udp-socket.c:44:1:init	16	static
+../../../os/net/ipv6/udp-socket.c:54:1:udp_socket_register	64	static
+../../../os/net/ipv6/udp-socket.c:78:1:udp_socket_close	16	static
+../../../os/net/ipv6/udp-socket.c:91:1:udp_socket_bind	16	static
+../../../os/net/ipv6/udp-socket.c:103:1:udp_socket_connect	16	static
+../../../os/net/ipv6/udp-socket.c:119:1:udp_socket_send	48	static
+../../../os/net/ipv6/udp-socket.c:131:1:udp_socket_sendto	48	static
+../../../os/net/ipv6/udp-socket.c:148:1:process_thread_udp_socket_process	96	dynamic,bounded

@@ -1,0 +1,15 @@
+../../../os/net/routing/rpl-lite/rpl.c:57:1:rpl_lollipop_greater_than	16	static
+../../../os/net/routing/rpl-lite/rpl.c:71:1:rpl_get_global_address	48	static
+../../../os/net/routing/rpl-lite/rpl.c:97:1:rpl_link_callback	48	static
+../../../os/net/routing/rpl-lite/rpl.c:121:1:rpl_has_joined	16	static
+../../../os/net/routing/rpl-lite/rpl.c:127:1:rpl_is_reachable	16	static
+../../../os/net/routing/rpl-lite/rpl.c:133:1:set_ip_from_prefix	32	static
+../../../os/net/routing/rpl-lite/rpl.c:141:1:rpl_reset_prefix	80	static
+../../../os/net/routing/rpl-lite/rpl.c:157:1:rpl_set_prefix_from_addr	64	static
+../../../os/net/routing/rpl-lite/rpl.c:185:1:rpl_set_prefix	32	static
+../../../os/net/routing/rpl-lite/rpl.c:195:1:init	16	static
+../../../os/net/routing/rpl-lite/rpl.c:212:1:get_sr_node_ipaddr	16	static
+../../../os/net/routing/rpl-lite/rpl.c:224:1:neighbor_state_changed	16	static
+../../../os/net/routing/rpl-lite/rpl.c:230:1:drop_route	16	static
+../../../os/net/routing/rpl-lite/rpl.c:236:1:rpl_set_leaf_only	16	static
+../../../os/net/routing/rpl-lite/rpl.c:242:1:rpl_get_leaf_only	16	static

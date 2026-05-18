@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_wuc.h:155:13:NOROM_AUXWUCClockEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_wuc.h:182:13:NOROM_AUXWUCClockDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_wuc.h:209:17:NOROM_AUXWUCClockStatus	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_wuc.h:261:13:NOROM_AUXWUCPowerCtrl	0	static

@@ -1,0 +1,2 @@
+../../../os/net/app-layer/coap/coap.h:142:1:coap_is_option	16	static
+../../../os/net/app-layer/coap/coap-block1.c:84:1:coap_block1_handler	96	static

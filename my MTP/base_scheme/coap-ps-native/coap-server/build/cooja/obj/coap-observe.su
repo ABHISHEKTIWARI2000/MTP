@@ -1,0 +1,13 @@
+../../../os/net/app-layer/coap/coap.h:142:1:coap_is_option	16	static
+../../../os/net/app-layer/coap/coap.h:216:1:coap_get_src_endpoint	16	static
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../os/net/app-layer/coap/coap-observe.c:63:1:add_observer	80	static
+../../../os/net/app-layer/coap/coap-observe.c:95:1:coap_remove_observer	32	static
+../../../os/net/app-layer/coap/coap-observe.c:105:1:coap_remove_observer_by_client	48	static
+../../../os/net/app-layer/coap/coap-observe.c:124:1:coap_remove_observer_by_token	64	static
+../../../os/net/app-layer/coap/coap-observe.c:144:1:coap_remove_observer_by_uri	48	static
+../../../os/net/app-layer/coap/coap-observe.c:164:1:coap_remove_observer_by_mid	48	static
+../../../os/net/app-layer/coap/coap-observe.c:184:1:coap_notify_observers	32	static
+../../../os/net/app-layer/coap/coap-observe.c:191:1:coap_notify_observers_sub	624	static
+../../../os/net/app-layer/coap/coap-observe.c:310:1:coap_observe_handler	64	static
+../../../os/net/app-layer/coap/coap-observe.c:359:1:coap_has_observers	48	static

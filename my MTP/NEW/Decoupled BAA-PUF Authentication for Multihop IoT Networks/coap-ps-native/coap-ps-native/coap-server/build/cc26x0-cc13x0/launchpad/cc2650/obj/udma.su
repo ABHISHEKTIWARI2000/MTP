@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:706:13:NOROM_uDMAChannelAttributeEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:730:13:NOROM_uDMAChannelAttributeDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:754:17:NOROM_uDMAChannelAttributeGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:799:13:NOROM_uDMAChannelControlSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:863:13:NOROM_uDMAChannelTransferSet	28	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:896:13:NOROM_uDMAChannelScatterGatherSet	12	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:920:17:NOROM_uDMAChannelSizeGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/udma.h:946:17:NOROM_uDMAChannelModeGet	0	static

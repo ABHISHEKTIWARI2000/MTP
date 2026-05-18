@@ -1,0 +1,4 @@
+../../../os/lib/ringbuf.c:44:1:ringbuf_put	16	static
+../../../os/lib/ringbuf.c:71:1:ringbuf_get	16	static
+../../../os/lib/ringbuf.c:104:1:ringbuf_size	16	static
+../../../os/lib/ringbuf.c:110:1:ringbuf_elements	16	static

@@ -1,0 +1,54 @@
+
+free xi:bitstring [private].
+(* Cryptographic primitives *)
+fun exp(bitstring, bitstring): bitstring. (* Modular exponentiation *)
+fun mod(bitstring, bitstring): bitstring. (* Modulo operation *)
+
+(* Constants *)
+const p: bitstring.
+const q: bitstring.
+const A: bitstring. (* Seed value *)
+
+(* Computed values *)
+fun compute_N(bitstring, bitstring): bitstring
+reduc forall p: bitstring, q: bitstring; compute_N(p, q) = mod(exp(p, q), A).
+
+(* Channels *)
+free secure_channel: channel [private]. (* Secure channel for communication *)
+
+(* Events *)
+event begin_registration(bitstring). (* Node begins registration with secret xi *)
+event end_registration(bitstring).   (* Node successfully registered *)
+
+(* Queries *)
+query attacker(xi). (* Ensure that node secrets are not leaked *)
+query x: bitstring; inj-event(end_registration(x)) ==> inj-event(begin_registration(x)).
+
+(* Central Authority Process *)
+let central_authority() =
+    new p: bitstring;
+    new q: bitstring;
+    let N = compute_N(p, q) in
+    out(secure_channel, N); (* Send N to all nodes *)
+    in(secure_channel, xi: bitstring); (* Receive xi from a node *)
+    let Z = exp(A, xi) in
+    let wi = exp(A, xi) in
+    out(secure_channel, wi); (* Send witness wi to node *)
+    in(secure_channel, Zi: bitstring); (* Receive Zi from node *)
+    if Zi = Z then
+        event end_registration(xi)
+    else
+        0.
+
+(* Node Process *)
+let node() =
+    new xi: bitstring; (* Generate secret xi *)
+    event begin_registration(xi);
+    out(secure_channel, xi); (* Send xi to CA *)
+    in(secure_channel, wi: bitstring); (* Receive witness wi from CA *)
+    let Zi = exp(wi, xi) in
+    out(secure_channel, Zi). (* Send calculated Zi back to CA *)
+
+(* Main Process *)
+process
+    (!central_authority()) | (!node())

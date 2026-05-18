@@ -1,0 +1,1981 @@
+00:00.236	ID:2	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.236	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.236	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.236	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.236	ID:2	[INFO: Main      ] Node ID: 2
+00:00.236	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.236	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.236	ID:2	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.236	ID:2	[INFO: coap-uip  ] Listening on port 5683
+00:00.236	ID:2	[INFO: Client-Node] === CLIENT NODE 2 STARTING === Secret X=151
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.236	ID:2	[INFO: Client-Node] Node 2: CoAP resources activated.
+00:00.348	ID:4	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.348	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.348	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.348	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.348	ID:4	[INFO: Main      ] Node ID: 4
+00:00.348	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.348	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.348	ID:4	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.348	ID:4	[INFO: coap-uip  ] Listening on port 5683
+00:00.348	ID:4	[INFO: Client-Node] === CLIENT NODE 4 STARTING === Secret X=26
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.348	ID:4	[INFO: Client-Node] Node 4: CoAP resources activated.
+00:00.382	ID:1	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.382	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:1	[INFO: Main      ] Node ID: 1
+00:00.382	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.382	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.382	ID:1	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.382	ID:1	[INFO: coap-uip  ] Listening on port 5683
+00:00.382	ID:1	[INFO: CA-Node   ] === CENTRAL AUTHORITY (CA) STARTING ===
+00:00.382	ID:1	[INFO: CA-Node   ] RSA Parameters: N=187, A=3
+00:00.382	ID:1	[INFO: CA-Node   ] Maximum nodes supported: 4
+00:00.382	ID:1	[INFO: CA-Node   ] Waiting for nodes to register...
+00:00.382	ID:1	[INFO: CA-Node   ] CA: RPL DAG Root IP: fd00::201:1:1:1
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: auth/register
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: auth/verify
+00:00.382	ID:1	[INFO: CA-Node   ] CA: Authentication services activated:
+00:00.382	ID:1	[INFO: CA-Node   ]   - Registration: coap://[CA_IP]/auth/register
+00:00.382	ID:1	[INFO: CA-Node   ]   - Verification: coap://[CA_IP]/auth/verify
+00:00.382	ID:1	[INFO: CA-Node   ] CA: Ready to accept node registrations!
+00:00.715	ID:5	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.715	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.715	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.715	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.715	ID:5	[INFO: Main      ] Node ID: 5
+00:00.715	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.715	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.715	ID:5	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.715	ID:5	[INFO: coap-uip  ] Listening on port 5683
+00:00.715	ID:5	[INFO: Client-Node] === CLIENT NODE 5 STARTING === Secret X=162
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.715	ID:5	[INFO: Client-Node] Node 5: CoAP resources activated.
+00:00.899	ID:3	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.899	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:3	[INFO: Main      ] Node ID: 3
+00:00.899	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.899	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.899	ID:3	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.899	ID:3	[INFO: coap-uip  ] Listening on port 5683
+00:00.899	ID:3	[INFO: Client-Node] === CLIENT NODE 3 STARTING === Secret X=134
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.899	ID:3	[INFO: Client-Node] Node 3: CoAP resources activated.
+00:04.988	ID:2	[INFO: Client-Node] Node 2: Still discovering CA...
+00:04.988	ID:2	[INFO: Client-Node] Node 2 IP: fd00::202:2:2:2
+00:05.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:05.246	ID:4	[INFO: Client-Node] Node 4 IP: (no global addr) - Not in RPL DAG yet
+00:06.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:06.542	ID:3	[INFO: Client-Node] Node 3 IP: (no global addr) - Not in RPL DAG yet
+00:07.464	ID:5	[INFO: Client-Node] Node 5: Still discovering CA...
+00:07.464	ID:5	[INFO: Client-Node] Node 5 IP: fd00::205:5:5:5
+00:14.988	ID:2	[INFO: Client-Node] Node 2: Discovered CA at: fd00::201:1:1:1
+00:15.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:15.246	ID:4	[INFO: Client-Node] Node 4 IP: (no global addr) - Not in RPL DAG yet
+00:15.488	ID:2	[INFO: Client-Node] Node 2: Sending registration (X=151) to CA...
+00:15.489	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:15.525	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:15.525	ID:1	[INFO: coap-uip  ]   Length: 25
+00:15.525	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:15.525	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::202:2:2:2
+00:15.525	ID:1	[INFO: CA-Node   ] CA: Node 2 wants to register with secret X = 151
+00:15.525	ID:1	[INFO: CA-Node   ] CA: Node 2 registered successfully (1/4)
+00:15.525	ID:1	[INFO: CA-Node   ] CA: Waiting for 3 more nodes to register...
+00:15.526	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 31 bytes
+00:15.555	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:15.555	ID:2	[INFO: coap-uip  ]   Length: 31
+00:15.555	ID:2	[INFO: Client-Node] Node 2: CA Registration response code 68
+00:15.555	ID:2	[INFO: Client-Node] Node 2: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:16.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:16.542	ID:3	[INFO: Client-Node] Node 3 IP: (no global addr) - Not in RPL DAG yet
+00:17.464	ID:5	[INFO: Client-Node] Node 5: Discovered CA at: fd00::201:1:1:1
+00:17.964	ID:5	[INFO: Client-Node] Node 5: Sending registration (X=162) to CA...
+00:17.965	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:17.978	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:17.978	ID:1	[INFO: coap-uip  ]   Length: 25
+00:17.978	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:17.978	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::205:5:5:5
+00:17.978	ID:1	[INFO: CA-Node   ] CA: Node 5 wants to register with secret X = 162
+00:17.978	ID:1	[INFO: CA-Node   ] CA: Node 5 registered successfully (2/4)
+00:17.978	ID:1	[INFO: CA-Node   ] CA: Waiting for 2 more nodes to register...
+00:17.979	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 31 bytes
+00:18.001	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:18.001	ID:5	[INFO: coap-uip  ]   Length: 31
+00:18.001	ID:5	[INFO: Client-Node] Node 5: CA Registration response code 68
+00:18.001	ID:5	[INFO: Client-Node] Node 5: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:20.555	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:23.001	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:25.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:25.246	ID:4	[INFO: Client-Node] Node 4 IP: fd00::204:4:4:4
+00:25.555	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:26.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:26.542	ID:3	[INFO: Client-Node] Node 3 IP: fd00::203:3:3:3
+00:28.001	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=0, Registered=2/4, Verified=0/4
+00:30.382	ID:1	[INFO: CA-Node   ] CA: Waiting for 2 more nodes to register
+00:30.555	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:33.001	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:35.246	ID:4	[INFO: Client-Node] Node 4: Discovered CA at: fd00::201:1:1:1
+00:35.555	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:35.746	ID:4	[INFO: Client-Node] Node 4: Sending registration (X=26) to CA...
+00:35.747	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:35.834	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:35.834	ID:1	[INFO: coap-uip  ]   Length: 25
+00:35.834	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:35.834	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::204:4:4:4
+00:35.834	ID:1	[INFO: CA-Node   ] CA: Node 4 wants to register with secret X = 26
+00:35.834	ID:1	[INFO: CA-Node   ] CA: Node 4 registered successfully (3/4)
+00:35.834	ID:1	[INFO: CA-Node   ] CA: Waiting for 1 more nodes to register...
+00:35.835	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 31 bytes
+00:35.905	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:35.905	ID:4	[INFO: coap-uip  ]   Length: 31
+00:35.905	ID:4	[INFO: Client-Node] Node 4: CA Registration response code 68
+00:35.905	ID:4	[INFO: Client-Node] Node 4: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:36.542	ID:3	[INFO: Client-Node] Node 3: Discovered CA at: fd00::201:1:1:1
+00:37.042	ID:3	[INFO: Client-Node] Node 3: Sending registration (X=134) to CA...
+00:37.043	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:37.108	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:37.108	ID:1	[INFO: coap-uip  ]   Length: 25
+00:37.108	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:37.108	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::203:3:3:3
+00:37.108	ID:1	[INFO: CA-Node   ] CA: Node 3 wants to register with secret X = 134
+00:37.108	ID:1	[INFO: CA-Node   ] CA: Node 3 registered successfully (4/4)
+00:37.108	ID:1	[INFO: CA-Node   ] CA: All 4 nodes registered! Ready to compute witnesses...
+00:37.109	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 31 bytes
+00:37.109	ID:1	[INFO: CA-Node   ] CA: All secrets received, computing witnesses...
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computing witnesses for all 4 nodes (using PHI_N = 160)...
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Node 2 secret: X_1 = 151
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Node 5 secret: X_2 = 162
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Node 4 secret: X_3 = 26
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Node 3 secret: X_4 = 134
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Product of all secrets (exponent for Z_common) = 8 (mod 160)
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computed Z_common = A^(8) mod 187 = 16
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computed W_1 = A^(88) mod 187 = 16 for node 2
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computed W_2 = A^(4) mod 187 = 81 for node 5
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computed W_3 = A^(148) mod 187 = 115 for node 4
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Computed W_4 = A^(12) mod 187 = 174 for node 3
+00:37.109	ID:1	[INFO: CA-Node   ] CA: All witnesses computed successfully!
+00:37.109	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 2 (1/4)...
+00:37.109	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_1 = 16 to node 2 at fd00::202:2:2:2
+00:37.110	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 37 bytes
+00:37.150	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.150	ID:2	[INFO: coap-uip  ]   Length: 37
+00:37.150	ID:2	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+00:37.150	ID:2	[INFO: Client-Node] Node 2: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+00:37.150	ID:2	[INFO: Client-Node] Node 2: Parsed witness: node_id=2, W=16, N=187
+00:37.150	ID:2	[INFO: Client-Node] Node 2: Witness W=16 accepted. Computed my Z = 16
+00:37.151	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+00:37.169	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.169	ID:3	[INFO: coap-uip  ]   Length: 31
+00:37.169	ID:3	[INFO: Client-Node] Node 3: CA Registration response code 68
+00:37.169	ID:3	[INFO: Client-Node] Node 3: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:37.179	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:37.179	ID:1	[INFO: coap-uip  ]   Length: 15
+00:37.179	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+00:37.179	ID:1	[INFO: CA-Node   ] CA: Node 2 acknowledged: WITNESS_OK
+00:37.179	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 2
+00:37.179	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 5 (2/4)...
+00:37.179	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_2 = 81 to node 5 at fd00::205:5:5:5
+00:37.180	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 37 bytes
+00:37.196	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.196	ID:5	[INFO: coap-uip  ]   Length: 37
+00:37.196	ID:5	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+00:37.196	ID:5	[INFO: Client-Node] Node 5: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+00:37.196	ID:5	[INFO: Client-Node] Node 5: Parsed witness: node_id=5, W=81, N=187
+00:37.196	ID:5	[INFO: Client-Node] Node 5: Witness W=81 accepted. Computed my Z = 16
+00:37.197	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+00:37.225	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:37.225	ID:1	[INFO: coap-uip  ]   Length: 15
+00:37.225	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+00:37.225	ID:1	[INFO: CA-Node   ] CA: Node 5 acknowledged: WITNESS_OK
+00:37.225	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 5
+00:37.225	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 4 (3/4)...
+00:37.225	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_3 = 115 to node 4 at fd00::204:4:4:4
+00:37.226	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 37 bytes
+00:37.283	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.283	ID:4	[INFO: coap-uip  ]   Length: 37
+00:37.283	ID:4	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+00:37.283	ID:4	[INFO: Client-Node] Node 4: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+00:37.283	ID:4	[INFO: Client-Node] Node 4: Parsed witness: node_id=4, W=115, N=187
+00:37.283	ID:4	[INFO: Client-Node] Node 4: Witness W=115 accepted. Computed my Z = 16
+00:37.284	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+00:37.346	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:37.346	ID:1	[INFO: coap-uip  ]   Length: 15
+00:37.346	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+00:37.346	ID:1	[INFO: CA-Node   ] CA: Node 4 acknowledged: WITNESS_OK
+00:37.346	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 4
+00:37.346	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 3 (4/4)...
+00:37.346	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_4 = 174 to node 3 at fd00::203:3:3:3
+00:37.347	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 37 bytes
+00:37.410	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.410	ID:3	[INFO: coap-uip  ]   Length: 37
+00:37.410	ID:3	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+00:37.410	ID:3	[INFO: Client-Node] Node 3: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+00:37.410	ID:3	[INFO: Client-Node] Node 3: Parsed witness: node_id=3, W=174, N=187
+00:37.410	ID:3	[INFO: Client-Node] Node 3: Witness W=174 accepted. Computed my Z = 16
+00:37.411	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+00:37.459	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:37.459	ID:1	[INFO: coap-uip  ]   Length: 15
+00:37.459	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+00:37.459	ID:1	[INFO: CA-Node   ] CA: Node 3 acknowledged: WITNESS_OK
+00:37.459	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 3
+00:37.459	ID:1	[INFO: CA-Node   ] CA: All witnesses sent! Waiting for verification requests...
+00:38.001	ID:5	[INFO: Client-Node] Node 5: Witness received, proceeding to CA verification...
+00:38.501	ID:5	[INFO: Client-Node] Node 5: Sending verification (my_Z=16) to CA...
+00:38.502	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+00:38.542	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:38.542	ID:1	[INFO: coap-uip  ]   Length: 23
+00:38.542	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+00:38.542	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::205:5:5:5
+00:38.542	ID:1	[INFO: CA-Node   ] CA: Node 5 sent Z = 16 for verification
+00:38.542	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 16
+00:38.542	ID:1	[INFO: CA-Node   ] CA: Node 5 VERIFICATION SUCCESS (1/4 verified)
+00:38.543	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 13 bytes
+00:38.572	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:38.572	ID:5	[INFO: coap-uip  ]   Length: 13
+00:38.572	ID:5	[INFO: Client-Node] Node 5: CA Verification response code 68
+00:38.572	ID:5	[INFO: Client-Node] Node 5: CA Verification SUCCESSFUL! Result: VERIFIED
+00:38.572	ID:5	[INFO: Client-Node] Node 5: ========== REGISTRATION PHASE COMPLETE ==========
+00:40.555	ID:2	[INFO: Client-Node] Node 2: Witness received, proceeding to CA verification...
+00:40.905	ID:4	[INFO: Client-Node] Node 4: Witness received, proceeding to CA verification...
+00:41.055	ID:2	[INFO: Client-Node] Node 2: Sending verification (my_Z=16) to CA...
+00:41.056	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+00:41.088	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:41.088	ID:1	[INFO: coap-uip  ]   Length: 23
+00:41.088	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+00:41.088	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::202:2:2:2
+00:41.088	ID:1	[INFO: CA-Node   ] CA: Node 2 sent Z = 16 for verification
+00:41.088	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 16
+00:41.088	ID:1	[INFO: CA-Node   ] CA: Node 2 VERIFICATION SUCCESS (2/4 verified)
+00:41.089	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 13 bytes
+00:41.109	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:41.109	ID:2	[INFO: coap-uip  ]   Length: 13
+00:41.109	ID:2	[INFO: Client-Node] Node 2: CA Verification response code 68
+00:41.109	ID:2	[INFO: Client-Node] Node 2: CA Verification SUCCESSFUL! Result: VERIFIED
+00:41.109	ID:2	[INFO: Client-Node] Node 2: ========== REGISTRATION PHASE COMPLETE ==========
+00:41.405	ID:4	[INFO: Client-Node] Node 4: Sending verification (my_Z=16) to CA...
+00:41.406	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+00:41.462	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:41.462	ID:1	[INFO: coap-uip  ]   Length: 23
+00:41.462	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+00:41.462	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::204:4:4:4
+00:41.462	ID:1	[INFO: CA-Node   ] CA: Node 4 sent Z = 16 for verification
+00:41.462	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 16
+00:41.462	ID:1	[INFO: CA-Node   ] CA: Node 4 VERIFICATION SUCCESS (3/4 verified)
+00:41.463	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 13 bytes
+00:41.516	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:41.516	ID:4	[INFO: coap-uip  ]   Length: 13
+00:41.516	ID:4	[INFO: Client-Node] Node 4: CA Verification response code 68
+00:41.516	ID:4	[INFO: Client-Node] Node 4: CA Verification SUCCESSFUL! Result: VERIFIED
+00:41.516	ID:4	[INFO: Client-Node] Node 4: ========== REGISTRATION PHASE COMPLETE ==========
+00:42.137	ID:5	[INFO: Client-Node] Node 5: Registration complete. Moving to Mutual Auth Idle.
+00:42.169	ID:3	[INFO: Client-Node] Node 3: Witness received, proceeding to CA verification...
+00:42.669	ID:3	[INFO: Client-Node] Node 3: Sending verification (my_Z=16) to CA...
+00:42.670	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+00:42.715	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:42.715	ID:1	[INFO: coap-uip  ]   Length: 23
+00:42.715	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+00:42.715	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::203:3:3:3
+00:42.715	ID:1	[INFO: CA-Node   ] CA: Node 3 sent Z = 16 for verification
+00:42.715	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 16
+00:42.715	ID:1	[INFO: CA-Node   ] CA: Node 3 VERIFICATION SUCCESS (4/4 verified)
+00:42.715	ID:1	[INFO: CA-Node   ] CA: ALL NODES SUCCESSFULLY REGISTERED AND VERIFIED!
+00:42.715	ID:1	[INFO: CA-Node   ] CA: ========== REGISTRATION PHASE COMPLETE ==========
+00:42.716	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 13 bytes
+00:42.766	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:42.766	ID:3	[INFO: coap-uip  ]   Length: 13
+00:42.766	ID:3	[INFO: Client-Node] Node 3: CA Verification response code 68
+00:42.766	ID:3	[INFO: Client-Node] Node 3: CA Verification SUCCESSFUL! Result: VERIFIED
+00:42.766	ID:3	[INFO: Client-Node] Node 3: ========== REGISTRATION PHASE COMPLETE ==========
+00:42.892	ID:5	[INFO: Client-Node] Node 5 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+00:43.811	ID:2	[INFO: Client-Node] Node 2: Registration complete. Moving to Mutual Auth Idle.
+00:44.575	ID:4	[INFO: Client-Node] Node 4: Registration complete. Moving to Mutual Auth Idle.
+00:44.894	ID:2	[INFO: Client-Node] Node 2 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+00:45.172	ID:3	[INFO: Client-Node] Node 3: Registration complete. Moving to Mutual Auth Idle.
+00:45.528	ID:4	[INFO: Client-Node] Node 4 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+00:45.568	ID:2	[INFO: Client-Node] Node 2 (Initiator): Attempting to discover/select peer.
+00:45.568	ID:2	[INFO: Client-Node] Node 2: Selected peer Node 3 for mutual auth at fd00::203:3:3:3
+00:45.568	ID:2	[INFO: Client-Node] Node 2: Peer Node 3 selected. Will initiate M1.
+00:45.944	ID:4	[INFO: Client-Node] Node 4 (Initiator): Attempting to discover/select peer.
+00:45.944	ID:4	[INFO: Client-Node] Node 4: Selected peer Node 5 for mutual auth at fd00::205:5:5:5
+00:45.944	ID:4	[INFO: Client-Node] Node 4: Peer Node 5 selected. Will initiate M1.
+00:46.068	ID:2	[INFO: Client-Node] Node 2 (Initiator): Sending M1 to Node 3 (Attempt 1/1)
+00:46.068	ID:2	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 2, Peer 3)
+00:46.068	ID:2	[INFO: Client-Node] Node 2: Nonce_A(rand=11903, ts=45) for M1 to Node 3
+00:46.069	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 64 bytes
+00:46.163	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:46.163	ID:3	[INFO: coap-uip  ]   Length: 64
+00:46.163	ID:3	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+00:46.163	ID:3	[INFO: Client-Node] Node 3 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::202:2:2:2
+00:46.163	ID:3	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 3, Peer 2)
+00:46.163	ID:3	[INFO: Client-Node] Node 3: Parsed M1 from Node 2. Nonce_A(rand=11903, ts=45)
+00:46.163	ID:3	[INFO: Client-Node] Node 3: Nonce_A check: Current Responder Time=45, Received Nonce_A ts=45, Diff=0
+00:46.163	ID:3	[INFO: Client-Node] Node 3: Initiator Node 2 successfully authenticated to me!
+00:46.163	ID:3	[INFO: Client-Node] Node 3: Sent M2 (auth response) to Node 2. Nonce_B(rand=54620, ts=45)
+00:46.164	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 47 bytes
+00:46.235	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:46.235	ID:2	[INFO: coap-uip  ]   Length: 47
+00:46.235	ID:2	[INFO: Client-Node] Node 2 (Initiator): Received M2 response from peer Node 3, code 68
+00:46.235	ID:2	[INFO: Client-Node] Node 2: Parsed M2 from Node 3. Nonce_B(rand=54620, ts=45)
+00:46.235	ID:2	[INFO: Client-Node] Node 2: Responder Node 3 successfully authenticated to me!
+00:46.235	ID:2	[INFO: Client-Node] Node 2 (Initiator): Sending M3 (ACK) to Node 3
+00:46.236	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 34 bytes
+00:46.237	ID:2	[WARN: coap      ] Server not responding
+00:46.237	ID:2	[WARN: Client-Node] Node 2 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 3.
+00:46.237	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+00:46.237	ID:2	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+00:46.237	ID:2	[INFO: Client-Node] Role: Initiator, Node ID: 2, Peer ID: 3
+00:46.237	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+00:46.237	ID:2	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 169136 ticks (~169136 us)
+00:46.237	ID:2	[INFO: Client-Node]   Time CPU: 169 ms, LPM: 0 ms, TX: 6 ms, RX: 162 ms
+00:46.237	ID:2	[INFO: Client-Node]   Energy CPU: 0.913 mJ
+00:46.237	ID:2	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+00:46.237	ID:2	[INFO: Client-Node]   Energy TX:  0.347 mJ
+00:46.237	ID:2	[INFO: Client-Node]   Energy RX:  9.164 mJ
+00:46.237	ID:2	[INFO: Client-Node]   Total Energy Consumed: 10.425 mJ
+00:46.237	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+00:46.237	ID:2	[INFO: Client-Node] Node 2: Mutual authentication with peer 3 completed successfully (I am Initiator).
+00:46.237	ID:2	[INFO: Client-Node] Node 2: M3 sequence complete. Stopping timer.
+00:46.302	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:46.302	ID:3	[INFO: coap-uip  ]   Length: 34
+00:46.302	ID:3	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+00:46.302	ID:3	[INFO: Client-Node] Node 3 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::202:2:2:2
+00:46.302	ID:3	[INFO: Client-Node] Node 3: ACK payload from initiator: M_ACK_OK
+00:46.302	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+00:46.302	ID:3	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+00:46.302	ID:3	[INFO: Client-Node] Role: Responder, Node ID: 3, Peer ID: 2
+00:46.302	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+00:46.302	ID:3	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 139040 ticks (~139040 us)
+00:46.302	ID:3	[INFO: Client-Node]   Time CPU: 139 ms, LPM: 0 ms, TX: 6 ms, RX: 132 ms
+00:46.302	ID:3	[INFO: Client-Node]   Energy CPU: 0.751 mJ
+00:46.302	ID:3	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+00:46.302	ID:3	[INFO: Client-Node]   Energy TX:  0.319 mJ
+00:46.302	ID:3	[INFO: Client-Node]   Energy RX:  7.498 mJ
+00:46.302	ID:3	[INFO: Client-Node]   Total Energy Consumed: 8.567 mJ
+00:46.302	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+00:46.302	ID:3	[INFO: Client-Node] Node 3: Mutual authentication with peer 2 completed successfully (I am Responder).
+00:46.303	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 20 bytes
+00:46.389	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:46.389	ID:2	[INFO: coap-uip  ]   Length: 20
+00:46.418	ID:3	[INFO: Client-Node] Node 3: Mutual authentication session previously established. Idling permanently for this run.
+00:46.444	ID:4	[INFO: Client-Node] Node 4 (Initiator): Sending M1 to Node 5 (Attempt 1/1)
+00:46.444	ID:4	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 4, Peer 5)
+00:46.444	ID:4	[INFO: Client-Node] Node 4: Nonce_A(rand=55763, ts=46) for M1 to Node 5
+00:46.445	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 64 bytes
+00:46.474	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:46.474	ID:5	[INFO: coap-uip  ]   Length: 64
+00:46.474	ID:5	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+00:46.474	ID:5	[INFO: Client-Node] Node 5 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::204:4:4:4
+00:46.474	ID:5	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 5, Peer 4)
+00:46.474	ID:5	[INFO: Client-Node] Node 5: Parsed M1 from Node 4. Nonce_A(rand=55763, ts=46)
+00:46.474	ID:5	[INFO: Client-Node] Node 5: Nonce_A check: Current Responder Time=45, Received Nonce_A ts=46, Diff=-1
+00:46.474	ID:5	[WARN: Client-Node] Node 5: Nonce_A from Node 4 is not fresh.
+00:46.475	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 18 bytes
+00:46.576	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:46.576	ID:4	[INFO: coap-uip  ]   Length: 18
+00:46.576	ID:4	[INFO: Client-Node] Node 4 (Initiator): Received M2 response from peer Node 5, code 140
+00:46.576	ID:4	[WARN: Client-Node] Node 4: Peer Node 5 responded to M1 with error 140.
+00:48.576	ID:4	[INFO: Client-Node] Node 4 (Initiator): Attempting to discover/select peer.
+00:48.576	ID:4	[INFO: Client-Node] Node 4: Selected peer Node 5 for mutual auth at fd00::205:5:5:5
+00:48.576	ID:4	[INFO: Client-Node] Node 4: Peer Node 5 selected. Will initiate M1.
+00:49.076	ID:4	[INFO: Client-Node] Node 4 (Initiator): Sending M1 to Node 5 (Attempt 1/1)
+00:49.076	ID:4	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+00:49.076	ID:4	[INFO: Client-Node] Node 4: Nonce_A(rand=5401, ts=48) for M1 to Node 5
+00:49.077	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 64 bytes
+00:49.109	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:49.109	ID:5	[INFO: coap-uip  ]   Length: 64
+00:49.109	ID:5	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+00:49.109	ID:5	[INFO: Client-Node] Node 5 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::204:4:4:4
+00:49.109	ID:5	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+00:49.109	ID:5	[INFO: Client-Node] Node 5: Parsed M1 from Node 4. Nonce_A(rand=5401, ts=48)
+00:49.109	ID:5	[INFO: Client-Node] Node 5: Nonce_A check: Current Responder Time=48, Received Nonce_A ts=48, Diff=0
+00:49.109	ID:5	[INFO: Client-Node] Node 5: Initiator Node 4 successfully authenticated to me!
+00:49.109	ID:5	[INFO: Client-Node] Node 5: Sent M2 (auth response) to Node 4. Nonce_B(rand=11398, ts=48)
+00:49.110	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 47 bytes
+00:49.187	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:49.187	ID:4	[INFO: coap-uip  ]   Length: 47
+00:49.187	ID:4	[INFO: Client-Node] Node 4 (Initiator): Received M2 response from peer Node 5, code 68
+00:49.187	ID:4	[INFO: Client-Node] Node 4: Parsed M2 from Node 5. Nonce_B(rand=11398, ts=48)
+00:49.187	ID:4	[INFO: Client-Node] Node 4: Responder Node 5 successfully authenticated to me!
+00:49.187	ID:4	[INFO: Client-Node] Node 4 (Initiator): Sending M3 (ACK) to Node 5
+00:49.188	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 34 bytes
+00:49.189	ID:4	[WARN: coap      ] Server not responding
+00:49.189	ID:4	[WARN: Client-Node] Node 4 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 5.
+00:49.189	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+00:49.189	ID:4	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+00:49.189	ID:4	[INFO: Client-Node] Role: Initiator, Node ID: 4, Peer ID: 5
+00:49.189	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+00:49.189	ID:4	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 2745136 ticks (~2745136 us)
+00:49.189	ID:4	[INFO: Client-Node]   Time CPU: 2745 ms, LPM: 0 ms, TX: 12 ms, RX: 2732 ms
+00:49.189	ID:4	[INFO: Client-Node]   Energy CPU: 14.824 mJ
+00:49.189	ID:4	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+00:49.189	ID:4	[INFO: Client-Node]   Energy TX:  0.667 mJ
+00:49.189	ID:4	[INFO: Client-Node]   Energy RX:  154.105 mJ
+00:49.189	ID:4	[INFO: Client-Node]   Total Energy Consumed: 169.596 mJ
+00:49.189	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+00:49.189	ID:4	[INFO: Client-Node] Node 4: Mutual authentication with peer 5 completed successfully (I am Initiator).
+00:49.189	ID:4	[INFO: Client-Node] Node 4: M3 sequence complete. Stopping timer.
+00:49.202	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:49.202	ID:5	[INFO: coap-uip  ]   Length: 34
+00:49.202	ID:5	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+00:49.202	ID:5	[INFO: Client-Node] Node 5 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::204:4:4:4
+00:49.202	ID:5	[INFO: Client-Node] Node 5: ACK payload from initiator: M_ACK_OK
+00:49.202	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+00:49.202	ID:5	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+00:49.202	ID:5	[INFO: Client-Node] Role: Responder, Node ID: 5, Peer ID: 4
+00:49.202	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+00:49.202	ID:5	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 2728040 ticks (~2728040 us)
+00:49.202	ID:5	[INFO: Client-Node]   Time CPU: 2728 ms, LPM: 0 ms, TX: 27 ms, RX: 2700 ms
+00:49.202	ID:5	[INFO: Client-Node]   Energy CPU: 14.731 mJ
+00:49.202	ID:5	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+00:49.202	ID:5	[INFO: Client-Node]   Energy TX:  1.444 mJ
+00:49.202	ID:5	[INFO: Client-Node]   Energy RX:  152.301 mJ
+00:49.202	ID:5	[INFO: Client-Node]   Total Energy Consumed: 168.477 mJ
+00:49.202	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+00:49.202	ID:5	[INFO: Client-Node] Node 5: Mutual authentication with peer 4 completed successfully (I am Responder).
+00:49.203	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 20 bytes
+00:49.275	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:49.275	ID:4	[INFO: coap-uip  ]   Length: 20
+01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+01:13.388	ID:5	[INFO: Client-Node] Node 5: Mutual authentication session previously established. Idling permanently for this run.
+01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+1:59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+2:59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+2:59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+3:59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+3:59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+4:59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+4:59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+5:59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+5:59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+6:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=4/4, Verified=4/4
+6:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!

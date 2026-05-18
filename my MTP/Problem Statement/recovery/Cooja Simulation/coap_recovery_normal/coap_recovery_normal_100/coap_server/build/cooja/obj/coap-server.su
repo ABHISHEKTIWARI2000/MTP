@@ -1,0 +1,9 @@
+coap-server.c:85:13:init_bapuf_weights	32	static
+coap-server.c:95:16:arbiter_puf_bit	16	static
+coap-server.c:104:16:BAPUF	24	static
+coap-server.c:159:13:init_gateway_endpoint	48	static
+coap-server.c:170:13:server_authtoken_handler	48	static
+coap-server.c:188:13:res_reg_handler	288	static
+coap-server.c:238:13:res_reg1_handler	432	dynamic,bounded
+coap-server.c:287:13:res_auth_handler	880	static
+coap-server.c:468:1:process_thread_coap_server_proc	128	static

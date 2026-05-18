@@ -1,0 +1,3 @@
+../../../os/sys/energest.c:51:1:energest_init	16	static
+../../../os/sys/energest.c:62:1:energest_flush	24	static
+../../../os/sys/energest.c:77:1:energest_get_total_time	8	static

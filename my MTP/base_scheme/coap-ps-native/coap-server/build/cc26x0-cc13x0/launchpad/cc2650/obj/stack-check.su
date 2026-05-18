@@ -1,0 +1,4 @@
+../../../os/sys/stack-check.c:74:1:stack_check_init	8	static
+../../../os/sys/stack-check.c:104:1:stack_check_get_usage	16	static
+../../../os/sys/stack-check.c:142:1:process_thread_stack_check_process	16	static
+../../../os/sys/stack-check.c:135:1:stack_check_get_reserved_size	0	static

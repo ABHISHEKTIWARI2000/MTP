@@ -1,0 +1,2 @@
+../../../os/sys/autostart.c:48:1:autostart_start	48	static
+../../../os/sys/autostart.c:59:1:autostart_exit	48	static

@@ -1,0 +1,10 @@
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:58:1:rpl_ext_header_srh_get_next_hop	64	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:91:1:srh_is_valid	112	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:155:1:rpl_ext_header_srh_update	96	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:236:1:count_matching_bytes	16	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:251:1:insert_srh_header	128	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:387:1:rpl_ext_header_hbh_update	80	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:450:1:update_hbh_header	16	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:481:1:insert_hbh_header	32	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:517:1:rpl_ext_header_update	16	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:545:1:rpl_ext_header_remove	64	static

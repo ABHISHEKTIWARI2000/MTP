@@ -1,0 +1,4 @@
+../../../arch/platform/cooja/./int-master.c:43:1:int_master_enable	16	static
+../../../arch/platform/cooja/./int-master.c:49:1:int_master_read_and_disable	16	static
+../../../arch/platform/cooja/./int-master.c:57:1:int_master_status_set	16	static
+../../../arch/platform/cooja/./int-master.c:63:1:int_master_is_enabled	16	static

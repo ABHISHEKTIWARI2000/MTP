@@ -1,0 +1,5 @@
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../os/lib/list.h:294:1:list_item_next	16	static
+../../../os/net/netstack.c:48:1:netstack_process_ip_callback	48	static
+../../../os/net/netstack.c:72:1:netstack_ip_packet_processor_add	32	static
+../../../os/net/netstack.c:80:1:uip_ds6_ip_packet_processor_rm	32	static

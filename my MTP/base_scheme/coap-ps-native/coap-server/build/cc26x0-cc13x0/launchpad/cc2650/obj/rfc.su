@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:276:17:NOROM_RFCCpeIntGetAndClear	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:332:17:NOROM_RFCDoorbellSendTo	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:340:13:NOROM_RFCSynthPowerDown	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:348:13:NOROM_RFCRfTrimRead	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:364:13:NOROM_RFCRTrim	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:356:13:NOROM_RFCRfTrimSet	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:372:13:NOROM_RFCCPEPatchReset	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rfc.h:380:13:NOROM_RFCAdi3VcoLdoVoltageMode	0	static

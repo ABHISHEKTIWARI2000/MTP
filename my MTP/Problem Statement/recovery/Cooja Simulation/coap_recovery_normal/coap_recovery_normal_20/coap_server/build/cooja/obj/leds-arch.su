@@ -1,0 +1,2 @@
+../../../arch/platform/cooja/dev/leds-arch.c:38:1:led_change_cb	16	static
+../../../arch/platform/cooja/dev/leds-arch.c:43:6:leds_arch_init	16	static

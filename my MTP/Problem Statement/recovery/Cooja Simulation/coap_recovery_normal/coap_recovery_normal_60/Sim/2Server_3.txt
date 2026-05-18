@@ -1,0 +1,3338 @@
+00:00.006	ID:36	[INFO: Main      ] Starting Contiki-NG
+00:00.006	ID:36	[INFO: Main      ] - Routing: RPL Lite
+00:00.006	ID:36	[INFO: Main      ] - Net: sicslowpan
+00:00.006	ID:36	[INFO: Main      ] - MAC: CSMA
+00:00.006	ID:36	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.006	ID:36	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.006	ID:36	[INFO: Main      ] Node ID: 36
+00:00.006	ID:36	[INFO: Main      ] Link-layer address: 0024.0024.0024.0024
+00:00.006	ID:36	[INFO: Main      ] Tentative link-local IPv6 address: fe80::224:24:24:24
+00:00.006	ID:36	[INFO: coap-server] Node 36 addr: fe80::224:24:24:24
+00:00.006	ID:36	[INFO: coap-server] Node 36: data-server role
+00:00.011	ID:42	[INFO: Main      ] Starting Contiki-NG
+00:00.011	ID:42	[INFO: Main      ] - Routing: RPL Lite
+00:00.011	ID:42	[INFO: Main      ] - Net: sicslowpan
+00:00.011	ID:42	[INFO: Main      ] - MAC: CSMA
+00:00.011	ID:42	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.011	ID:42	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.011	ID:42	[INFO: Main      ] Node ID: 42
+00:00.011	ID:42	[INFO: Main      ] Link-layer address: 002a.002a.002a.002a
+00:00.011	ID:42	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22a:2a:2a:2a
+00:00.011	ID:42	[INFO: coap-server] Node 42 addr: fe80::22a:2a:2a:2a
+00:00.011	ID:42	[INFO: coap-server] Node 42: data-server role
+00:00.027	ID:45	[INFO: Main      ] Starting Contiki-NG
+00:00.027	ID:45	[INFO: Main      ] - Routing: RPL Lite
+00:00.027	ID:45	[INFO: Main      ] - Net: sicslowpan
+00:00.027	ID:45	[INFO: Main      ] - MAC: CSMA
+00:00.027	ID:45	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.027	ID:45	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.027	ID:45	[INFO: Main      ] Node ID: 45
+00:00.027	ID:45	[INFO: Main      ] Link-layer address: 002d.002d.002d.002d
+00:00.027	ID:45	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22d:2d:2d:2d
+00:00.027	ID:45	[INFO: coap-server] Node 45 addr: fe80::22d:2d:2d:2d
+00:00.027	ID:45	[INFO: coap-server] Node 45: data-server role
+00:00.047	ID:17	[INFO: Main      ] Starting Contiki-NG
+00:00.047	ID:17	[INFO: Main      ] - Routing: RPL Lite
+00:00.047	ID:17	[INFO: Main      ] - Net: sicslowpan
+00:00.047	ID:17	[INFO: Main      ] - MAC: CSMA
+00:00.047	ID:17	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.047	ID:17	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.047	ID:17	[INFO: Main      ] Node ID: 17
+00:00.047	ID:17	[INFO: Main      ] Link-layer address: 0011.0011.0011.0011
+00:00.047	ID:17	[INFO: Main      ] Tentative link-local IPv6 address: fe80::211:11:11:11
+00:00.047	ID:17	[INFO: coap-server] Node 17 addr: fe80::211:11:11:11
+00:00.047	ID:17	[INFO: coap-server] Node 17: data-server role
+00:00.110	ID:19	[INFO: Main      ] Starting Contiki-NG
+00:00.110	ID:19	[INFO: Main      ] - Routing: RPL Lite
+00:00.110	ID:19	[INFO: Main      ] - Net: sicslowpan
+00:00.110	ID:19	[INFO: Main      ] - MAC: CSMA
+00:00.110	ID:19	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.110	ID:19	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.110	ID:19	[INFO: Main      ] Node ID: 19
+00:00.110	ID:19	[INFO: Main      ] Link-layer address: 0013.0013.0013.0013
+00:00.110	ID:19	[INFO: Main      ] Tentative link-local IPv6 address: fe80::213:13:13:13
+00:00.110	ID:19	[INFO: coap-server] Node 19 addr: fe80::213:13:13:13
+00:00.110	ID:19	[INFO: coap-server] Node 19: data-server role
+00:00.112	ID:35	[INFO: Main      ] Starting Contiki-NG
+00:00.112	ID:35	[INFO: Main      ] - Routing: RPL Lite
+00:00.112	ID:35	[INFO: Main      ] - Net: sicslowpan
+00:00.112	ID:35	[INFO: Main      ] - MAC: CSMA
+00:00.112	ID:35	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.112	ID:35	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.112	ID:35	[INFO: Main      ] Node ID: 35
+00:00.112	ID:35	[INFO: Main      ] Link-layer address: 0023.0023.0023.0023
+00:00.112	ID:35	[INFO: Main      ] Tentative link-local IPv6 address: fe80::223:23:23:23
+00:00.112	ID:35	[INFO: coap-server] Node 35 addr: fe80::223:23:23:23
+00:00.112	ID:35	[INFO: coap-server] Node 35: data-server role
+00:00.121	ID:4	[INFO: Main      ] Starting Contiki-NG
+00:00.121	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.121	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.121	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.121	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.121	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.121	ID:4	[INFO: Main      ] Node ID: 4
+00:00.121	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.121	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.121	ID:4	[INFO: coap-server] Node 4 addr: fe80::204:4:4:4
+00:00.121	ID:4	[INFO: coap-server] Node 4: data-server role
+00:00.158	ID:13	[INFO: Main      ] Starting Contiki-NG
+00:00.158	ID:13	[INFO: Main      ] - Routing: RPL Lite
+00:00.158	ID:13	[INFO: Main      ] - Net: sicslowpan
+00:00.158	ID:13	[INFO: Main      ] - MAC: CSMA
+00:00.158	ID:13	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.158	ID:13	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.158	ID:13	[INFO: Main      ] Node ID: 13
+00:00.158	ID:13	[INFO: Main      ] Link-layer address: 000d.000d.000d.000d
+00:00.158	ID:13	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20d:d:d:d
+00:00.158	ID:13	[INFO: coap-server] Node 13 addr: fe80::20d:d:d:d
+00:00.158	ID:13	[INFO: coap-server] Node 13: data-server role
+00:00.193	ID:10	[INFO: Main      ] Starting Contiki-NG
+00:00.193	ID:10	[INFO: Main      ] - Routing: RPL Lite
+00:00.193	ID:10	[INFO: Main      ] - Net: sicslowpan
+00:00.193	ID:10	[INFO: Main      ] - MAC: CSMA
+00:00.193	ID:10	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.193	ID:10	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.193	ID:10	[INFO: Main      ] Node ID: 10
+00:00.193	ID:10	[INFO: Main      ] Link-layer address: 000a.000a.000a.000a
+00:00.193	ID:10	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20a:a:a:a
+00:00.193	ID:10	[INFO: coap-server] Node 10 addr: fe80::20a:a:a:a
+00:00.193	ID:10	[INFO: coap-server] Node 10: data-server role
+00:00.204	ID:28	[INFO: Main      ] Starting Contiki-NG
+00:00.204	ID:28	[INFO: Main      ] - Routing: RPL Lite
+00:00.204	ID:28	[INFO: Main      ] - Net: sicslowpan
+00:00.204	ID:28	[INFO: Main      ] - MAC: CSMA
+00:00.204	ID:28	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.204	ID:28	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.204	ID:28	[INFO: Main      ] Node ID: 28
+00:00.204	ID:28	[INFO: Main      ] Link-layer address: 001c.001c.001c.001c
+00:00.204	ID:28	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21c:1c:1c:1c
+00:00.204	ID:28	[INFO: coap-server] Node 28 addr: fe80::21c:1c:1c:1c
+00:00.204	ID:28	[INFO: coap-server] Node 28: data-server role
+00:00.206	ID:41	[INFO: Main      ] Starting Contiki-NG
+00:00.206	ID:41	[INFO: Main      ] - Routing: RPL Lite
+00:00.206	ID:41	[INFO: Main      ] - Net: sicslowpan
+00:00.206	ID:41	[INFO: Main      ] - MAC: CSMA
+00:00.206	ID:41	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.206	ID:41	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.206	ID:41	[INFO: Main      ] Node ID: 41
+00:00.206	ID:41	[INFO: Main      ] Link-layer address: 0029.0029.0029.0029
+00:00.206	ID:41	[INFO: Main      ] Tentative link-local IPv6 address: fe80::229:29:29:29
+00:00.206	ID:41	[INFO: coap-server] Node 41 addr: fe80::229:29:29:29
+00:00.206	ID:41	[INFO: coap-server] Node 41: data-server role
+00:00.227	ID:22	[INFO: Main      ] Starting Contiki-NG
+00:00.227	ID:22	[INFO: Main      ] - Routing: RPL Lite
+00:00.227	ID:22	[INFO: Main      ] - Net: sicslowpan
+00:00.227	ID:22	[INFO: Main      ] - MAC: CSMA
+00:00.227	ID:22	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.227	ID:22	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.227	ID:22	[INFO: Main      ] Node ID: 22
+00:00.227	ID:22	[INFO: Main      ] Link-layer address: 0016.0016.0016.0016
+00:00.227	ID:22	[INFO: Main      ] Tentative link-local IPv6 address: fe80::216:16:16:16
+00:00.227	ID:22	[INFO: coap-server] Node 22 addr: fe80::216:16:16:16
+00:00.227	ID:22	[INFO: coap-server] Node 22: data-server role
+00:00.228	ID:16	[INFO: Main      ] Starting Contiki-NG
+00:00.228	ID:16	[INFO: Main      ] - Routing: RPL Lite
+00:00.228	ID:16	[INFO: Main      ] - Net: sicslowpan
+00:00.228	ID:16	[INFO: Main      ] - MAC: CSMA
+00:00.228	ID:16	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.228	ID:16	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.228	ID:16	[INFO: Main      ] Node ID: 16
+00:00.228	ID:16	[INFO: Main      ] Link-layer address: 0010.0010.0010.0010
+00:00.228	ID:16	[INFO: Main      ] Tentative link-local IPv6 address: fe80::210:10:10:10
+00:00.228	ID:16	[INFO: coap-server] Node 16 addr: fe80::210:10:10:10
+00:00.228	ID:16	[INFO: coap-server] Node 16: data-server role
+00:00.258	ID:50	[INFO: Main      ] Starting Contiki-NG
+00:00.258	ID:50	[INFO: Main      ] - Routing: RPL Lite
+00:00.258	ID:50	[INFO: Main      ] - Net: sicslowpan
+00:00.258	ID:50	[INFO: Main      ] - MAC: CSMA
+00:00.258	ID:50	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.258	ID:50	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.258	ID:50	[INFO: Main      ] Node ID: 50
+00:00.258	ID:50	[INFO: Main      ] Link-layer address: 0032.0032.0032.0032
+00:00.258	ID:50	[INFO: Main      ] Tentative link-local IPv6 address: fe80::232:32:32:32
+00:00.258	ID:50	[INFO: client-91-100] Node 50 addr: fe80::232:32:32:32
+00:00.329	ID:14	[INFO: Main      ] Starting Contiki-NG
+00:00.329	ID:14	[INFO: Main      ] - Routing: RPL Lite
+00:00.329	ID:14	[INFO: Main      ] - Net: sicslowpan
+00:00.329	ID:14	[INFO: Main      ] - MAC: CSMA
+00:00.329	ID:14	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.329	ID:14	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.329	ID:14	[INFO: Main      ] Node ID: 14
+00:00.329	ID:14	[INFO: Main      ] Link-layer address: 000e.000e.000e.000e
+00:00.329	ID:14	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20e:e:e:e
+00:00.329	ID:14	[INFO: coap-server] Node 14 addr: fe80::20e:e:e:e
+00:00.329	ID:14	[INFO: coap-server] Node 14: data-server role
+00:00.357	ID:27	[INFO: Main      ] Starting Contiki-NG
+00:00.357	ID:27	[INFO: Main      ] - Routing: RPL Lite
+00:00.357	ID:27	[INFO: Main      ] - Net: sicslowpan
+00:00.357	ID:27	[INFO: Main      ] - MAC: CSMA
+00:00.357	ID:27	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.357	ID:27	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.357	ID:27	[INFO: Main      ] Node ID: 27
+00:00.357	ID:27	[INFO: Main      ] Link-layer address: 001b.001b.001b.001b
+00:00.357	ID:27	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21b:1b:1b:1b
+00:00.357	ID:27	[INFO: coap-server] Node 27 addr: fe80::21b:1b:1b:1b
+00:00.357	ID:27	[INFO: coap-server] Node 27: data-server role
+00:00.375	ID:18	[INFO: Main      ] Starting Contiki-NG
+00:00.375	ID:18	[INFO: Main      ] - Routing: RPL Lite
+00:00.375	ID:18	[INFO: Main      ] - Net: sicslowpan
+00:00.375	ID:18	[INFO: Main      ] - MAC: CSMA
+00:00.375	ID:18	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.375	ID:18	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.375	ID:18	[INFO: Main      ] Node ID: 18
+00:00.375	ID:18	[INFO: Main      ] Link-layer address: 0012.0012.0012.0012
+00:00.375	ID:18	[INFO: Main      ] Tentative link-local IPv6 address: fe80::212:12:12:12
+00:00.375	ID:18	[INFO: coap-server] Node 18 addr: fe80::212:12:12:12
+00:00.375	ID:18	[INFO: coap-server] Node 18: data-server role
+00:00.376	ID:51	[INFO: Main      ] Starting Contiki-NG
+00:00.376	ID:51	[INFO: Main      ] - Routing: RPL Lite
+00:00.376	ID:51	[INFO: Main      ] - Net: sicslowpan
+00:00.376	ID:51	[INFO: Main      ] - MAC: CSMA
+00:00.376	ID:51	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.376	ID:51	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.376	ID:51	[INFO: Main      ] Node ID: 51
+00:00.376	ID:51	[INFO: Main      ] Link-layer address: 0033.0033.0033.0033
+00:00.376	ID:51	[INFO: Main      ] Tentative link-local IPv6 address: fe80::233:33:33:33
+00:00.376	ID:51	[INFO: client-91-100] Node 51 addr: fe80::233:33:33:33
+00:00.400	ID:31	[INFO: Main      ] Starting Contiki-NG
+00:00.400	ID:31	[INFO: Main      ] - Routing: RPL Lite
+00:00.400	ID:31	[INFO: Main      ] - Net: sicslowpan
+00:00.400	ID:31	[INFO: Main      ] - MAC: CSMA
+00:00.400	ID:31	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.400	ID:31	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.400	ID:31	[INFO: Main      ] Node ID: 31
+00:00.400	ID:31	[INFO: Main      ] Link-layer address: 001f.001f.001f.001f
+00:00.400	ID:31	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21f:1f:1f:1f
+00:00.400	ID:31	[INFO: coap-server] Node 31 addr: fe80::21f:1f:1f:1f
+00:00.400	ID:31	[INFO: coap-server] Node 31: data-server role
+00:00.419	ID:46	[INFO: Main      ] Starting Contiki-NG
+00:00.419	ID:46	[INFO: Main      ] - Routing: RPL Lite
+00:00.419	ID:46	[INFO: Main      ] - Net: sicslowpan
+00:00.419	ID:46	[INFO: Main      ] - MAC: CSMA
+00:00.419	ID:46	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.419	ID:46	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.419	ID:46	[INFO: Main      ] Node ID: 46
+00:00.419	ID:46	[INFO: Main      ] Link-layer address: 002e.002e.002e.002e
+00:00.419	ID:46	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22e:2e:2e:2e
+00:00.419	ID:46	[INFO: coap-server] Node 46 addr: fe80::22e:2e:2e:2e
+00:00.419	ID:46	[INFO: coap-server] Node 46: data-server role
+00:00.439	ID:7	[INFO: Main      ] Starting Contiki-NG
+00:00.439	ID:7	[INFO: Main      ] - Routing: RPL Lite
+00:00.439	ID:7	[INFO: Main      ] - Net: sicslowpan
+00:00.439	ID:7	[INFO: Main      ] - MAC: CSMA
+00:00.439	ID:7	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.439	ID:7	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.439	ID:7	[INFO: Main      ] Node ID: 7
+00:00.439	ID:7	[INFO: Main      ] Link-layer address: 0007.0007.0007.0007
+00:00.439	ID:7	[INFO: Main      ] Tentative link-local IPv6 address: fe80::207:7:7:7
+00:00.439	ID:7	[INFO: coap-server] Node 7 addr: fe80::207:7:7:7
+00:00.439	ID:7	[INFO: coap-server] Node 7: data-server role
+00:00.441	ID:53	[INFO: Main      ] Starting Contiki-NG
+00:00.441	ID:53	[INFO: Main      ] - Routing: RPL Lite
+00:00.441	ID:53	[INFO: Main      ] - Net: sicslowpan
+00:00.441	ID:53	[INFO: Main      ] - MAC: CSMA
+00:00.441	ID:53	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.441	ID:53	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.441	ID:53	[INFO: Main      ] Node ID: 53
+00:00.441	ID:53	[INFO: Main      ] Link-layer address: 0035.0035.0035.0035
+00:00.441	ID:53	[INFO: Main      ] Tentative link-local IPv6 address: fe80::235:35:35:35
+00:00.441	ID:53	[INFO: client-91-100] Node 53 addr: fe80::235:35:35:35
+00:00.448	ID:39	[INFO: Main      ] Starting Contiki-NG
+00:00.448	ID:39	[INFO: Main      ] - Routing: RPL Lite
+00:00.448	ID:39	[INFO: Main      ] - Net: sicslowpan
+00:00.448	ID:39	[INFO: Main      ] - MAC: CSMA
+00:00.448	ID:39	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.448	ID:39	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.448	ID:39	[INFO: Main      ] Node ID: 39
+00:00.448	ID:39	[INFO: Main      ] Link-layer address: 0027.0027.0027.0027
+00:00.448	ID:39	[INFO: Main      ] Tentative link-local IPv6 address: fe80::227:27:27:27
+00:00.448	ID:39	[INFO: coap-server] Node 39 addr: fe80::227:27:27:27
+00:00.448	ID:39	[INFO: coap-server] Node 39: data-server role
+00:00.467	ID:58	[INFO: Main      ] Starting Contiki-NG
+00:00.467	ID:58	[INFO: Main      ] - Routing: RPL Lite
+00:00.467	ID:58	[INFO: Main      ] - Net: sicslowpan
+00:00.467	ID:58	[INFO: Main      ] - MAC: CSMA
+00:00.467	ID:58	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.467	ID:58	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.467	ID:58	[INFO: Main      ] Node ID: 58
+00:00.467	ID:58	[INFO: Main      ] Link-layer address: 003a.003a.003a.003a
+00:00.467	ID:58	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23a:3a:3a:3a
+00:00.467	ID:58	[INFO: client-91-100] Node 58 addr: fe80::23a:3a:3a:3a
+00:00.468	ID:24	[INFO: Main      ] Starting Contiki-NG
+00:00.468	ID:24	[INFO: Main      ] - Routing: RPL Lite
+00:00.468	ID:24	[INFO: Main      ] - Net: sicslowpan
+00:00.468	ID:24	[INFO: Main      ] - MAC: CSMA
+00:00.468	ID:24	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.468	ID:24	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.468	ID:24	[INFO: Main      ] Node ID: 24
+00:00.468	ID:24	[INFO: Main      ] Link-layer address: 0018.0018.0018.0018
+00:00.468	ID:24	[INFO: Main      ] Tentative link-local IPv6 address: fe80::218:18:18:18
+00:00.468	ID:24	[INFO: coap-server] Node 24 addr: fe80::218:18:18:18
+00:00.468	ID:24	[INFO: coap-server] Node 24: data-server role
+00:00.485	ID:21	[INFO: Main      ] Starting Contiki-NG
+00:00.485	ID:21	[INFO: Main      ] - Routing: RPL Lite
+00:00.485	ID:21	[INFO: Main      ] - Net: sicslowpan
+00:00.485	ID:21	[INFO: Main      ] - MAC: CSMA
+00:00.485	ID:21	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.485	ID:21	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.485	ID:21	[INFO: Main      ] Node ID: 21
+00:00.485	ID:21	[INFO: Main      ] Link-layer address: 0015.0015.0015.0015
+00:00.485	ID:21	[INFO: Main      ] Tentative link-local IPv6 address: fe80::215:15:15:15
+00:00.485	ID:21	[INFO: coap-server] Node 21 addr: fe80::215:15:15:15
+00:00.485	ID:21	[INFO: coap-server] Node 21: data-server role
+00:00.532	ID:32	[INFO: Main      ] Starting Contiki-NG
+00:00.532	ID:32	[INFO: Main      ] - Routing: RPL Lite
+00:00.532	ID:32	[INFO: Main      ] - Net: sicslowpan
+00:00.532	ID:32	[INFO: Main      ] - MAC: CSMA
+00:00.532	ID:32	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.532	ID:32	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.532	ID:32	[INFO: Main      ] Node ID: 32
+00:00.532	ID:32	[INFO: Main      ] Link-layer address: 0020.0020.0020.0020
+00:00.532	ID:32	[INFO: Main      ] Tentative link-local IPv6 address: fe80::220:20:20:20
+00:00.532	ID:32	[INFO: coap-server] Node 32 addr: fe80::220:20:20:20
+00:00.532	ID:32	[INFO: coap-server] Node 32: data-server role
+00:00.533	ID:54	[INFO: Main      ] Starting Contiki-NG
+00:00.533	ID:54	[INFO: Main      ] - Routing: RPL Lite
+00:00.533	ID:54	[INFO: Main      ] - Net: sicslowpan
+00:00.533	ID:54	[INFO: Main      ] - MAC: CSMA
+00:00.533	ID:54	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.533	ID:54	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.533	ID:54	[INFO: Main      ] Node ID: 54
+00:00.533	ID:54	[INFO: Main      ] Link-layer address: 0036.0036.0036.0036
+00:00.533	ID:54	[INFO: Main      ] Tentative link-local IPv6 address: fe80::236:36:36:36
+00:00.533	ID:54	[INFO: client-91-100] Node 54 addr: fe80::236:36:36:36
+00:00.552	ID:52	[INFO: Main      ] Starting Contiki-NG
+00:00.552	ID:52	[INFO: Main      ] - Routing: RPL Lite
+00:00.552	ID:52	[INFO: Main      ] - Net: sicslowpan
+00:00.552	ID:52	[INFO: Main      ] - MAC: CSMA
+00:00.552	ID:52	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.552	ID:52	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.552	ID:52	[INFO: Main      ] Node ID: 52
+00:00.552	ID:52	[INFO: Main      ] Link-layer address: 0034.0034.0034.0034
+00:00.552	ID:52	[INFO: Main      ] Tentative link-local IPv6 address: fe80::234:34:34:34
+00:00.552	ID:52	[INFO: client-91-100] Node 52 addr: fe80::234:34:34:34
+00:00.563	ID:20	[INFO: Main      ] Starting Contiki-NG
+00:00.563	ID:20	[INFO: Main      ] - Routing: RPL Lite
+00:00.563	ID:20	[INFO: Main      ] - Net: sicslowpan
+00:00.563	ID:20	[INFO: Main      ] - MAC: CSMA
+00:00.563	ID:20	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.563	ID:20	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.563	ID:20	[INFO: Main      ] Node ID: 20
+00:00.563	ID:20	[INFO: Main      ] Link-layer address: 0014.0014.0014.0014
+00:00.563	ID:20	[INFO: Main      ] Tentative link-local IPv6 address: fe80::214:14:14:14
+00:00.563	ID:20	[INFO: coap-server] Node 20 addr: fe80::214:14:14:14
+00:00.563	ID:20	[INFO: coap-server] Node 20: data-server role
+00:00.571	ID:11	[INFO: Main      ] Starting Contiki-NG
+00:00.571	ID:11	[INFO: Main      ] - Routing: RPL Lite
+00:00.571	ID:11	[INFO: Main      ] - Net: sicslowpan
+00:00.571	ID:11	[INFO: Main      ] - MAC: CSMA
+00:00.571	ID:11	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.571	ID:11	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.571	ID:11	[INFO: Main      ] Node ID: 11
+00:00.571	ID:11	[INFO: Main      ] Link-layer address: 000b.000b.000b.000b
+00:00.571	ID:11	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20b:b:b:b
+00:00.571	ID:11	[INFO: coap-server] Node 11 addr: fe80::20b:b:b:b
+00:00.571	ID:11	[INFO: coap-server] Node 11: data-server role
+00:00.577	ID:1	[INFO: Main      ] Starting Contiki-NG
+00:00.577	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.577	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.577	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.577	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.577	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.577	ID:1	[INFO: Main      ] Node ID: 1
+00:00.577	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.577	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.577	ID:1	[INFO: coap-gateway] RPL root IP: fd00::201:1:1:1
+00:00.577	ID:1	[INFO: coap-gateway] Prefix fd00::/64 set
+00:00.577	ID:1	[INFO: coap-gateway] Gateway Node 1 starting
+00:00.577	ID:1	[INFO: coap-gateway] Resources: auth_token, keyupdate, data
+00:00.577	ID:43	[INFO: Main      ] Starting Contiki-NG
+00:00.577	ID:43	[INFO: Main      ] - Routing: RPL Lite
+00:00.577	ID:43	[INFO: Main      ] - Net: sicslowpan
+00:00.577	ID:43	[INFO: Main      ] - MAC: CSMA
+00:00.577	ID:43	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.577	ID:43	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.577	ID:43	[INFO: Main      ] Node ID: 43
+00:00.577	ID:43	[INFO: Main      ] Link-layer address: 002b.002b.002b.002b
+00:00.577	ID:43	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22b:2b:2b:2b
+00:00.577	ID:43	[INFO: coap-server] Node 43 addr: fe80::22b:2b:2b:2b
+00:00.577	ID:43	[INFO: coap-server] Node 43: data-server role
+00:00.585	ID:57	[INFO: Main      ] Starting Contiki-NG
+00:00.585	ID:57	[INFO: Main      ] - Routing: RPL Lite
+00:00.585	ID:57	[INFO: Main      ] - Net: sicslowpan
+00:00.585	ID:57	[INFO: Main      ] - MAC: CSMA
+00:00.585	ID:57	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.585	ID:57	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.585	ID:57	[INFO: Main      ] Node ID: 57
+00:00.585	ID:57	[INFO: Main      ] Link-layer address: 0039.0039.0039.0039
+00:00.585	ID:57	[INFO: Main      ] Tentative link-local IPv6 address: fe80::239:39:39:39
+00:00.585	ID:57	[INFO: client-91-100] Node 57 addr: fe80::239:39:39:39
+00:00.587	ID:40	[INFO: Main      ] Starting Contiki-NG
+00:00.587	ID:40	[INFO: Main      ] - Routing: RPL Lite
+00:00.587	ID:40	[INFO: Main      ] - Net: sicslowpan
+00:00.587	ID:40	[INFO: Main      ] - MAC: CSMA
+00:00.587	ID:40	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.587	ID:40	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.587	ID:40	[INFO: Main      ] Node ID: 40
+00:00.587	ID:40	[INFO: Main      ] Link-layer address: 0028.0028.0028.0028
+00:00.587	ID:40	[INFO: Main      ] Tentative link-local IPv6 address: fe80::228:28:28:28
+00:00.587	ID:40	[INFO: coap-server] Node 40 addr: fe80::228:28:28:28
+00:00.587	ID:40	[INFO: coap-server] Node 40: data-server role
+00:00.589	ID:33	[INFO: Main      ] Starting Contiki-NG
+00:00.589	ID:33	[INFO: Main      ] - Routing: RPL Lite
+00:00.589	ID:33	[INFO: Main      ] - Net: sicslowpan
+00:00.589	ID:33	[INFO: Main      ] - MAC: CSMA
+00:00.589	ID:33	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.589	ID:33	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.589	ID:33	[INFO: Main      ] Node ID: 33
+00:00.589	ID:33	[INFO: Main      ] Link-layer address: 0021.0021.0021.0021
+00:00.589	ID:33	[INFO: Main      ] Tentative link-local IPv6 address: fe80::221:21:21:21
+00:00.589	ID:33	[INFO: coap-server] Node 33 addr: fe80::221:21:21:21
+00:00.589	ID:33	[INFO: coap-server] Node 33: data-server role
+00:00.594	ID:30	[INFO: Main      ] Starting Contiki-NG
+00:00.594	ID:30	[INFO: Main      ] - Routing: RPL Lite
+00:00.594	ID:30	[INFO: Main      ] - Net: sicslowpan
+00:00.594	ID:30	[INFO: Main      ] - MAC: CSMA
+00:00.594	ID:30	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.594	ID:30	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.594	ID:30	[INFO: Main      ] Node ID: 30
+00:00.594	ID:30	[INFO: Main      ] Link-layer address: 001e.001e.001e.001e
+00:00.594	ID:30	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21e:1e:1e:1e
+00:00.594	ID:30	[INFO: coap-server] Node 30 addr: fe80::21e:1e:1e:1e
+00:00.594	ID:30	[INFO: coap-server] Node 30: data-server role
+00:00.599	ID:3	[INFO: Main      ] Starting Contiki-NG
+00:00.599	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.599	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.599	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.599	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.599	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.599	ID:3	[INFO: Main      ] Node ID: 3
+00:00.599	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.599	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.599	ID:3	[INFO: coap-server] Node 3 addr: fe80::203:3:3:3
+00:00.599	ID:3	[INFO: coap-server] Node 3: Auth-Server role (BAPUF active)
+00:00.621	ID:47	[INFO: Main      ] Starting Contiki-NG
+00:00.621	ID:47	[INFO: Main      ] - Routing: RPL Lite
+00:00.621	ID:47	[INFO: Main      ] - Net: sicslowpan
+00:00.621	ID:47	[INFO: Main      ] - MAC: CSMA
+00:00.621	ID:47	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.621	ID:47	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.621	ID:47	[INFO: Main      ] Node ID: 47
+00:00.621	ID:47	[INFO: Main      ] Link-layer address: 002f.002f.002f.002f
+00:00.621	ID:47	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22f:2f:2f:2f
+00:00.621	ID:47	[INFO: coap-server] Node 47 addr: fe80::22f:2f:2f:2f
+00:00.621	ID:47	[INFO: coap-server] Node 47: data-server role
+00:00.625	ID:2	[INFO: Main      ] Starting Contiki-NG
+00:00.625	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.625	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.625	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.625	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.625	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.625	ID:2	[INFO: Main      ] Node ID: 2
+00:00.625	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.625	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.625	ID:2	[INFO: coap-server] Node 2 addr: fe80::202:2:2:2
+00:00.625	ID:2	[INFO: coap-server] Node 2: Auth-Server role (BAPUF active)
+00:00.633	ID:8	[INFO: Main      ] Starting Contiki-NG
+00:00.633	ID:8	[INFO: Main      ] - Routing: RPL Lite
+00:00.633	ID:8	[INFO: Main      ] - Net: sicslowpan
+00:00.633	ID:8	[INFO: Main      ] - MAC: CSMA
+00:00.633	ID:8	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.633	ID:8	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.633	ID:8	[INFO: Main      ] Node ID: 8
+00:00.633	ID:8	[INFO: Main      ] Link-layer address: 0008.0008.0008.0008
+00:00.633	ID:8	[INFO: Main      ] Tentative link-local IPv6 address: fe80::208:8:8:8
+00:00.633	ID:8	[INFO: coap-server] Node 8 addr: fe80::208:8:8:8
+00:00.633	ID:8	[INFO: coap-server] Node 8: data-server role
+00:00.671	ID:9	[INFO: Main      ] Starting Contiki-NG
+00:00.671	ID:9	[INFO: Main      ] - Routing: RPL Lite
+00:00.671	ID:9	[INFO: Main      ] - Net: sicslowpan
+00:00.671	ID:9	[INFO: Main      ] - MAC: CSMA
+00:00.671	ID:9	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.671	ID:9	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.671	ID:9	[INFO: Main      ] Node ID: 9
+00:00.671	ID:9	[INFO: Main      ] Link-layer address: 0009.0009.0009.0009
+00:00.671	ID:9	[INFO: Main      ] Tentative link-local IPv6 address: fe80::209:9:9:9
+00:00.671	ID:9	[INFO: coap-server] Node 9 addr: fe80::209:9:9:9
+00:00.671	ID:9	[INFO: coap-server] Node 9: data-server role
+00:00.674	ID:44	[INFO: Main      ] Starting Contiki-NG
+00:00.674	ID:44	[INFO: Main      ] - Routing: RPL Lite
+00:00.674	ID:44	[INFO: Main      ] - Net: sicslowpan
+00:00.674	ID:44	[INFO: Main      ] - MAC: CSMA
+00:00.674	ID:44	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.674	ID:44	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.674	ID:44	[INFO: Main      ] Node ID: 44
+00:00.674	ID:44	[INFO: Main      ] Link-layer address: 002c.002c.002c.002c
+00:00.674	ID:44	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22c:2c:2c:2c
+00:00.674	ID:44	[INFO: coap-server] Node 44 addr: fe80::22c:2c:2c:2c
+00:00.674	ID:44	[INFO: coap-server] Node 44: data-server role
+00:00.713	ID:55	[INFO: Main      ] Starting Contiki-NG
+00:00.713	ID:55	[INFO: Main      ] - Routing: RPL Lite
+00:00.713	ID:55	[INFO: Main      ] - Net: sicslowpan
+00:00.713	ID:55	[INFO: Main      ] - MAC: CSMA
+00:00.713	ID:55	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.713	ID:55	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.713	ID:55	[INFO: Main      ] Node ID: 55
+00:00.713	ID:55	[INFO: Main      ] Link-layer address: 0037.0037.0037.0037
+00:00.713	ID:55	[INFO: Main      ] Tentative link-local IPv6 address: fe80::237:37:37:37
+00:00.713	ID:55	[INFO: client-91-100] Node 55 addr: fe80::237:37:37:37
+00:00.750	ID:60	[INFO: Main      ] Starting Contiki-NG
+00:00.750	ID:60	[INFO: Main      ] - Routing: RPL Lite
+00:00.750	ID:60	[INFO: Main      ] - Net: sicslowpan
+00:00.750	ID:60	[INFO: Main      ] - MAC: CSMA
+00:00.750	ID:60	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.750	ID:60	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.750	ID:60	[INFO: Main      ] Node ID: 60
+00:00.750	ID:60	[INFO: Main      ] Link-layer address: 003c.003c.003c.003c
+00:00.750	ID:60	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23c:3c:3c:3c
+00:00.750	ID:60	[INFO: client-91-100] Node 60 addr: fe80::23c:3c:3c:3c
+00:00.753	ID:26	[INFO: Main      ] Starting Contiki-NG
+00:00.753	ID:26	[INFO: Main      ] - Routing: RPL Lite
+00:00.753	ID:26	[INFO: Main      ] - Net: sicslowpan
+00:00.753	ID:26	[INFO: Main      ] - MAC: CSMA
+00:00.753	ID:26	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.753	ID:26	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.753	ID:26	[INFO: Main      ] Node ID: 26
+00:00.753	ID:26	[INFO: Main      ] Link-layer address: 001a.001a.001a.001a
+00:00.753	ID:26	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21a:1a:1a:1a
+00:00.753	ID:26	[INFO: coap-server] Node 26 addr: fe80::21a:1a:1a:1a
+00:00.753	ID:26	[INFO: coap-server] Node 26: data-server role
+00:00.810	ID:37	[INFO: Main      ] Starting Contiki-NG
+00:00.810	ID:37	[INFO: Main      ] - Routing: RPL Lite
+00:00.810	ID:37	[INFO: Main      ] - Net: sicslowpan
+00:00.810	ID:37	[INFO: Main      ] - MAC: CSMA
+00:00.810	ID:37	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.810	ID:37	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.810	ID:37	[INFO: Main      ] Node ID: 37
+00:00.810	ID:37	[INFO: Main      ] Link-layer address: 0025.0025.0025.0025
+00:00.810	ID:37	[INFO: Main      ] Tentative link-local IPv6 address: fe80::225:25:25:25
+00:00.810	ID:37	[INFO: coap-server] Node 37 addr: fe80::225:25:25:25
+00:00.810	ID:37	[INFO: coap-server] Node 37: data-server role
+00:00.825	ID:38	[INFO: Main      ] Starting Contiki-NG
+00:00.825	ID:38	[INFO: Main      ] - Routing: RPL Lite
+00:00.825	ID:38	[INFO: Main      ] - Net: sicslowpan
+00:00.825	ID:38	[INFO: Main      ] - MAC: CSMA
+00:00.825	ID:38	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.825	ID:38	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.825	ID:38	[INFO: Main      ] Node ID: 38
+00:00.825	ID:38	[INFO: Main      ] Link-layer address: 0026.0026.0026.0026
+00:00.825	ID:38	[INFO: Main      ] Tentative link-local IPv6 address: fe80::226:26:26:26
+00:00.825	ID:38	[INFO: coap-server] Node 38 addr: fe80::226:26:26:26
+00:00.825	ID:38	[INFO: coap-server] Node 38: data-server role
+00:00.833	ID:6	[INFO: Main      ] Starting Contiki-NG
+00:00.833	ID:6	[INFO: Main      ] - Routing: RPL Lite
+00:00.833	ID:6	[INFO: Main      ] - Net: sicslowpan
+00:00.833	ID:6	[INFO: Main      ] - MAC: CSMA
+00:00.833	ID:6	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.833	ID:6	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.833	ID:6	[INFO: Main      ] Node ID: 6
+00:00.833	ID:6	[INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+00:00.833	ID:6	[INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+00:00.833	ID:6	[INFO: coap-server] Node 6 addr: fe80::206:6:6:6
+00:00.833	ID:6	[INFO: coap-server] Node 6: data-server role
+00:00.861	ID:25	[INFO: Main      ] Starting Contiki-NG
+00:00.861	ID:25	[INFO: Main      ] - Routing: RPL Lite
+00:00.861	ID:25	[INFO: Main      ] - Net: sicslowpan
+00:00.861	ID:25	[INFO: Main      ] - MAC: CSMA
+00:00.861	ID:25	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.861	ID:25	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.861	ID:25	[INFO: Main      ] Node ID: 25
+00:00.861	ID:25	[INFO: Main      ] Link-layer address: 0019.0019.0019.0019
+00:00.861	ID:25	[INFO: Main      ] Tentative link-local IPv6 address: fe80::219:19:19:19
+00:00.861	ID:25	[INFO: coap-server] Node 25 addr: fe80::219:19:19:19
+00:00.861	ID:25	[INFO: coap-server] Node 25: data-server role
+00:00.880	ID:59	[INFO: Main      ] Starting Contiki-NG
+00:00.880	ID:59	[INFO: Main      ] - Routing: RPL Lite
+00:00.880	ID:59	[INFO: Main      ] - Net: sicslowpan
+00:00.880	ID:59	[INFO: Main      ] - MAC: CSMA
+00:00.880	ID:59	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.880	ID:59	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.880	ID:59	[INFO: Main      ] Node ID: 59
+00:00.880	ID:59	[INFO: Main      ] Link-layer address: 003b.003b.003b.003b
+00:00.880	ID:59	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23b:3b:3b:3b
+00:00.880	ID:59	[INFO: client-91-100] Node 59 addr: fe80::23b:3b:3b:3b
+00:00.882	ID:48	[INFO: Main      ] Starting Contiki-NG
+00:00.882	ID:48	[INFO: Main      ] - Routing: RPL Lite
+00:00.882	ID:48	[INFO: Main      ] - Net: sicslowpan
+00:00.882	ID:48	[INFO: Main      ] - MAC: CSMA
+00:00.882	ID:48	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.882	ID:48	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.882	ID:48	[INFO: Main      ] Node ID: 48
+00:00.882	ID:48	[INFO: Main      ] Link-layer address: 0030.0030.0030.0030
+00:00.882	ID:48	[INFO: Main      ] Tentative link-local IPv6 address: fe80::230:30:30:30
+00:00.882	ID:48	[INFO: coap-server] Node 48 addr: fe80::230:30:30:30
+00:00.882	ID:48	[INFO: coap-server] Node 48: data-server role
+00:00.898	ID:12	[INFO: Main      ] Starting Contiki-NG
+00:00.898	ID:12	[INFO: Main      ] - Routing: RPL Lite
+00:00.898	ID:12	[INFO: Main      ] - Net: sicslowpan
+00:00.898	ID:12	[INFO: Main      ] - MAC: CSMA
+00:00.898	ID:12	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.898	ID:12	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.898	ID:12	[INFO: Main      ] Node ID: 12
+00:00.898	ID:12	[INFO: Main      ] Link-layer address: 000c.000c.000c.000c
+00:00.898	ID:12	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20c:c:c:c
+00:00.898	ID:12	[INFO: coap-server] Node 12 addr: fe80::20c:c:c:c
+00:00.898	ID:12	[INFO: coap-server] Node 12: data-server role
+00:00.905	ID:5	[INFO: Main      ] Starting Contiki-NG
+00:00.905	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.905	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.905	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.905	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.905	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.905	ID:5	[INFO: Main      ] Node ID: 5
+00:00.905	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.905	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.905	ID:5	[INFO: coap-server] Node 5 addr: fe80::205:5:5:5
+00:00.905	ID:5	[INFO: coap-server] Node 5: data-server role
+00:00.941	ID:29	[INFO: Main      ] Starting Contiki-NG
+00:00.941	ID:29	[INFO: Main      ] - Routing: RPL Lite
+00:00.941	ID:29	[INFO: Main      ] - Net: sicslowpan
+00:00.941	ID:29	[INFO: Main      ] - MAC: CSMA
+00:00.941	ID:29	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.941	ID:29	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.941	ID:29	[INFO: Main      ] Node ID: 29
+00:00.941	ID:29	[INFO: Main      ] Link-layer address: 001d.001d.001d.001d
+00:00.941	ID:29	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21d:1d:1d:1d
+00:00.941	ID:29	[INFO: coap-server] Node 29 addr: fe80::21d:1d:1d:1d
+00:00.941	ID:29	[INFO: coap-server] Node 29: data-server role
+00:00.966	ID:23	[INFO: Main      ] Starting Contiki-NG
+00:00.966	ID:23	[INFO: Main      ] - Routing: RPL Lite
+00:00.966	ID:23	[INFO: Main      ] - Net: sicslowpan
+00:00.966	ID:23	[INFO: Main      ] - MAC: CSMA
+00:00.966	ID:23	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.966	ID:23	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.966	ID:23	[INFO: Main      ] Node ID: 23
+00:00.966	ID:23	[INFO: Main      ] Link-layer address: 0017.0017.0017.0017
+00:00.966	ID:23	[INFO: Main      ] Tentative link-local IPv6 address: fe80::217:17:17:17
+00:00.966	ID:23	[INFO: coap-server] Node 23 addr: fe80::217:17:17:17
+00:00.966	ID:23	[INFO: coap-server] Node 23: data-server role
+00:00.972	ID:34	[INFO: Main      ] Starting Contiki-NG
+00:00.972	ID:34	[INFO: Main      ] - Routing: RPL Lite
+00:00.972	ID:34	[INFO: Main      ] - Net: sicslowpan
+00:00.972	ID:34	[INFO: Main      ] - MAC: CSMA
+00:00.972	ID:34	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.972	ID:34	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.972	ID:34	[INFO: Main      ] Node ID: 34
+00:00.972	ID:34	[INFO: Main      ] Link-layer address: 0022.0022.0022.0022
+00:00.972	ID:34	[INFO: Main      ] Tentative link-local IPv6 address: fe80::222:22:22:22
+00:00.972	ID:34	[INFO: coap-server] Node 34 addr: fe80::222:22:22:22
+00:00.972	ID:34	[INFO: coap-server] Node 34: data-server role
+00:00.978	ID:56	[INFO: Main      ] Starting Contiki-NG
+00:00.978	ID:56	[INFO: Main      ] - Routing: RPL Lite
+00:00.978	ID:56	[INFO: Main      ] - Net: sicslowpan
+00:00.978	ID:56	[INFO: Main      ] - MAC: CSMA
+00:00.978	ID:56	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.978	ID:56	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.978	ID:56	[INFO: Main      ] Node ID: 56
+00:00.978	ID:56	[INFO: Main      ] Link-layer address: 0038.0038.0038.0038
+00:00.978	ID:56	[INFO: Main      ] Tentative link-local IPv6 address: fe80::238:38:38:38
+00:00.978	ID:56	[INFO: client-91-100] Node 56 addr: fe80::238:38:38:38
+00:00.990	ID:49	[INFO: Main      ] Starting Contiki-NG
+00:00.990	ID:49	[INFO: Main      ] - Routing: RPL Lite
+00:00.990	ID:49	[INFO: Main      ] - Net: sicslowpan
+00:00.990	ID:49	[INFO: Main      ] - MAC: CSMA
+00:00.990	ID:49	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.990	ID:49	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.990	ID:49	[INFO: Main      ] Node ID: 49
+00:00.990	ID:49	[INFO: Main      ] Link-layer address: 0031.0031.0031.0031
+00:00.990	ID:49	[INFO: Main      ] Tentative link-local IPv6 address: fe80::231:31:31:31
+00:00.990	ID:49	[INFO: client-91-100] Node 49 addr: fe80::231:31:31:31
+00:00.995	ID:15	[INFO: Main      ] Starting Contiki-NG
+00:00.995	ID:15	[INFO: Main      ] - Routing: RPL Lite
+00:00.995	ID:15	[INFO: Main      ] - Net: sicslowpan
+00:00.995	ID:15	[INFO: Main      ] - MAC: CSMA
+00:00.995	ID:15	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.995	ID:15	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.995	ID:15	[INFO: Main      ] Node ID: 15
+00:00.995	ID:15	[INFO: Main      ] Link-layer address: 000f.000f.000f.000f
+00:00.995	ID:15	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20f:f:f:f
+00:00.995	ID:15	[INFO: coap-server] Node 15 addr: fe80::20f:f:f:f
+00:00.995	ID:15	[INFO: coap-server] Node 15: data-server role
+00:05.258	ID:50	
+00:05.376	ID:51	
+00:05.441	ID:53	
+00:05.467	ID:58	
+00:05.533	ID:54	
+00:05.552	ID:52	
+00:05.585	ID:57	
+00:05.713	ID:55	
+00:05.750	ID:60	
+00:05.880	ID:59	
+00:05.978	ID:56	
+00:05.990	ID:49	
+00:28.021	ID:2	[INFO: coap-server] [AS2] reg
+00:28.021	ID:2	
+00:28.074	ID:51	[51] sending reg ﾆﾒ AS-3
+00:28.074	ID:51	[51] reg: challenge payload received
+00:28.074	ID:51	[51] reg decoded: c_d=1 m_d=158 SEL=0
+00:28.074	ID:51	[51] R_d=0
+00:28.177	ID:2	[AS2] reg: client=51 c_d=1 SEL=0 m_d=158[INFO: coap-server] [AS2] reg1
+00:28.177	ID:2	
+00:28.243	ID:51	[51] sending reg1 ﾆﾒ AS-3
+00:28.243	ID:51	[51] reg1: Registered
+00:28.243	ID:51	 The CPU time and energy at the end of registration 0 for client 51 are 27.867112 and 1.721864
+00:28.304	ID:2	[AS2] reg1: client=51 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+00:28.304	ID:2	
+00:28.304	ID:2	attempt no. : 0
+00:28.304	ID:2	[AS2] auth: client 51 PASSED
+00:28.305	ID:2	[AS2] auth: token queued for GW (client=51)[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:28.397	ID:51	[51] sending auth ﾆﾒ AS-3
+00:28.397	ID:51	[51] auth: Ack=2 ts2=27 R_d_prime=0
+00:28.397	ID:51	 The CPU time and energy at the end of authentication 1 for client 51 are 0.154800 and 0.009541
+00:28.397	ID:51	 The CPU time and energy at the end of session key sharing 1 for client 51 are 0.000000 and 0.000000
+00:28.397	ID:51	[51] keyupdate: alpha=0
+00:28.405	ID:1	
+00:28.425	ID:1	[GW] keyupdate: invalid id_d=51
+00:28.425	ID:1	[GW] auth_token received
+00:28.444	ID:51	[51] sending keyupdate ﾆﾒ GW
+00:28.444	ID:51	[51] keyupdate: no/bad response
+00:28.481	ID:2	
+00:28.481	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:28.569	ID:51	[51] sending data ﾆﾒ GW
+00:28.569	ID:51	[51] data: no ACK
+00:28.586	ID:1	[GW] auth_token: invalid id_d=51
+00:28.586	ID:1	[GW] auth_token received
+00:28.640	ID:2	
+00:28.640	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:28.728	ID:1	[GW] auth_token: invalid id_d=51
+00:28.728	ID:1	[GW] auth_token received
+00:28.810	ID:2	
+00:28.810	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:28.911	ID:1	[GW] auth_token: invalid id_d=51
+00:28.911	ID:1	[GW] auth_token received
+00:28.967	ID:2	
+00:28.967	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.019	ID:1	[GW] auth_token: invalid id_d=51
+00:29.019	ID:1	[GW] auth_token received
+00:29.075	ID:2	
+00:29.075	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.149	ID:1	[GW] auth_token: invalid id_d=51
+00:29.149	ID:1	[GW] auth_token received
+00:29.219	ID:2	
+00:29.219	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.243	ID:1	[GW] auth_token: invalid id_d=51
+00:29.243	ID:1	[GW] auth_token received
+00:29.303	ID:2	
+00:29.303	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.360	ID:1	[GW] auth_token: invalid id_d=51
+00:29.360	ID:1	[GW] auth_token received
+00:29.402	ID:2	
+00:29.402	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.457	ID:1	[GW] auth_token: invalid id_d=51
+00:29.457	ID:1	[GW] auth_token received
+00:29.588	ID:2	
+00:29.588	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.668	ID:1	[GW] auth_token: invalid id_d=51
+00:29.668	ID:1	[GW] auth_token received
+00:29.738	ID:2	
+00:29.738	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.789	ID:1	[GW] auth_token: invalid id_d=51
+00:29.789	ID:1	[GW] auth_token received
+00:29.806	ID:2	
+00:29.806	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.900	ID:1	[GW] auth_token: invalid id_d=51
+00:29.900	ID:1	[GW] auth_token received
+00:29.962	ID:2	
+00:29.962	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:29.995	ID:1	[GW] auth_token: invalid id_d=51
+00:29.995	ID:1	[GW] auth_token received
+00:30.046	ID:2	[INFO: coap-server] [AS2] reg
+00:30.046	ID:2	
+00:30.067	ID:2	[AS2] reg: client=54 c_d=1 SEL=1 m_d=211
+00:30.067	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:30.158	ID:54	[54] sending reg ﾆﾒ AS-3
+00:30.158	ID:54	[54] reg: challenge payload received
+00:30.158	ID:54	[54] reg decoded: c_d=1 m_d=211 SEL=1
+00:30.158	ID:54	[54] R_d=0
+00:30.225	ID:2	[INFO: coap-server] [AS2] reg
+00:30.225	ID:2	
+00:30.262	ID:2	[AS2] reg: client=50 c_d=0 SEL=0 m_d=46[INFO: coap-server] [AS2] reg1
+00:30.262	ID:2	
+00:30.294	ID:1	[GW] auth_token: invalid id_d=51
+00:30.294	ID:1	[GW] auth_token received
+00:30.338	ID:50	[50] sending reg ﾆﾒ AS-3
+00:30.338	ID:50	[50] reg: challenge payload received
+00:30.338	ID:50	[50] reg decoded: c_d=0 m_d=46 SEL=0
+00:30.338	ID:50	[50] R_d=1
+00:30.420	ID:2	[AS2] reg1: client=54 R_as_d=0 R_d=0 phi=0 SEL=1
+00:30.420	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:30.484	ID:54	[54] sending reg1 ﾆﾒ AS-3
+00:30.484	ID:54	[54] reg1: Registered
+00:30.484	ID:54	 The CPU time and energy at the end of registration 0 for client 54 are 29.951368 and 1.850792
+00:30.539	ID:2	[INFO: coap-server] [AS2] reg
+00:30.539	ID:2	
+00:30.549	ID:1	[GW] auth_token: invalid id_d=51
+00:30.549	ID:1	[GW] auth_token received
+00:30.629	ID:2	[AS2] reg: client=49 c_d=0 SEL=0 m_d=200[INFO: coap-server] [AS2] reg1
+00:30.629	ID:2	
+00:30.659	ID:2	[AS2] reg1: client=50 R_as_d=0 R_d=1 phi=1 SEL=0
+00:30.659	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:30.678	ID:49	[49] sending reg ﾆﾒ AS-3
+00:30.678	ID:49	[49] reg: challenge payload received
+00:30.678	ID:49	[49] reg decoded: c_d=0 m_d=200 SEL=0
+00:30.678	ID:49	[49] R_d=0
+00:30.729	ID:2	[INFO: coap-server] [AS2] auth
+00:30.729	ID:2	
+00:30.729	ID:2	attempt no. : 0
+00:30.729	ID:2	[AS2] auth: client 54 PASSED
+00:30.755	ID:2	[AS2] auth: token queued for GW (client=54)[INFO: coap-server] [AS2] reg1
+00:30.755	ID:2	
+00:30.851	ID:1	[GW] auth_token: invalid id_d=51
+00:30.851	ID:1	[GW] auth_token received
+00:30.867	ID:50	[50] sending reg1 ﾆﾒ AS-3
+00:30.867	ID:50	[50] reg1: Registered
+00:30.867	ID:50	 The CPU time and energy at the end of registration 0 for client 50 are 30.609112 and 1.891422
+00:30.898	ID:2	[AS2] reg1: client=49 R_as_d=0 R_d=0 phi=0 SEL=0
+00:30.898	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=2)
+00:30.992	ID:49	[49] sending reg1 ﾆﾒ AS-3
+00:30.992	ID:49	[49] reg1: Registered
+00:30.992	ID:49	 The CPU time and energy at the end of registration 0 for client 49 are 30.002112 and 1.853759
+00:31.030	ID:54	[54] sending auth ﾆﾒ AS-3
+00:31.030	ID:54	[54] auth: Ack=2 ts2=30 R_d_prime=0
+00:31.030	ID:54	 The CPU time and energy at the end of authentication 1 for client 54 are 0.545800 and 0.033705
+00:31.030	ID:54	 The CPU time and energy at the end of session key sharing 1 for client 54 are 0.000000 and 0.000000
+00:31.030	ID:54	[54] keyupdate: alpha=0
+00:31.057	ID:1	[GW] auth_token: invalid id_d=51
+00:31.057	ID:1	[GW] auth_token received
+00:31.101	ID:2	
+00:31.101	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=2)
+00:31.236	ID:2	[INFO: coap-server] [AS2] reg
+00:31.236	ID:2	
+00:31.243	ID:1	[GW] auth_token: invalid id_d=51
+00:31.251	ID:1	[GW] keyupdate: invalid id_d=54
+00:31.251	ID:1	[GW] auth_token received
+00:31.358	ID:54	[54] sending keyupdate ﾆﾒ GW
+00:31.358	ID:54	[54] keyupdate: no/bad response
+00:31.431	ID:2	[AS2] reg: client=53 c_d=0 SEL=1 m_d=197
+00:31.431	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=2)
+00:31.478	ID:2	[INFO: coap-server] [AS2] auth
+00:31.478	ID:2	
+00:31.478	ID:2	attempt no. : 0
+00:31.478	ID:2	[AS2] auth: client 49 PASSED
+00:31.502	ID:53	[53] sending reg ﾆﾒ AS-3
+00:31.502	ID:53	[53] reg: challenge payload received
+00:31.502	ID:53	[53] reg decoded: c_d=0 m_d=197 SEL=1
+00:31.502	ID:53	[53] R_d=1
+00:31.574	ID:2	[AS2] auth: token queued for GW (client=49)[INFO: coap-server] [AS2] reg1
+00:31.574	ID:2	
+00:31.582	ID:1	[GW] auth_token: invalid id_d=51
+00:31.582	ID:1	[GW] auth_token received
+00:31.612	ID:54	[54] sending data ﾆﾒ GW
+00:31.612	ID:54	[54] data: no ACK
+00:31.646	ID:49	[49] sending auth ﾆﾒ AS-3
+00:31.646	ID:49	[49] auth: Ack=2 ts2=30 R_d_prime=0
+00:31.646	ID:49	 The CPU time and energy at the end of authentication 1 for client 49 are 0.654800 and 0.040432
+00:31.646	ID:49	 The CPU time and energy at the end of session key sharing 1 for client 49 are 0.000000 and 0.000000
+00:31.646	ID:49	[49] keyupdate: alpha=0
+00:31.687	ID:53	[53] sending reg1 ﾆﾒ AS-3
+00:31.687	ID:53	[53] reg1: Registered
+00:31.687	ID:53	 The CPU time and energy at the end of registration 0 for client 53 are 31.246112 and 1.930787
+00:31.704	ID:2	[AS2] reg1: client=53 R_as_d=0 R_d=1 phi=1 SEL=1
+00:31.704	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=3)
+00:31.714	ID:1	[GW] auth_token: invalid id_d=51
+00:31.735	ID:49	[49] sending keyupdate ﾆﾒ GW
+00:31.735	ID:49	[49] keyupdate: no/bad response
+00:31.807	ID:2	[INFO: coap-server] [AS2] auth
+00:31.807	ID:2	
+00:31.807	ID:2	attempt no. : 0
+00:31.807	ID:2	[AS2] auth: client 53 PASSED
+00:31.896	ID:1	[GW] keyupdate: invalid id_d=49
+00:31.896	ID:1	[GW] auth_token received
+00:31.920	ID:2	[AS2] auth: token queued for GW (client=53)
+00:31.920	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=4)
+00:31.947	ID:49	[49] sending data ﾆﾒ GW
+00:31.947	ID:49	[49] data: no ACK
+00:31.959	ID:53	[53] sending auth ﾆﾒ AS-3
+00:31.959	ID:53	[53] auth: Ack=2 ts2=31 R_d_prime=1
+00:31.959	ID:53	 The CPU time and energy at the end of authentication 1 for client 53 are 0.272800 and 0.016808
+00:31.959	ID:53	 The CPU time and energy at the end of session key sharing 1 for client 53 are 0.000000 and 0.000000
+00:31.959	ID:53	[53] keyupdate: alpha=0
+00:32.022	ID:1	[GW] auth_token: invalid id_d=51
+00:32.022	ID:1	[GW] auth_token received
+00:32.057	ID:2	
+00:32.057	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=4)
+00:32.061	ID:1	[GW] auth_token: invalid id_d=51
+00:32.088	ID:53	[53] sending keyupdate ﾆﾒ GW
+00:32.088	ID:53	[53] keyupdate: no/bad response
+00:32.115	ID:1	[GW] keyupdate: invalid id_d=53
+00:32.115	ID:1	[GW] auth_token received
+00:32.217	ID:53	[53] sending data ﾆﾒ GW
+00:32.217	ID:53	[53] data: no ACK
+00:32.290	ID:3	[INFO: coap-server] [AS3] reg
+00:32.290	ID:3	
+00:32.314	ID:3	[AS3] reg: client=60 c_d=1 SEL=0 m_d=132[INFO: coap-server] [AS3] reg
+00:32.314	ID:3	
+00:32.376	ID:59	[59] sending reg ﾆﾒ AS-3
+00:32.376	ID:59	[59] reg: challenge payload received
+00:32.376	ID:59	[59] reg decoded: c_d=1 m_d=244 SEL=1
+00:32.376	ID:59	[59] R_d=1
+00:32.382	ID:60	[60] sending reg ﾆﾒ AS-3
+00:32.382	ID:60	[60] reg: challenge payload received
+00:32.382	ID:60	[60] reg decoded: c_d=1 m_d=132 SEL=0
+00:32.382	ID:60	[60] R_d=1
+00:32.458	ID:3	[AS3] reg: client=59 c_d=1 SEL=1 m_d=244[INFO: coap-server] [AS3] reg1
+00:32.458	ID:3	
+00:32.480	ID:3	[AS3] reg1: client=59 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS3] reg1
+00:32.480	ID:3	
+00:32.521	ID:59	[59] sending reg1 ﾆﾒ AS-3
+00:32.521	ID:59	[59] reg1: Registered
+00:32.521	ID:59	 The CPU time and energy at the end of registration 0 for client 59 are 31.641112 and 1.955197
+00:32.597	ID:3	[AS3] reg1: client=60 R_as_d=1 R_d=1 phi=0 SEL=0[INFO: coap-server] [AS3] auth
+00:32.597	ID:3	
+00:32.597	ID:3	attempt no. : 0
+00:32.597	ID:3	[AS3] auth: client 59 PASSED
+00:32.598	ID:3	[AS3] auth: token queued for GW (client=59)[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=1)
+00:32.750	ID:3	[INFO: coap-server] [AS3] reg
+00:32.750	ID:3	
+00:32.857	ID:59	[59] sending auth ﾆﾒ AS-3
+00:32.857	ID:59	[59] auth: Ack=3 ts2=31 R_d_prime=1
+00:32.857	ID:59	 The CPU time and energy at the end of authentication 1 for client 59 are 0.336800 and 0.020784
+00:32.857	ID:59	 The CPU time and energy at the end of session key sharing 1 for client 59 are 0.000000 and 0.000000
+00:32.857	ID:59	[59] keyupdate: alpha=0
+00:32.875	ID:60	[60] sending reg1 ﾆﾒ AS-3
+00:32.875	ID:60	[60] reg1: Registered
+00:32.875	ID:60	 The CPU time and energy at the end of registration 0 for client 60 are 32.125368 and 1.985095
+00:32.922	ID:1	[GW] auth_token: invalid id_d=51
+00:32.922	ID:1	[GW] auth_token received
+00:32.987	ID:3	[AS3] reg: client=57 c_d=0 SEL=1 m_d=228
+00:32.987	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=1)
+00:33.014	ID:57	[57] sending reg ﾆﾒ AS-3
+00:33.014	ID:57	[57] reg: challenge payload received
+00:33.014	ID:57	[57] reg decoded: c_d=0 m_d=228 SEL=1
+00:33.014	ID:57	[57] R_d=0
+00:33.021	ID:1	[GW] auth_token: invalid id_d=59
+00:33.021	ID:1	[GW] auth_token received
+00:33.092	ID:3	
+00:33.092	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=1)
+00:33.161	ID:3	[INFO: coap-server] [AS3] reg1
+00:33.161	ID:3	
+00:33.200	ID:1	[GW] auth_token: invalid id_d=59
+00:33.232	ID:59	[59] sending keyupdate ﾆﾒ GW
+00:33.232	ID:59	[59] keyupdate: no/bad response
+00:33.272	ID:59	[59] sending data ﾆﾒ GW
+00:33.272	ID:59	[59] data: no ACK
+00:33.475	ID:1	[GW] keyupdate: invalid id_d=59
+00:33.475	ID:1	[GW] auth_token received
+00:33.549	ID:57	[57] sending reg1 ﾆﾒ AS-3
+00:33.549	ID:57	[57] reg1: Registered
+00:33.549	ID:57	 The CPU time and energy at the end of registration 0 for client 57 are 32.964568 and 2.036994
+00:33.574	ID:3	[AS3] reg1: client=57 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS3] auth
+00:33.574	ID:3	
+00:33.574	ID:3	attempt no. : 0
+00:33.574	ID:3	[AS3] auth: client 60 PASSED
+00:33.628	ID:3	[AS3] auth: token queued for GW (client=60)
+00:33.628	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=2)
+00:33.691	ID:1	[GW] auth_token: invalid id_d=59
+00:33.691	ID:1	[GW] auth_token received
+00:33.699	ID:60	[60] sending auth ﾆﾒ AS-3
+00:33.699	ID:60	[60] auth: Ack=3 ts2=32 R_d_prime=1
+00:33.699	ID:60	 The CPU time and energy at the end of authentication 1 for client 60 are 0.823640 and 0.050807
+00:33.699	ID:60	 The CPU time and energy at the end of session key sharing 1 for client 60 are 0.000000 and 0.000000
+00:33.699	ID:60	[60] keyupdate: alpha=0
+00:33.747	ID:1	[GW] auth_token: invalid id_d=59
+00:33.753	ID:3	
+00:33.753	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=2)
+00:33.784	ID:60	[60] sending keyupdate ﾆﾒ GW
+00:33.784	ID:60	[60] keyupdate: no/bad response
+00:33.913	ID:60	[60] sending data ﾆﾒ GW
+00:33.913	ID:60	[60] data: no ACK
+00:34.164	ID:3	[INFO: coap-server] [AS3] reg
+00:34.164	ID:3	
+00:34.249	ID:56	[56] sending reg ﾆﾒ AS-3
+00:34.249	ID:56	[56] reg: challenge payload received
+00:34.249	ID:56	[56] reg decoded: c_d=0 m_d=143 SEL=0
+00:34.249	ID:56	[56] R_d=1
+00:34.309	ID:2	[INFO: coap-server] [AS2] auth
+00:34.309	ID:2	
+00:34.309	ID:2	attempt no. : 0
+00:34.309	ID:2	[AS2] auth: client 50 PASSED
+00:34.332	ID:2	[AS2] auth: token queued for GW (client=50)[INFO: coap-server] [AS2] reg
+00:34.332	ID:2	
+00:34.337	ID:3	[AS3] reg: client=56 c_d=0 SEL=0 m_d=143[INFO: coap-server] [AS3] reg1
+00:34.337	ID:3	
+00:34.432	ID:50	[50] sending auth ﾆﾒ AS-3
+00:34.432	ID:50	[50] auth: Ack=2 ts2=33 R_d_prime=1
+00:34.432	ID:50	 The CPU time and energy at the end of authentication 1 for client 50 are 3.565800 and 0.220293
+00:34.432	ID:50	 The CPU time and energy at the end of session key sharing 1 for client 50 are 0.000000 and 0.000000
+00:34.432	ID:50	[50] keyupdate: alpha=0
+00:34.445	ID:1	[GW] keyupdate: invalid id_d=60
+00:34.486	ID:56	[56] sending reg1 ﾆﾒ AS-3
+00:34.486	ID:56	[56] reg1: Registered
+00:34.486	ID:56	 The CPU time and energy at the end of registration 0 for client 56 are 33.508672 and 2.070613
+00:34.492	ID:50	[50] sending keyupdate ﾆﾒ GW
+00:34.492	ID:50	[50] keyupdate: no/bad response
+00:34.545	ID:50	[50] sending data ﾆﾒ GW
+00:34.545	ID:50	[50] data: no ACK
+00:34.559	ID:3	[AS3] reg1: client=56 R_as_d=1 R_d=1 phi=0 SEL=0[INFO: coap-server] [AS3] auth
+00:34.559	ID:3	
+00:34.559	ID:3	attempt no. : 0
+00:34.559	ID:3	[AS3] auth: client 56 PASSED
+00:34.701	ID:56	[56] sending auth ﾆﾒ AS-3
+00:34.701	ID:56	[56] auth: Ack=3 ts2=33 R_d_prime=1
+00:34.701	ID:56	 The CPU time and energy at the end of authentication 1 for client 56 are 0.215240 and 0.013269
+00:34.701	ID:56	 The CPU time and energy at the end of session key sharing 1 for client 56 are 0.000000 and 0.000000
+00:34.701	ID:56	[56] keyupdate: alpha=0
+00:34.727	ID:1	[GW] keyupdate: invalid id_d=50
+00:34.754	ID:56	[56] sending keyupdate ﾆﾒ GW
+00:34.754	ID:56	[56] keyupdate: no/bad response
+00:34.822	ID:56	[56] sending data ﾆﾒ GW
+00:34.822	ID:56	[56] data: no ACK
+00:35.262	ID:3	[AS3] auth: token queued for GW (client=56)[INFO: coap-server] [AS3] reg
+00:35.262	ID:3	
+00:35.346	ID:55	[55] sending reg ﾆﾒ AS-3
+00:35.346	ID:55	[55] reg: challenge payload received
+00:35.346	ID:55	[55] reg decoded: c_d=0 m_d=151 SEL=1
+00:35.346	ID:55	[55] R_d=1
+00:35.471	ID:3	[AS3] reg: client=55 c_d=0 SEL=1 m_d=151[INFO: coap-server] [AS3] reg1
+00:35.471	ID:3	
+00:35.575	ID:1	[GW] keyupdate: invalid id_d=56
+00:35.575	ID:1	[GW] auth_token received
+00:35.595	ID:55	[55] sending reg1 ﾆﾒ AS-3
+00:35.595	ID:55	[55] reg1: Registered
+00:35.595	ID:55	 The CPU time and energy at the end of registration 0 for client 55 are 34.882368 and 2.155475
+00:35.677	ID:2	[AS2] reg: client=52 c_d=0 SEL=0 m_d=51
+00:35.677	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:35.711	ID:1	[GW] auth_token: invalid id_d=51
+00:35.711	ID:1	[GW] auth_token received
+00:35.743	ID:2	
+00:35.743	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:35.777	ID:1	[GW] auth_token: invalid id_d=51
+00:35.777	ID:1	[GW] auth_token received
+00:35.794	ID:3	[AS3] reg1: client=55 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS3] auth
+00:35.794	ID:3	
+00:35.794	ID:3	attempt no. : 0
+00:35.794	ID:3	[AS3] auth: client 55 PASSED
+00:35.826	ID:2	
+00:35.826	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:35.872	ID:1	[GW] auth_token: invalid id_d=51
+00:35.872	ID:1	[GW] auth_token received
+00:35.923	ID:2	
+00:35.923	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:35.997	ID:1	[GW] auth_token: invalid id_d=51
+00:35.997	ID:1	[GW] auth_token received
+00:36.036	ID:55	[55] sending auth ﾆﾒ AS-3
+00:36.036	ID:55	[55] auth: Ack=3 ts2=35 R_d_prime=1
+00:36.036	ID:55	 The CPU time and energy at the end of authentication 1 for client 55 are 0.440800 and 0.027194
+00:36.036	ID:55	 The CPU time and energy at the end of session key sharing 1 for client 55 are 0.000000 and 0.000000
+00:36.036	ID:55	[55] keyupdate: alpha=0
+00:36.055	ID:1	[GW] auth_token: invalid id_d=51
+00:36.061	ID:2	
+00:36.061	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.090	ID:55	[55] sending keyupdate ﾆﾒ GW
+00:36.090	ID:55	[55] keyupdate: no/bad response
+00:36.116	ID:1	[GW] keyupdate: invalid id_d=55
+00:36.116	ID:1	[GW] auth_token received
+00:36.179	ID:2	
+00:36.179	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.228	ID:1	[GW] auth_token: invalid id_d=51
+00:36.228	ID:1	[GW] auth_token received
+00:36.323	ID:55	[55] sending data ﾆﾒ GW
+00:36.323	ID:55	[55] data: no ACK
+00:36.418	ID:2	
+00:36.418	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.539	ID:1	[GW] auth_token: invalid id_d=51
+00:36.539	ID:1	[GW] auth_token received
+00:36.580	ID:2	
+00:36.580	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.647	ID:1	[GW] auth_token: invalid id_d=51
+00:36.647	ID:1	[GW] auth_token received
+00:36.731	ID:2	
+00:36.731	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.785	ID:1	[GW] auth_token: invalid id_d=51
+00:36.785	ID:1	[GW] auth_token received
+00:36.804	ID:2	
+00:36.804	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.842	ID:1	[GW] auth_token: invalid id_d=51
+00:36.842	ID:1	[GW] auth_token received
+00:36.903	ID:2	
+00:36.903	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:36.959	ID:1	[GW] auth_token: invalid id_d=51
+00:36.959	ID:1	[GW] auth_token received
+00:37.008	ID:2	
+00:37.008	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.061	ID:1	[GW] auth_token: invalid id_d=51
+00:37.061	ID:1	[GW] auth_token received
+00:37.093	ID:2	
+00:37.093	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.133	ID:1	[GW] auth_token: invalid id_d=51
+00:37.133	ID:1	[GW] auth_token received
+00:37.197	ID:2	
+00:37.197	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.251	ID:1	[GW] auth_token: invalid id_d=51
+00:37.251	ID:1	[GW] auth_token received
+00:37.273	ID:2	
+00:37.273	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.360	ID:1	[GW] auth_token: invalid id_d=51
+00:37.360	ID:1	[GW] auth_token received
+00:37.444	ID:2	
+00:37.444	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.468	ID:1	[GW] auth_token: invalid id_d=51
+00:37.468	ID:1	[GW] auth_token received
+00:37.507	ID:2	
+00:37.507	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.569	ID:1	[GW] auth_token: invalid id_d=51
+00:37.569	ID:1	[GW] auth_token received
+00:37.652	ID:3	[AS3] auth: token queued for GW (client=55)[INFO: coap-server] [AS3] auth
+00:37.652	ID:3	
+00:37.652	ID:3	attempt no. : 0
+00:37.652	ID:3	[AS3] auth: client 57 PASSED
+00:37.713	ID:2	
+00:37.713	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.777	ID:1	[GW] auth_token: invalid id_d=51
+00:37.777	ID:1	[GW] auth_token received
+00:37.826	ID:57	[57] sending auth ﾆﾒ AS-3
+00:37.826	ID:57	[57] auth: Ack=3 ts2=37 R_d_prime=0
+00:37.826	ID:57	 The CPU time and energy at the end of authentication 1 for client 57 are 4.277344 and 0.264263
+00:37.826	ID:57	 The CPU time and energy at the end of session key sharing 1 for client 57 are 0.000000 and 0.000000
+00:37.826	ID:57	[57] keyupdate: alpha=0
+00:37.849	ID:2	
+00:37.849	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:37.855	ID:1	[GW] auth_token: invalid id_d=51
+00:37.880	ID:57	[57] sending keyupdate ﾆﾒ GW
+00:37.880	ID:57	[57] keyupdate: no/bad response
+00:37.905	ID:1	[GW] keyupdate: invalid id_d=57
+00:37.905	ID:1	[GW] auth_token received
+00:37.941	ID:57	[57] sending data ﾆﾒ GW
+00:37.941	ID:57	[57] data: no ACK
+00:37.965	ID:2	
+00:37.965	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.076	ID:1	[GW] auth_token: invalid id_d=51
+00:38.076	ID:1	[GW] auth_token received
+00:38.122	ID:1	[GW] auth_token: invalid id_d=59
+00:38.122	ID:1	[GW] auth_token received
+00:38.135	ID:3	[AS3] auth: token queued for GW (client=57)
+00:38.135	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.180	ID:1	[GW] auth_token: invalid id_d=51
+00:38.180	ID:1	[GW] auth_token received
+00:38.186	ID:2	
+00:38.186	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.219	ID:3	
+00:38.219	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.252	ID:1	[GW] auth_token: invalid id_d=59
+00:38.252	ID:1	[GW] auth_token received
+00:38.273	ID:2	
+00:38.273	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.329	ID:1	[GW] auth_token: invalid id_d=51
+00:38.329	ID:1	[GW] auth_token received
+00:38.355	ID:1	[GW] auth_token: invalid id_d=51
+00:38.355	ID:1	[GW] auth_token received
+00:38.376	ID:2	
+00:38.376	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.431	ID:1	[GW] auth_token: invalid id_d=59
+00:38.431	ID:1	[GW] auth_token received
+00:38.461	ID:3	
+00:38.461	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.481	ID:2	
+00:38.481	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.517	ID:1	[GW] auth_token: invalid id_d=51
+00:38.517	ID:1	[GW] auth_token received
+00:38.525	ID:1	[GW] auth_token: invalid id_d=51
+00:38.525	ID:1	[GW] auth_token received
+00:38.566	ID:2	
+00:38.566	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.592	ID:3	
+00:38.592	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.642	ID:1	[GW] auth_token: invalid id_d=59
+00:38.642	ID:1	[GW] auth_token received
+00:38.717	ID:2	
+00:38.717	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.776	ID:1	[GW] auth_token: invalid id_d=51
+00:38.776	ID:1	[GW] auth_token received
+00:38.803	ID:3	
+00:38.803	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.843	ID:1	[GW] auth_token: invalid id_d=59
+00:38.843	ID:1	[GW] auth_token received
+00:38.909	ID:3	
+00:38.909	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:38.916	ID:1	[GW] auth_token: invalid id_d=59
+00:38.916	ID:1	[GW] auth_token received
+00:38.986	ID:2	
+00:38.986	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:38.997	ID:1	[GW] auth_token: invalid id_d=51
+00:38.997	ID:1	[GW] auth_token received
+00:39.025	ID:1	[GW] auth_token: invalid id_d=59
+00:39.025	ID:1	[GW] auth_token received
+00:39.045	ID:3	
+00:39.045	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.086	ID:2	
+00:39.086	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.121	ID:1	[GW] auth_token: invalid id_d=51
+00:39.121	ID:1	[GW] auth_token received
+00:39.148	ID:3	
+00:39.148	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.160	ID:1	[GW] auth_token: invalid id_d=59
+00:39.160	ID:1	[GW] auth_token received
+00:39.196	ID:1	[GW] auth_token: invalid id_d=51
+00:39.196	ID:1	[GW] auth_token received
+00:39.248	ID:3	
+00:39.248	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.251	ID:2	
+00:39.251	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.299	ID:1	[GW] auth_token: invalid id_d=59
+00:39.299	ID:1	[GW] auth_token received
+00:39.315	ID:1	[GW] auth_token: invalid id_d=59
+00:39.315	ID:1	[GW] auth_token received
+00:39.353	ID:3	
+00:39.353	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.356	ID:2	
+00:39.356	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.411	ID:1	[GW] auth_token: invalid id_d=51
+00:39.411	ID:1	[GW] auth_token received
+00:39.435	ID:1	[GW] auth_token: invalid id_d=59
+00:39.435	ID:1	[GW] auth_token received
+00:39.482	ID:3	
+00:39.482	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.504	ID:2	
+00:39.504	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.508	ID:1	[GW] auth_token: invalid id_d=51
+00:39.508	ID:1	[GW] auth_token received
+00:39.525	ID:1	[GW] auth_token: invalid id_d=59
+00:39.525	ID:1	[GW] auth_token received
+00:39.566	ID:3	
+00:39.566	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.575	ID:2	
+00:39.575	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.616	ID:1	[GW] auth_token: invalid id_d=51
+00:39.616	ID:1	[GW] auth_token received
+00:39.661	ID:1	[GW] auth_token: invalid id_d=51
+00:39.661	ID:1	[GW] auth_token received
+00:39.677	ID:2	
+00:39.677	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.698	ID:3	
+00:39.698	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.768	ID:1	[GW] auth_token: invalid id_d=59
+00:39.768	ID:1	[GW] auth_token received
+00:39.780	ID:1	[GW] auth_token: invalid id_d=51
+00:39.780	ID:1	[GW] auth_token received
+00:39.793	ID:2	
+00:39.793	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.835	ID:1	[GW] auth_token: invalid id_d=59
+00:39.835	ID:1	[GW] auth_token received
+00:39.855	ID:2	
+00:39.855	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.898	ID:3	
+00:39.898	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:39.910	ID:1	[GW] auth_token: invalid id_d=51
+00:39.910	ID:1	[GW] auth_token received
+00:39.928	ID:1	[GW] auth_token: invalid id_d=51
+00:39.928	ID:1	[GW] auth_token received
+00:39.978	ID:2	
+00:39.978	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:39.981	ID:3	
+00:39.981	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.025	ID:1	[GW] auth_token: invalid id_d=59
+00:40.025	ID:1	[GW] auth_token received
+00:40.092	ID:3	
+00:40.092	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.120	ID:1	[GW] auth_token: invalid id_d=59
+00:40.120	ID:1	[GW] auth_token received
+00:40.142	ID:1	[GW] auth_token: invalid id_d=51
+00:40.142	ID:1	[GW] auth_token received
+00:40.150	ID:2	
+00:40.150	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.206	ID:3	
+00:40.206	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.220	ID:1	[GW] auth_token: invalid id_d=59
+00:40.220	ID:1	[GW] auth_token received
+00:40.284	ID:2	
+00:40.284	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.293	ID:1	[GW] auth_token: invalid id_d=51
+00:40.293	ID:1	[GW] auth_token received
+00:40.370	ID:1	[GW] auth_token: invalid id_d=59
+00:40.370	ID:1	[GW] auth_token received
+00:40.381	ID:3	
+00:40.381	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.415	ID:2	
+00:40.415	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.471	ID:1	[GW] auth_token: invalid id_d=51
+00:40.471	ID:1	[GW] auth_token received
+00:40.489	ID:1	[GW] auth_token: invalid id_d=51
+00:40.489	ID:1	[GW] auth_token received
+00:40.521	ID:2	
+00:40.521	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.553	ID:1	[GW] auth_token: invalid id_d=59
+00:40.553	ID:1	[GW] auth_token received
+00:40.561	ID:3	
+00:40.561	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.593	ID:1	[GW] auth_token: invalid id_d=51
+00:40.593	ID:1	[GW] auth_token received
+00:40.632	ID:3	
+00:40.632	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.684	ID:2	
+00:40.684	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.699	ID:1	[GW] auth_token: invalid id_d=59
+00:40.699	ID:1	[GW] auth_token received
+00:40.758	ID:1	[GW] auth_token: invalid id_d=59
+00:40.758	ID:1	[GW] auth_token received
+00:40.808	ID:3	
+00:40.808	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:40.819	ID:2	
+00:40.819	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:40.869	ID:1	[GW] auth_token: invalid id_d=51
+00:40.869	ID:1	[GW] auth_token received
+00:40.884	ID:1	[GW] auth_token: invalid id_d=59
+00:40.884	ID:1	[GW] auth_token received
+00:40.946	ID:3	
+00:40.946	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.045	ID:2	
+00:41.045	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:41.057	ID:1	[GW] auth_token: invalid id_d=51
+00:41.057	ID:1	[GW] auth_token received
+00:41.079	ID:3	
+00:41.079	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.140	ID:1	[GW] auth_token: invalid id_d=59
+00:41.140	ID:1	[GW] auth_token received
+00:41.184	ID:3	
+00:41.184	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.213	ID:1	[GW] auth_token: invalid id_d=59
+00:41.213	ID:1	[GW] auth_token received
+00:41.275	ID:3	
+00:41.275	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.327	ID:1	[GW] auth_token: invalid id_d=59
+00:41.327	ID:1	[GW] auth_token received
+00:41.375	ID:1	[GW] auth_token: invalid id_d=59
+00:41.375	ID:1	[GW] auth_token received
+00:41.386	ID:3	
+00:41.386	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.456	ID:2	
+00:41.456	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:41.511	ID:1	[GW] auth_token: invalid id_d=51
+00:41.511	ID:1	[GW] auth_token received
+00:41.546	ID:3	
+00:41.546	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.555	ID:1	[GW] auth_token: invalid id_d=59
+00:41.555	ID:1	[GW] auth_token received
+00:41.601	ID:2	
+00:41.601	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:41.641	ID:1	[GW] auth_token: invalid id_d=51
+00:41.641	ID:1	[GW] auth_token received
+00:41.673	ID:1	[GW] auth_token: invalid id_d=59
+00:41.673	ID:1	[GW] auth_token received
+00:41.701	ID:2	
+00:41.701	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:41.730	ID:3	
+00:41.730	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.788	ID:1	[GW] auth_token: invalid id_d=51
+00:41.788	ID:1	[GW] auth_token received
+00:41.803	ID:1	[GW] auth_token: invalid id_d=59
+00:41.803	ID:1	[GW] auth_token received
+00:41.836	ID:3	
+00:41.836	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:41.868	ID:2	
+00:41.868	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:41.888	ID:1	[GW] auth_token: invalid id_d=51
+00:41.888	ID:1	[GW] auth_token received
+00:41.933	ID:1	[GW] auth_token: invalid id_d=59
+00:41.933	ID:1	[GW] auth_token received
+00:41.985	ID:2	
+00:41.985	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.049	ID:1	[GW] auth_token: invalid id_d=51
+00:42.049	ID:1	[GW] auth_token received
+00:42.097	ID:2	
+00:42.097	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.133	ID:3	
+00:42.133	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.154	ID:1	[GW] auth_token: invalid id_d=51
+00:42.154	ID:1	[GW] auth_token received
+00:42.185	ID:2	
+00:42.185	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.242	ID:1	[GW] auth_token: invalid id_d=51
+00:42.242	ID:1	[GW] auth_token received
+00:42.262	ID:1	[GW] auth_token: invalid id_d=59
+00:42.262	ID:1	[GW] auth_token received
+00:42.327	ID:3	
+00:42.327	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.330	ID:2	
+00:42.330	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.394	ID:1	[GW] auth_token: invalid id_d=51
+00:42.394	ID:1	[GW] auth_token received
+00:42.421	ID:3	
+00:42.421	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.462	ID:1	[GW] auth_token: invalid id_d=59
+00:42.462	ID:1	[GW] auth_token received
+00:42.471	ID:1	[GW] auth_token: invalid id_d=51
+00:42.471	ID:1	[GW] auth_token received
+00:42.519	ID:2	
+00:42.519	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.533	ID:3	
+00:42.533	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.576	ID:1	[GW] auth_token: invalid id_d=59
+00:42.576	ID:1	[GW] auth_token received
+00:42.589	ID:1	[GW] auth_token: invalid id_d=51
+00:42.589	ID:1	[GW] auth_token received
+00:42.604	ID:2	
+00:42.604	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.631	ID:3	
+00:42.631	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.690	ID:1	[GW] auth_token: invalid id_d=59
+00:42.690	ID:1	[GW] auth_token received
+00:42.718	ID:3	
+00:42.718	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.747	ID:1	[GW] auth_token: invalid id_d=59
+00:42.747	ID:1	[GW] auth_token received
+00:42.779	ID:1	[GW] auth_token: invalid id_d=51
+00:42.779	ID:1	[GW] auth_token received
+00:42.837	ID:2	
+00:42.837	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:42.846	ID:3	
+00:42.846	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.871	ID:1	[GW] auth_token: invalid id_d=59
+00:42.871	ID:1	[GW] auth_token received
+00:42.905	ID:3	
+00:42.905	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:42.933	ID:1	[GW] auth_token: invalid id_d=59
+00:42.933	ID:1	[GW] auth_token received
+00:42.976	ID:1	[GW] auth_token: invalid id_d=59
+00:42.976	ID:1	[GW] auth_token received
+00:42.979	ID:3	
+00:42.979	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.014	ID:2	
+00:43.014	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:43.054	ID:1	[GW] auth_token: invalid id_d=51
+00:43.054	ID:1	[GW] auth_token received
+00:43.094	ID:3	
+00:43.094	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.147	ID:1	[GW] auth_token: invalid id_d=59
+00:43.147	ID:1	[GW] auth_token received
+00:43.189	ID:3	
+00:43.189	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.219	ID:1	[GW] auth_token: invalid id_d=59
+00:43.219	ID:1	[GW] auth_token received
+00:43.263	ID:3	
+00:43.263	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.363	ID:1	[GW] auth_token: invalid id_d=59
+00:43.363	ID:1	[GW] auth_token received
+00:43.393	ID:1	[GW] auth_token: invalid id_d=59
+00:43.393	ID:1	[GW] auth_token received
+00:43.419	ID:2	
+00:43.419	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:43.430	ID:3	
+00:43.430	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.484	ID:1	[GW] auth_token: invalid id_d=51
+00:43.484	ID:1	[GW] auth_token received
+00:43.520	ID:2	
+00:43.520	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:43.571	ID:1	[GW] auth_token: invalid id_d=51
+00:43.571	ID:1	[GW] auth_token received
+00:43.597	ID:1	[GW] auth_token: invalid id_d=59
+00:43.597	ID:1	[GW] auth_token received
+00:43.621	ID:3	
+00:43.621	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.655	ID:2	
+00:43.655	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:43.718	ID:1	[GW] auth_token: invalid id_d=51
+00:43.718	ID:1	[GW] auth_token received
+00:43.723	ID:1	[GW] auth_token: invalid id_d=51
+00:43.723	ID:1	[GW] auth_token received
+00:43.760	ID:3	
+00:43.760	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.841	ID:1	[GW] auth_token: invalid id_d=59
+00:43.841	ID:1	[GW] auth_token received
+00:43.890	ID:3	
+00:43.890	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:43.908	ID:2	
+00:43.908	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.047	ID:1	[GW] auth_token: invalid id_d=59
+00:44.047	ID:1	[GW] auth_token received
+00:44.052	ID:1	[GW] auth_token: invalid id_d=59
+00:44.052	ID:1	[GW] auth_token received
+00:44.100	ID:2	
+00:44.100	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.110	ID:3	
+00:44.110	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.155	ID:1	[GW] auth_token: invalid id_d=51
+00:44.155	ID:1	[GW] auth_token received
+00:44.228	ID:2	
+00:44.228	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.245	ID:1	[GW] auth_token: invalid id_d=51
+00:44.245	ID:1	[GW] auth_token received
+00:44.313	ID:1	[GW] auth_token: invalid id_d=59
+00:44.313	ID:1	[GW] auth_token received
+00:44.316	ID:3	
+00:44.316	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.378	ID:1	[GW] auth_token: invalid id_d=51
+00:44.378	ID:1	[GW] auth_token received
+00:44.418	ID:3	
+00:44.418	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.444	ID:2	
+00:44.444	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.448	ID:1	[GW] auth_token: invalid id_d=59
+00:44.448	ID:1	[GW] auth_token received
+00:44.499	ID:1	[GW] auth_token: invalid id_d=59
+00:44.499	ID:1	[GW] auth_token received
+00:44.523	ID:3	
+00:44.523	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.541	ID:1	[GW] auth_token: invalid id_d=51
+00:44.541	ID:1	[GW] auth_token received
+00:44.567	ID:2	
+00:44.567	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.580	ID:3	
+00:44.580	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.649	ID:1	[GW] auth_token: invalid id_d=59
+00:44.649	ID:1	[GW] auth_token received
+00:44.713	ID:1	[GW] auth_token: invalid id_d=51
+00:44.713	ID:1	[GW] auth_token received
+00:44.735	ID:2	
+00:44.735	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.810	ID:1	[GW] auth_token: invalid id_d=59
+00:44.810	ID:1	[GW] auth_token received
+00:44.837	ID:3	
+00:44.837	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:44.864	ID:2	
+00:44.864	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.879	ID:1	[GW] auth_token: invalid id_d=51
+00:44.879	ID:1	[GW] auth_token received
+00:44.963	ID:2	
+00:44.963	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:44.970	ID:1	[GW] auth_token: invalid id_d=51
+00:44.970	ID:1	[GW] auth_token received
+00:45.010	ID:1	[GW] auth_token: invalid id_d=59
+00:45.010	ID:1	[GW] auth_token received
+00:45.044	ID:3	
+00:45.044	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.047	ID:2	
+00:45.047	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.098	ID:1	[GW] auth_token: invalid id_d=51
+00:45.098	ID:1	[GW] auth_token received
+00:45.152	ID:1	[GW] auth_token: invalid id_d=59
+00:45.152	ID:1	[GW] auth_token received
+00:45.163	ID:3	
+00:45.163	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.228	ID:1	[GW] auth_token: invalid id_d=51
+00:45.228	ID:1	[GW] auth_token received
+00:45.247	ID:2	
+00:45.247	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.267	ID:3	
+00:45.267	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.327	ID:1	[GW] auth_token: invalid id_d=59
+00:45.327	ID:1	[GW] auth_token received
+00:45.362	ID:3	
+00:45.362	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.376	ID:1	[GW] auth_token: invalid id_d=59
+00:45.376	ID:1	[GW] auth_token received
+00:45.419	ID:1	[GW] auth_token: invalid id_d=51
+00:45.419	ID:1	[GW] auth_token received
+00:45.446	ID:2	
+00:45.446	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.512	ID:1	[GW] auth_token: invalid id_d=59
+00:45.512	ID:1	[GW] auth_token received
+00:45.537	ID:3	
+00:45.537	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.579	ID:2	
+00:45.579	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.606	ID:1	[GW] auth_token: invalid id_d=51
+00:45.606	ID:1	[GW] auth_token received
+00:45.648	ID:2	
+00:45.648	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.677	ID:1	[GW] auth_token: invalid id_d=51
+00:45.677	ID:1	[GW] auth_token received
+00:45.694	ID:1	[GW] auth_token: invalid id_d=59
+00:45.694	ID:1	[GW] auth_token received
+00:45.716	ID:3	
+00:45.716	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.719	ID:2	
+00:45.719	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:45.744	ID:1	[GW] auth_token: invalid id_d=51
+00:45.744	ID:1	[GW] auth_token received
+00:45.758	ID:1	[GW] auth_token: invalid id_d=59
+00:45.758	ID:1	[GW] auth_token received
+00:45.823	ID:3	
+00:45.823	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:45.876	ID:1	[GW] auth_token: invalid id_d=51
+00:45.876	ID:1	[GW] auth_token received
+00:45.939	ID:2	
+00:45.939	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.001	ID:3	
+00:46.001	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.088	ID:1	[GW] auth_token: invalid id_d=59
+00:46.088	ID:1	[GW] auth_token received
+00:46.101	ID:1	[GW] auth_token: invalid id_d=59
+00:46.101	ID:1	[GW] auth_token received
+00:46.131	ID:2	
+00:46.131	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.182	ID:1	[GW] auth_token: invalid id_d=51
+00:46.182	ID:1	[GW] auth_token received
+00:46.225	ID:2	
+00:46.225	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.304	ID:1	[GW] auth_token: invalid id_d=51
+00:46.304	ID:1	[GW] auth_token received
+00:46.369	ID:2	
+00:46.369	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.385	ID:3	
+00:46.385	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.438	ID:1	[GW] auth_token: invalid id_d=51
+00:46.438	ID:1	[GW] auth_token received
+00:46.509	ID:1	[GW] auth_token: invalid id_d=59
+00:46.509	ID:1	[GW] auth_token received
+00:46.540	ID:3	
+00:46.540	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.561	ID:2	
+00:46.561	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.606	ID:1	[GW] auth_token: invalid id_d=51
+00:46.606	ID:1	[GW] auth_token received
+00:46.628	ID:1	[GW] auth_token: invalid id_d=51
+00:46.628	ID:1	[GW] auth_token received
+00:46.670	ID:3	
+00:46.670	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.688	ID:2	
+00:46.688	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.728	ID:1	[GW] auth_token: invalid id_d=59
+00:46.728	ID:1	[GW] auth_token received
+00:46.740	ID:3	
+00:46.740	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.759	ID:1	[GW] auth_token: invalid id_d=59
+00:46.759	ID:1	[GW] auth_token received
+00:46.783	ID:3	
+00:46.783	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.833	ID:1	[GW] auth_token: invalid id_d=59
+00:46.833	ID:1	[GW] auth_token received
+00:46.898	ID:3	
+00:46.898	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:46.927	ID:1	[GW] auth_token: invalid id_d=59
+00:46.927	ID:1	[GW] auth_token received
+00:46.940	ID:1	[GW] auth_token: invalid id_d=51
+00:46.940	ID:1	[GW] auth_token received
+00:46.965	ID:2	
+00:46.965	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:46.991	ID:3	
+00:46.991	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.013	ID:1	[GW] auth_token: invalid id_d=59
+00:47.013	ID:1	[GW] auth_token received
+00:47.075	ID:2	
+00:47.075	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.092	ID:1	[GW] auth_token: invalid id_d=51
+00:47.092	ID:1	[GW] auth_token received
+00:47.144	ID:1	[GW] auth_token: invalid id_d=59
+00:47.144	ID:1	[GW] auth_token received
+00:47.147	ID:3	
+00:47.147	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.189	ID:1	[GW] auth_token: invalid id_d=51
+00:47.189	ID:1	[GW] auth_token received
+00:47.268	ID:2	
+00:47.268	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.313	ID:3	
+00:47.313	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.356	ID:1	[GW] auth_token: invalid id_d=59
+00:47.356	ID:1	[GW] auth_token received
+00:47.420	ID:1	[GW] auth_token: invalid id_d=59
+00:47.420	ID:1	[GW] auth_token received
+00:47.457	ID:2	
+00:47.457	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.522	ID:1	[GW] auth_token: invalid id_d=51
+00:47.522	ID:1	[GW] auth_token received
+00:47.549	ID:2	
+00:47.549	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.590	ID:1	[GW] auth_token: invalid id_d=51
+00:47.590	ID:1	[GW] auth_token received
+00:47.606	ID:3	
+00:47.606	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.652	ID:1	[GW] auth_token: invalid id_d=51
+00:47.652	ID:1	[GW] auth_token received
+00:47.699	ID:3	
+00:47.699	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.709	ID:2	
+00:47.709	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.765	ID:1	[GW] auth_token: invalid id_d=59
+00:47.765	ID:1	[GW] auth_token received
+00:47.773	ID:1	[GW] auth_token: invalid id_d=59
+00:47.773	ID:1	[GW] auth_token received
+00:47.826	ID:2	
+00:47.826	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.842	ID:3	
+00:47.842	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:47.859	ID:1	[GW] auth_token: invalid id_d=51
+00:47.859	ID:1	[GW] auth_token received
+00:47.918	ID:2	
+00:47.918	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:47.923	ID:1	[GW] auth_token: invalid id_d=51
+00:47.923	ID:1	[GW] auth_token received
+00:47.982	ID:1	[GW] auth_token: invalid id_d=59
+00:47.982	ID:1	[GW] auth_token received
+00:47.992	ID:3	
+00:47.992	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.060	ID:2	
+00:48.060	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.064	ID:1	[GW] auth_token: invalid id_d=51
+00:48.064	ID:1	[GW] auth_token received
+00:48.099	ID:3	
+00:48.099	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.129	ID:1	[GW] auth_token: invalid id_d=59
+00:48.129	ID:1	[GW] auth_token received
+00:48.185	ID:2	
+00:48.185	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.251	ID:1	[GW] auth_token: invalid id_d=51
+00:48.251	ID:1	[GW] auth_token received
+00:48.263	ID:1	[GW] auth_token: invalid id_d=51
+00:48.263	ID:1	[GW] auth_token received
+00:48.296	ID:3	
+00:48.296	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.363	ID:2	
+00:48.363	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.372	ID:1	[GW] auth_token: invalid id_d=59
+00:48.372	ID:1	[GW] auth_token received
+00:48.428	ID:1	[GW] auth_token: invalid id_d=59
+00:48.428	ID:1	[GW] auth_token received
+00:48.448	ID:3	
+00:48.448	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.487	ID:1	[GW] auth_token: invalid id_d=51
+00:48.487	ID:1	[GW] auth_token received
+00:48.494	ID:2	
+00:48.494	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.557	ID:3	
+00:48.557	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.601	ID:1	[GW] auth_token: invalid id_d=59
+00:48.601	ID:1	[GW] auth_token received
+00:48.609	ID:1	[GW] auth_token: invalid id_d=59
+00:48.609	ID:1	[GW] auth_token received
+00:48.669	ID:3	
+00:48.669	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.693	ID:2	
+00:48.693	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.752	ID:1	[GW] auth_token: invalid id_d=51
+00:48.752	ID:1	[GW] auth_token received
+00:48.788	ID:1	[GW] auth_token: invalid id_d=59
+00:48.788	ID:1	[GW] auth_token received
+00:48.806	ID:2	
+00:48.806	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:48.873	ID:3	
+00:48.873	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:48.916	ID:1	[GW] auth_token: invalid id_d=51
+00:48.916	ID:1	[GW] auth_token received
+00:48.938	ID:1	[GW] auth_token: invalid id_d=51
+00:48.938	ID:1	[GW] auth_token received
+00:48.995	ID:3	
+00:48.995	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.023	ID:1	[GW] auth_token: invalid id_d=59
+00:49.023	ID:1	[GW] auth_token received
+00:49.088	ID:3	
+00:49.088	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.153	ID:1	[GW] auth_token: invalid id_d=59
+00:49.153	ID:1	[GW] auth_token received
+00:49.179	ID:2	
+00:49.179	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.190	ID:3	
+00:49.190	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.220	ID:1	[GW] auth_token: invalid id_d=59
+00:49.220	ID:1	[GW] auth_token received
+00:49.225	ID:1	[GW] auth_token: invalid id_d=59
+00:49.225	ID:1	[GW] auth_token received
+00:49.251	ID:3	
+00:49.251	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.254	ID:2	
+00:49.254	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.342	ID:1	[GW] auth_token: invalid id_d=51
+00:49.342	ID:1	[GW] auth_token received
+00:49.372	ID:1	[GW] auth_token: invalid id_d=59
+00:49.372	ID:1	[GW] auth_token received
+00:49.386	ID:3	
+00:49.386	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.429	ID:2	
+00:49.429	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.454	ID:1	[GW] auth_token: invalid id_d=51
+00:49.454	ID:1	[GW] auth_token received
+00:49.472	ID:1	[GW] auth_token: invalid id_d=59
+00:49.472	ID:1	[GW] auth_token received
+00:49.491	ID:3	
+00:49.491	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.507	ID:2	
+00:49.507	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.548	ID:1	[GW] auth_token: invalid id_d=51
+00:49.548	ID:1	[GW] auth_token received
+00:49.586	ID:3	
+00:49.586	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.611	ID:1	[GW] auth_token: invalid id_d=59
+00:49.611	ID:1	[GW] auth_token received
+00:49.656	ID:3	
+00:49.656	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.680	ID:1	[GW] auth_token: invalid id_d=59
+00:49.680	ID:1	[GW] auth_token received
+00:49.690	ID:1	[GW] auth_token: invalid id_d=59
+00:49.690	ID:1	[GW] auth_token received
+00:49.722	ID:2	
+00:49.722	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.748	ID:1	[GW] auth_token: invalid id_d=51
+00:49.748	ID:1	[GW] auth_token received
+00:49.767	ID:3	
+00:49.767	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.840	ID:2	
+00:49.840	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:49.852	ID:1	[GW] auth_token: invalid id_d=51
+00:49.852	ID:1	[GW] auth_token received
+00:49.891	ID:3	
+00:49.891	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:49.912	ID:1	[GW] auth_token: invalid id_d=59
+00:49.912	ID:1	[GW] auth_token received
+00:49.981	ID:2	
+00:49.981	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.043	ID:1	[GW] auth_token: invalid id_d=51
+00:50.043	ID:1	[GW] auth_token received
+00:50.050	ID:1	[GW] auth_token: invalid id_d=59
+00:50.050	ID:1	[GW] auth_token received
+00:50.097	ID:3	
+00:50.097	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.107	ID:2	
+00:50.107	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.178	ID:1	[GW] auth_token: invalid id_d=51
+00:50.178	ID:1	[GW] auth_token received
+00:50.232	ID:1	[GW] auth_token: invalid id_d=51
+00:50.232	ID:1	[GW] auth_token received
+00:50.245	ID:2	
+00:50.245	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.305	ID:3	
+00:50.305	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.314	ID:1	[GW] auth_token: invalid id_d=59
+00:50.314	ID:1	[GW] auth_token received
+00:50.341	ID:2	
+00:50.341	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.392	ID:1	[GW] auth_token: invalid id_d=51
+00:50.392	ID:1	[GW] auth_token received
+00:50.397	ID:1	[GW] auth_token: invalid id_d=51
+00:50.397	ID:1	[GW] auth_token received
+00:50.441	ID:3	
+00:50.441	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.450	ID:2	
+00:50.450	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.494	ID:1	[GW] auth_token: invalid id_d=59
+00:50.494	ID:1	[GW] auth_token received
+00:50.558	ID:2	
+00:50.558	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.604	ID:1	[GW] auth_token: invalid id_d=51
+00:50.604	ID:1	[GW] auth_token received
+00:50.615	ID:1	[GW] auth_token: invalid id_d=51
+00:50.615	ID:1	[GW] auth_token received
+00:50.659	ID:3	
+00:50.659	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.662	ID:2	
+00:50.662	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.733	ID:1	[GW] auth_token: invalid id_d=59
+00:50.733	ID:1	[GW] auth_token received
+00:50.743	ID:1	[GW] auth_token: invalid id_d=59
+00:50.743	ID:1	[GW] auth_token received
+00:50.771	ID:2	
+00:50.771	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.781	ID:3	
+00:50.781	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.817	ID:1	[GW] auth_token: invalid id_d=51
+00:50.817	ID:1	[GW] auth_token received
+00:50.867	ID:1	[GW] auth_token: invalid id_d=51
+00:50.867	ID:1	[GW] auth_token received
+00:50.912	ID:3	
+00:50.912	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:50.952	ID:2	
+00:50.952	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:50.992	ID:1	[GW] auth_token: invalid id_d=59
+00:50.992	ID:1	[GW] auth_token received
+00:51.019	ID:1	[GW] auth_token: invalid id_d=59
+00:51.019	ID:1	[GW] auth_token received
+00:51.073	ID:2	
+00:51.073	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.087	ID:3	
+00:51.087	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:51.150	ID:1	[GW] auth_token: invalid id_d=51
+00:51.150	ID:1	[GW] auth_token received
+00:51.166	ID:1	[GW] auth_token: invalid id_d=51
+00:51.166	ID:1	[GW] auth_token received
+00:51.193	ID:2	
+00:51.193	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.278	ID:3	
+00:51.278	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:51.294	ID:1	[GW] auth_token: invalid id_d=59
+00:51.294	ID:1	[GW] auth_token received
+00:51.329	ID:2	
+00:51.329	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.387	ID:1	[GW] auth_token: invalid id_d=51
+00:51.387	ID:1	[GW] auth_token received
+00:51.392	ID:1	[GW] auth_token: invalid id_d=51
+00:51.392	ID:1	[GW] auth_token received
+00:51.424	ID:3	
+00:51.424	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:51.449	ID:2	
+00:51.449	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.524	ID:1	[GW] auth_token: invalid id_d=59
+00:51.524	ID:1	[GW] auth_token received
+00:51.578	ID:2	
+00:51.578	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.617	ID:1	[GW] auth_token: invalid id_d=51
+00:51.617	ID:1	[GW] auth_token received
+00:51.656	ID:1	[GW] auth_token: invalid id_d=59
+00:51.656	ID:1	[GW] auth_token received
+00:51.693	ID:3	
+00:51.693	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:51.709	ID:2	
+00:51.709	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:51.807	ID:1	[GW] auth_token: invalid id_d=51
+00:51.807	ID:1	[GW] auth_token received
+00:51.822	ID:3	
+00:51.822	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:51.839	ID:1	[GW] auth_token: invalid id_d=59
+00:51.839	ID:1	[GW] auth_token received
+00:51.893	ID:2	
+00:51.893	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.004	ID:1	[GW] auth_token: invalid id_d=51
+00:52.004	ID:1	[GW] auth_token received
+00:52.048	ID:2	
+00:52.048	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.100	ID:1	[GW] auth_token: invalid id_d=51
+00:52.100	ID:1	[GW] auth_token received
+00:52.121	ID:1	[GW] auth_token: invalid id_d=51
+00:52.121	ID:1	[GW] auth_token received
+00:52.128	ID:3	[INFO: coap-server] [AS3] reg
+00:52.128	ID:3	
+00:52.137	ID:2	
+00:52.137	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.185	ID:3	[AS3] reg: client=58 c_d=0 SEL=1 m_d=174
+00:52.185	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:52.231	ID:1	[GW] auth_token: invalid id_d=59
+00:52.231	ID:1	[GW] auth_token received
+00:52.282	ID:58	[58] sending reg ﾆﾒ AS-3
+00:52.282	ID:58	[58] reg: challenge payload received
+00:52.282	ID:58	[58] reg decoded: c_d=0 m_d=174 SEL=1
+00:52.282	ID:58	[58] R_d=1
+00:52.288	ID:2	
+00:52.288	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.308	ID:1	[GW] auth_token: invalid id_d=51
+00:52.308	ID:1	[GW] auth_token received
+00:52.325	ID:1	[GW] auth_token: invalid id_d=59
+00:52.325	ID:1	[GW] auth_token received
+00:52.389	ID:3	
+00:52.389	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:52.441	ID:3	[INFO: coap-server] [AS3] reg1
+00:52.441	ID:3	
+00:52.449	ID:1	[GW] auth_token: invalid id_d=51
+00:52.449	ID:1	[GW] auth_token received
+00:52.464	ID:2	
+00:52.464	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.518	ID:1	[GW] auth_token: invalid id_d=59
+00:52.518	ID:1	[GW] auth_token received
+00:52.554	ID:58	[58] sending reg1 ﾆﾒ AS-3
+00:52.554	ID:58	[58] reg1: Registered
+00:52.554	ID:58	 The CPU time and energy at the end of registration 0 for client 58 are 52.087368 and 3.218777
+00:52.583	ID:2	
+00:52.583	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.586	ID:3	[AS3] reg1: client=58 R_as_d=1 R_d=1 phi=0 SEL=1
+00:52.586	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=5)
+00:52.681	ID:1	[GW] auth_token: invalid id_d=51
+00:52.681	ID:1	[GW] auth_token received
+00:52.749	ID:1	[GW] auth_token: invalid id_d=59
+00:52.749	ID:1	[GW] auth_token received
+00:52.757	ID:3	[INFO: coap-server] [AS3] auth
+00:52.757	ID:3	
+00:52.757	ID:3	attempt no. : 0
+00:52.757	ID:3	[AS3] auth: client 58 PASSED
+00:52.797	ID:3	[AS3] auth: token queued for GW (client=58)
+00:52.797	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:52.805	ID:2	
+00:52.805	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.865	ID:1	[GW] auth_token: invalid id_d=51
+00:52.865	ID:1	[GW] auth_token received
+00:52.873	ID:1	[GW] auth_token: invalid id_d=59
+00:52.873	ID:1	[GW] auth_token received
+00:52.890	ID:58	[58] sending auth ﾆﾒ AS-3
+00:52.890	ID:58	[58] auth: Ack=3 ts2=52 R_d_prime=1
+00:52.890	ID:58	 The CPU time and energy at the end of authentication 1 for client 58 are 0.335800 and 0.020727
+00:52.890	ID:58	 The CPU time and energy at the end of session key sharing 1 for client 58 are 0.000000 and 0.000000
+00:52.890	ID:58	[58] keyupdate: alpha=0
+00:52.901	ID:3	
+00:52.901	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:52.910	ID:2	
+00:52.910	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:52.935	ID:1	[GW] auth_token: invalid id_d=51
+00:52.935	ID:1	[GW] auth_token received
+00:53.002	ID:1	[GW] auth_token: invalid id_d=51
+00:53.009	ID:2	
+00:53.009	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.061	ID:58	[58] sending keyupdate ﾆﾒ GW
+00:53.061	ID:58	[58] keyupdate: no/bad response
+00:53.068	ID:1	[GW] keyupdate: invalid id_d=58
+00:53.068	ID:1	[GW] auth_token received
+00:53.082	ID:2	
+00:53.082	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.220	ID:1	[GW] auth_token: invalid id_d=51
+00:53.220	ID:1	[GW] auth_token received
+00:53.293	ID:1	[GW] auth_token: invalid id_d=51
+00:53.293	ID:1	[GW] auth_token received
+00:53.299	ID:2	
+00:53.299	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.348	ID:1	[GW] auth_token: invalid id_d=59
+00:53.348	ID:1	[GW] auth_token received
+00:53.351	ID:3	
+00:53.351	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.380	ID:58	[58] sending data ﾆﾒ GW
+00:53.380	ID:58	[58] data: no ACK
+00:53.424	ID:1	[GW] auth_token: invalid id_d=51
+00:53.424	ID:1	[GW] auth_token received
+00:53.476	ID:3	
+00:53.476	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.486	ID:2	
+00:53.486	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.513	ID:1	[GW] auth_token: invalid id_d=59
+00:53.513	ID:1	[GW] auth_token received
+00:53.526	ID:3	
+00:53.526	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.561	ID:1	[GW] auth_token: invalid id_d=59
+00:53.561	ID:1	[GW] auth_token received
+00:53.569	ID:1	[GW] auth_token: invalid id_d=59
+00:53.569	ID:1	[GW] auth_token received
+00:53.607	ID:2	
+00:53.607	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.628	ID:1	[GW] auth_token: invalid id_d=51
+00:53.628	ID:1	[GW] auth_token received
+00:53.665	ID:3	
+00:53.665	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.746	ID:2	
+00:53.746	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.763	ID:1	[GW] auth_token: invalid id_d=51
+00:53.763	ID:1	[GW] auth_token received
+00:53.794	ID:3	
+00:53.794	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.806	ID:1	[GW] auth_token: invalid id_d=59
+00:53.806	ID:1	[GW] auth_token received
+00:53.854	ID:1	[GW] auth_token: invalid id_d=51
+00:53.854	ID:1	[GW] auth_token received
+00:53.895	ID:2	
+00:53.895	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:53.904	ID:3	
+00:53.904	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:53.951	ID:1	[GW] auth_token: invalid id_d=59
+00:53.951	ID:1	[GW] auth_token received
+00:53.960	ID:1	[GW] auth_token: invalid id_d=51
+00:53.960	ID:1	[GW] auth_token received
+00:54.018	ID:2	
+00:54.018	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.029	ID:3	
+00:54.029	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.089	ID:1	[GW] auth_token: invalid id_d=59
+00:54.089	ID:1	[GW] auth_token received
+00:54.143	ID:2	
+00:54.143	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.167	ID:1	[GW] auth_token: invalid id_d=51
+00:54.167	ID:1	[GW] auth_token received
+00:54.205	ID:1	[GW] auth_token: invalid id_d=59
+00:54.205	ID:1	[GW] auth_token received
+00:54.208	ID:3	
+00:54.208	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.271	ID:2	
+00:54.271	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.286	ID:1	[GW] auth_token: invalid id_d=51
+00:54.286	ID:1	[GW] auth_token received
+00:54.332	ID:1	[GW] auth_token: invalid id_d=59
+00:54.332	ID:1	[GW] auth_token received
+00:54.369	ID:2	
+00:54.369	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.430	ID:1	[GW] auth_token: invalid id_d=51
+00:54.430	ID:1	[GW] auth_token received
+00:54.477	ID:3	
+00:54.477	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.520	ID:2	
+00:54.520	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.554	ID:1	[GW] auth_token: invalid id_d=51
+00:54.554	ID:1	[GW] auth_token received
+00:54.607	ID:1	[GW] auth_token: invalid id_d=59
+00:54.607	ID:1	[GW] auth_token received
+00:54.616	ID:3	
+00:54.616	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.673	ID:1	[GW] auth_token: invalid id_d=51
+00:54.673	ID:1	[GW] auth_token received
+00:54.721	ID:3	
+00:54.721	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.744	ID:2	
+00:54.744	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.777	ID:1	[GW] auth_token: invalid id_d=59
+00:54.777	ID:1	[GW] auth_token received
+00:54.816	ID:1	[GW] auth_token: invalid id_d=51
+00:54.816	ID:1	[GW] auth_token received
+00:54.842	ID:2	
+00:54.842	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.897	ID:3	
+00:54.897	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:54.901	ID:1	[GW] auth_token: invalid id_d=59
+00:54.901	ID:1	[GW] auth_token received
+00:54.947	ID:2	
+00:54.947	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:54.961	ID:1	[GW] auth_token: invalid id_d=51
+00:54.961	ID:1	[GW] auth_token received
+00:54.992	ID:1	[GW] auth_token: invalid id_d=59
+00:54.992	ID:1	[GW] auth_token received
+00:55.020	ID:2	
+00:55.020	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.058	ID:1	[GW] auth_token: invalid id_d=51
+00:55.058	ID:1	[GW] auth_token received
+00:55.070	ID:3	
+00:55.070	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.104	ID:1	[GW] auth_token: invalid id_d=51
+00:55.104	ID:1	[GW] auth_token received
+00:55.137	ID:2	
+00:55.137	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.159	ID:3	
+00:55.159	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.183	ID:1	[GW] auth_token: invalid id_d=59
+00:55.183	ID:1	[GW] auth_token received
+00:55.226	ID:3	
+00:55.226	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.294	ID:1	[GW] auth_token: invalid id_d=59
+00:55.294	ID:1	[GW] auth_token received
+00:55.327	ID:3	
+00:55.327	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.355	ID:1	[GW] auth_token: invalid id_d=59
+00:55.355	ID:1	[GW] auth_token received
+00:55.390	ID:2	
+00:55.390	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.457	ID:1	[GW] auth_token: invalid id_d=51
+00:55.457	ID:1	[GW] auth_token received
+00:55.489	ID:3	
+00:55.489	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.522	ID:1	[GW] auth_token: invalid id_d=59
+00:55.522	ID:1	[GW] auth_token received
+00:55.549	ID:2	
+00:55.549	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.560	ID:1	[GW] auth_token: invalid id_d=51
+00:55.560	ID:1	[GW] auth_token received
+00:55.620	ID:1	[GW] auth_token: invalid id_d=59
+00:55.620	ID:1	[GW] auth_token received
+00:55.634	ID:3	
+00:55.634	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.684	ID:2	
+00:55.684	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.698	ID:1	[GW] auth_token: invalid id_d=51
+00:55.698	ID:1	[GW] auth_token received
+00:55.738	ID:3	
+00:55.738	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.785	ID:1	[GW] auth_token: invalid id_d=59
+00:55.785	ID:1	[GW] auth_token received
+00:55.824	ID:1	[GW] auth_token: invalid id_d=51
+00:55.824	ID:1	[GW] auth_token received
+00:55.836	ID:2	
+00:55.836	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.922	ID:1	[GW] auth_token: invalid id_d=59
+00:55.922	ID:1	[GW] auth_token received
+00:55.961	ID:2	
+00:55.961	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:55.964	ID:3	
+00:55.964	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:55.988	ID:1	[GW] auth_token: invalid id_d=51
+00:55.988	ID:1	[GW] auth_token received
+00:56.037	ID:3	
+00:56.037	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:56.073	ID:1	[GW] auth_token: invalid id_d=59
+00:56.073	ID:1	[GW] auth_token received
+00:56.084	ID:1	[GW] auth_token: invalid id_d=59
+00:56.084	ID:1	[GW] auth_token received
+00:56.130	ID:3	
+00:56.130	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:56.146	ID:2	
+00:56.146	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.221	ID:1	[GW] auth_token: invalid id_d=51
+00:56.221	ID:1	[GW] auth_token received
+00:56.228	ID:1	[GW] auth_token: invalid id_d=59
+00:56.228	ID:1	[GW] auth_token received
+00:56.267	ID:2	
+00:56.267	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.299	ID:3	
+00:56.299	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:56.321	ID:1	[GW] auth_token: invalid id_d=51
+00:56.321	ID:1	[GW] auth_token received
+00:56.350	ID:2	
+00:56.350	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.387	ID:1	[GW] auth_token: invalid id_d=51
+00:56.387	ID:1	[GW] auth_token received
+00:56.440	ID:1	[GW] auth_token: invalid id_d=51
+00:56.440	ID:1	[GW] auth_token received
+00:56.446	ID:2	
+00:56.446	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.498	ID:3	
+00:56.498	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:56.507	ID:1	[GW] auth_token: invalid id_d=59
+00:56.507	ID:1	[GW] auth_token received
+00:56.565	ID:2	
+00:56.565	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.606	ID:1	[GW] auth_token: invalid id_d=51
+00:56.606	ID:1	[GW] auth_token received
+00:56.625	ID:1	[GW] auth_token: invalid id_d=51
+00:56.625	ID:1	[GW] auth_token received
+00:56.638	ID:2	
+00:56.638	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.677	ID:1	[GW] auth_token: invalid id_d=59
+00:56.677	ID:1	[GW] auth_token received
+00:56.741	ID:2	
+00:56.741	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.793	ID:1	[GW] auth_token: invalid id_d=51
+00:56.793	ID:1	[GW] auth_token received
+00:56.830	ID:2	
+00:56.830	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.872	ID:3	
+00:56.872	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:56.897	ID:1	[GW] auth_token: invalid id_d=51
+00:56.897	ID:1	[GW] auth_token received
+00:56.923	ID:2	
+00:56.923	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:56.965	ID:1	[GW] auth_token: invalid id_d=51
+00:56.965	ID:1	[GW] auth_token received
+00:57.022	ID:1	[GW] auth_token: invalid id_d=51
+00:57.022	ID:1	[GW] auth_token received
+00:57.033	ID:2	
+00:57.033	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.109	ID:3	
+00:57.109	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.127	ID:1	[GW] auth_token: invalid id_d=59
+00:57.127	ID:1	[GW] auth_token received
+00:57.155	ID:1	[GW] auth_token: invalid id_d=51
+00:57.155	ID:1	[GW] auth_token received
+00:57.195	ID:3	
+00:57.195	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.249	ID:1	[GW] auth_token: invalid id_d=59
+00:57.249	ID:1	[GW] auth_token received
+00:57.259	ID:2	
+00:57.259	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.301	ID:3	
+00:57.301	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.321	ID:1	[GW] auth_token: invalid id_d=59
+00:57.321	ID:1	[GW] auth_token received
+00:57.368	ID:2	
+00:57.368	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.413	ID:1	[GW] auth_token: invalid id_d=51
+00:57.413	ID:1	[GW] auth_token received
+00:57.473	ID:3	
+00:57.473	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.550	ID:1	[GW] auth_token: invalid id_d=59
+00:57.550	ID:1	[GW] auth_token received
+00:57.585	ID:3	
+00:57.585	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.627	ID:1	[GW] auth_token: invalid id_d=59
+00:57.627	ID:1	[GW] auth_token received
+00:57.661	ID:1	[GW] auth_token: invalid id_d=51
+00:57.661	ID:1	[GW] auth_token received
+00:57.681	ID:2	
+00:57.681	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.701	ID:3	
+00:57.701	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.753	ID:1	[GW] auth_token: invalid id_d=59
+00:57.753	ID:1	[GW] auth_token received
+00:57.763	ID:1	[GW] auth_token: invalid id_d=51
+00:57.763	ID:1	[GW] auth_token received
+00:57.777	ID:3	
+00:57.777	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.813	ID:2	
+00:57.813	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.870	ID:1	[GW] auth_token: invalid id_d=59
+00:57.870	ID:1	[GW] auth_token received
+00:57.885	ID:1	[GW] auth_token: invalid id_d=59
+00:57.885	ID:1	[GW] auth_token received
+00:57.909	ID:2	
+00:57.909	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:57.925	ID:3	
+00:57.925	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:57.959	ID:1	[GW] auth_token: invalid id_d=51
+00:57.959	ID:1	[GW] auth_token received
+00:57.995	ID:1	[GW] auth_token: invalid id_d=51
+00:57.995	ID:1	[GW] auth_token received
+00:58.013	ID:2	
+00:58.013	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.072	ID:3	
+00:58.072	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.080	ID:1	[GW] auth_token: invalid id_d=59
+00:58.080	ID:1	[GW] auth_token received
+00:58.117	ID:1	[GW] auth_token: invalid id_d=51
+00:58.117	ID:1	[GW] auth_token received
+00:58.136	ID:2	
+00:58.136	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.179	ID:1	[GW] auth_token: invalid id_d=59
+00:58.179	ID:1	[GW] auth_token received
+00:58.241	ID:2	
+00:58.241	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.260	ID:3	
+00:58.260	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.308	ID:1	[GW] auth_token: invalid id_d=51
+00:58.308	ID:1	[GW] auth_token received
+00:58.333	ID:1	[GW] auth_token: invalid id_d=59
+00:58.333	ID:1	[GW] auth_token received
+00:58.418	ID:2	
+00:58.418	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.457	ID:3	
+00:58.457	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.535	ID:1	[GW] auth_token: invalid id_d=51
+00:58.535	ID:1	[GW] auth_token received
+00:58.550	ID:1	[GW] auth_token: invalid id_d=59
+00:58.550	ID:1	[GW] auth_token received
+00:58.599	ID:3	
+00:58.599	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.606	ID:2	
+00:58.606	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.632	ID:1	[GW] auth_token: invalid id_d=51
+00:58.632	ID:1	[GW] auth_token received
+00:58.717	ID:3	
+00:58.717	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.727	ID:1	[GW] auth_token: invalid id_d=59
+00:58.727	ID:1	[GW] auth_token received
+00:58.771	ID:1	[GW] auth_token: invalid id_d=51
+00:58.771	ID:1	[GW] auth_token received
+00:58.796	ID:2	
+00:58.796	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.822	ID:3	
+00:58.822	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:58.864	ID:1	[GW] auth_token: invalid id_d=59
+00:58.864	ID:1	[GW] auth_token received
+00:58.908	ID:2	
+00:58.908	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:58.936	ID:1	[GW] auth_token: invalid id_d=51
+00:58.936	ID:1	[GW] auth_token received
+00:58.979	ID:1	[GW] auth_token: invalid id_d=59
+00:58.979	ID:1	[GW] auth_token received
+00:59.035	ID:2	
+00:59.035	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.079	ID:3	
+00:59.079	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.119	ID:1	[GW] auth_token: invalid id_d=51
+00:59.119	ID:1	[GW] auth_token received
+00:59.157	ID:1	[GW] auth_token: invalid id_d=51
+00:59.157	ID:1	[GW] auth_token received
+00:59.209	ID:3	
+00:59.209	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.226	ID:2	
+00:59.226	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.244	ID:1	[GW] auth_token: invalid id_d=59
+00:59.244	ID:1	[GW] auth_token received
+00:59.259	ID:3	
+00:59.259	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.306	ID:1	[GW] auth_token: invalid id_d=59
+00:59.306	ID:1	[GW] auth_token received
+00:59.363	ID:3	
+00:59.363	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.374	ID:1	[GW] auth_token: invalid id_d=59
+00:59.374	ID:1	[GW] auth_token received
+00:59.406	ID:2	
+00:59.406	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.428	ID:1	[GW] auth_token: invalid id_d=51
+00:59.428	ID:1	[GW] auth_token received
+00:59.448	ID:3	
+00:59.448	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.503	ID:1	[GW] auth_token: invalid id_d=59
+00:59.503	ID:1	[GW] auth_token received
+00:59.530	ID:2	
+00:59.530	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.615	ID:1	[GW] auth_token: invalid id_d=51
+00:59.615	ID:1	[GW] auth_token received
+00:59.660	ID:2	
+00:59.660	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.712	ID:1	[GW] auth_token: invalid id_d=51
+00:59.712	ID:1	[GW] auth_token received
+00:59.763	ID:2	
+00:59.763	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+00:59.790	ID:1	[GW] auth_token: invalid id_d=51
+00:59.790	ID:1	[GW] auth_token received
+00:59.874	ID:3	
+00:59.874	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.895	ID:1	[GW] auth_token: invalid id_d=59
+00:59.895	ID:1	[GW] auth_token received
+00:59.923	ID:1	[GW] auth_token: invalid id_d=51
+00:59.923	ID:1	[GW] auth_token received
+00:59.941	ID:3	
+00:59.941	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+00:59.997	ID:1	[GW] auth_token: invalid id_d=59
+00:59.997	ID:1	[GW] auth_token received
+01:00.048	ID:3	
+01:00.048	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.067	ID:2	
+01:00.067	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.122	ID:1	[GW] auth_token: invalid id_d=59
+01:00.122	ID:1	[GW] auth_token received
+01:00.142	ID:2	
+01:00.142	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.189	ID:1	[GW] auth_token: invalid id_d=51
+01:00.189	ID:1	[GW] auth_token received
+01:00.226	ID:3	
+01:00.226	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.281	ID:1	[GW] auth_token: invalid id_d=59
+01:00.281	ID:1	[GW] auth_token received
+01:00.311	ID:1	[GW] auth_token: invalid id_d=51
+01:00.311	ID:1	[GW] auth_token received
+01:00.341	ID:2	
+01:00.341	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.360	ID:1	[GW] auth_token: invalid id_d=59
+01:00.360	ID:1	[GW] auth_token received
+01:00.375	ID:3	
+01:00.375	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.416	ID:1	[GW] auth_token: invalid id_d=51
+01:00.416	ID:1	[GW] auth_token received
+01:00.430	ID:2	
+01:00.430	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.462	ID:1	[GW] auth_token: invalid id_d=59
+01:00.462	ID:1	[GW] auth_token received
+01:00.496	ID:2	
+01:00.496	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.557	ID:1	[GW] auth_token: invalid id_d=51
+01:00.557	ID:1	[GW] auth_token received
+01:00.563	ID:3	
+01:00.563	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.611	ID:1	[GW] auth_token: invalid id_d=51
+01:00.611	ID:1	[GW] auth_token received
+01:00.676	ID:2	
+01:00.676	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.683	ID:3	
+01:00.683	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.730	ID:1	[GW] auth_token: invalid id_d=59
+01:00.730	ID:1	[GW] auth_token received
+01:00.781	ID:2	
+01:00.781	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.791	ID:1	[GW] auth_token: invalid id_d=51
+01:00.791	ID:1	[GW] auth_token received
+01:00.857	ID:1	[GW] auth_token: invalid id_d=59
+01:00.857	ID:1	[GW] auth_token received
+01:00.866	ID:3	
+01:00.866	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:00.875	ID:2	
+01:00.875	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:00.929	ID:1	[GW] auth_token: invalid id_d=51
+01:00.929	ID:1	[GW] auth_token received
+01:00.941	ID:1	[GW] auth_token: invalid id_d=51
+01:00.941	ID:1	[GW] auth_token received
+01:00.975	ID:2	
+01:00.975	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.022	ID:3	
+01:01.022	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.080	ID:1	[GW] auth_token: invalid id_d=59
+01:01.080	ID:1	[GW] auth_token received
+01:01.125	ID:1	[GW] auth_token: invalid id_d=59
+01:01.125	ID:1	[GW] auth_token received
+01:01.161	ID:2	
+01:01.161	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.169	ID:3	
+01:01.169	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.189	ID:1	[GW] auth_token: invalid id_d=51
+01:01.189	ID:1	[GW] auth_token received
+01:01.235	ID:1	[GW] auth_token: invalid id_d=51
+01:01.235	ID:1	[GW] auth_token received
+01:01.254	ID:3	
+01:01.254	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.305	ID:1	[GW] auth_token: invalid id_d=59
+01:01.305	ID:1	[GW] auth_token received
+01:01.325	ID:2	
+01:01.325	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.369	ID:1	[GW] auth_token: invalid id_d=59
+01:01.369	ID:1	[GW] auth_token received
+01:01.410	ID:3	
+01:01.410	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.468	ID:2	
+01:01.468	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.497	ID:1	[GW] auth_token: invalid id_d=51
+01:01.497	ID:1	[GW] auth_token received
+01:01.532	ID:1	[GW] auth_token: invalid id_d=51
+01:01.532	ID:1	[GW] auth_token received
+01:01.589	ID:2	
+01:01.589	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.603	ID:3	
+01:01.603	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.653	ID:1	[GW] auth_token: invalid id_d=59
+01:01.653	ID:1	[GW] auth_token received
+01:01.723	ID:1	[GW] auth_token: invalid id_d=59
+01:01.723	ID:1	[GW] auth_token received
+01:01.768	ID:2	
+01:01.768	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.783	ID:3	
+01:01.783	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.851	ID:1	[GW] auth_token: invalid id_d=51
+01:01.851	ID:1	[GW] auth_token received
+01:01.896	ID:3	
+01:01.896	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:01.914	ID:1	[GW] auth_token: invalid id_d=59
+01:01.914	ID:1	[GW] auth_token received
+01:01.957	ID:2	
+01:01.957	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:01.986	ID:1	[GW] auth_token: invalid id_d=51
+01:01.986	ID:1	[GW] auth_token received
+01:02.008	ID:1	[GW] auth_token: invalid id_d=59
+01:02.008	ID:1	[GW] auth_token received
+01:02.043	ID:2	
+01:02.043	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.083	ID:1	[GW] auth_token: invalid id_d=51
+01:02.083	ID:1	[GW] auth_token received
+01:02.115	ID:3	
+01:02.115	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.132	ID:2	
+01:02.132	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.165	ID:1	[GW] auth_token: invalid id_d=51
+01:02.165	ID:1	[GW] auth_token received
+01:02.214	ID:2	
+01:02.214	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.247	ID:1	[GW] auth_token: invalid id_d=51
+01:02.247	ID:1	[GW] auth_token received
+01:02.301	ID:3	
+01:02.301	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.322	ID:1	[GW] auth_token: invalid id_d=59
+01:02.322	ID:1	[GW] auth_token received
+01:02.368	ID:2	
+01:02.368	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.411	ID:1	[GW] auth_token: invalid id_d=51
+01:02.411	ID:1	[GW] auth_token received
+01:02.423	ID:1	[GW] auth_token: invalid id_d=51
+01:02.423	ID:1	[GW] auth_token received
+01:02.476	ID:2	
+01:02.476	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.492	ID:3	
+01:02.492	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.529	ID:1	[GW] auth_token: invalid id_d=59
+01:02.529	ID:1	[GW] auth_token received
+01:02.534	ID:1	[GW] auth_token: invalid id_d=59
+01:02.534	ID:1	[GW] auth_token received
+01:02.577	ID:3	
+01:02.577	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.580	ID:2	
+01:02.580	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.614	ID:1	[GW] auth_token: invalid id_d=51
+01:02.614	ID:1	[GW] auth_token received
+01:02.677	ID:3	
+01:02.677	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.694	ID:1	[GW] auth_token: invalid id_d=59
+01:02.694	ID:1	[GW] auth_token received
+01:02.777	ID:1	[GW] auth_token: invalid id_d=59
+01:02.777	ID:1	[GW] auth_token received
+01:02.790	ID:3	
+01:02.790	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.831	ID:1	[GW] auth_token: invalid id_d=51
+01:02.831	ID:1	[GW] auth_token received
+01:02.860	ID:2	
+01:02.860	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:02.919	ID:3	
+01:02.919	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:02.955	ID:1	[GW] auth_token: invalid id_d=59
+01:02.955	ID:1	[GW] auth_token received
+01:02.964	ID:1	[GW] auth_token: invalid id_d=51
+01:02.964	ID:1	[GW] auth_token received
+01:03.029	ID:3	
+01:03.029	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.085	ID:1	[GW] auth_token: invalid id_d=59
+01:03.085	ID:1	[GW] auth_token received
+01:03.120	ID:3	
+01:03.120	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.179	ID:2	
+01:03.179	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.189	ID:1	[GW] auth_token: invalid id_d=59
+01:03.189	ID:1	[GW] auth_token received
+01:03.263	ID:1	[GW] auth_token: invalid id_d=59
+01:03.263	ID:1	[GW] auth_token received
+01:03.272	ID:3	
+01:03.272	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.305	ID:2	
+01:03.305	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.346	ID:1	[GW] auth_token: invalid id_d=51
+01:03.346	ID:1	[GW] auth_token received
+01:03.393	ID:1	[GW] auth_token: invalid id_d=59
+01:03.393	ID:1	[GW] auth_token received
+01:03.409	ID:3	
+01:03.409	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.469	ID:1	[GW] auth_token: invalid id_d=51
+01:03.469	ID:1	[GW] auth_token received
+01:03.484	ID:2	
+01:03.484	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.520	ID:3	
+01:03.520	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.543	ID:1	[GW] auth_token: invalid id_d=59
+01:03.543	ID:1	[GW] auth_token received
+01:03.591	ID:2	
+01:03.591	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.602	ID:1	[GW] auth_token: invalid id_d=51
+01:03.602	ID:1	[GW] auth_token received
+01:03.643	ID:1	[GW] auth_token: invalid id_d=59
+01:03.643	ID:1	[GW] auth_token received
+01:03.707	ID:3	
+01:03.707	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.710	ID:2	
+01:03.710	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.755	ID:1	[GW] auth_token: invalid id_d=51
+01:03.755	ID:1	[GW] auth_token received
+01:03.802	ID:3	
+01:03.802	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.818	ID:1	[GW] auth_token: invalid id_d=59
+01:03.818	ID:1	[GW] auth_token received
+01:03.855	ID:1	[GW] auth_token: invalid id_d=51
+01:03.855	ID:1	[GW] auth_token received
+01:03.872	ID:2	
+01:03.872	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:03.937	ID:1	[GW] auth_token: invalid id_d=59
+01:03.937	ID:1	[GW] auth_token received
+01:03.950	ID:3	
+01:03.950	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:03.986	ID:1	[GW] auth_token: invalid id_d=51
+01:03.986	ID:1	[GW] auth_token received
+01:04.005	ID:2	
+01:04.005	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.024	ID:3	
+01:04.024	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.084	ID:1	[GW] auth_token: invalid id_d=59
+01:04.084	ID:1	[GW] auth_token received
+01:04.106	ID:1	[GW] auth_token: invalid id_d=51
+01:04.106	ID:1	[GW] auth_token received
+01:04.135	ID:2	
+01:04.135	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.162	ID:3	
+01:04.162	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.188	ID:1	[GW] auth_token: invalid id_d=59
+01:04.188	ID:1	[GW] auth_token received
+01:04.234	ID:2	
+01:04.234	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.239	ID:1	[GW] auth_token: invalid id_d=51
+01:04.239	ID:1	[GW] auth_token received
+01:04.290	ID:3	
+01:04.290	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.321	ID:1	[GW] auth_token: invalid id_d=59
+01:04.321	ID:1	[GW] auth_token received
+01:04.354	ID:3	
+01:04.354	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.404	ID:1	[GW] auth_token: invalid id_d=59
+01:04.404	ID:1	[GW] auth_token received
+01:04.453	ID:3	
+01:04.453	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.465	ID:1	[GW] auth_token: invalid id_d=59
+01:04.465	ID:1	[GW] auth_token received
+01:04.503	ID:2	
+01:04.503	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.519	ID:1	[GW] auth_token: invalid id_d=51
+01:04.519	ID:1	[GW] auth_token received
+01:04.601	ID:3	
+01:04.601	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.621	ID:1	[GW] auth_token: invalid id_d=59
+01:04.621	ID:1	[GW] auth_token received
+01:04.668	ID:2	
+01:04.668	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.672	ID:1	[GW] auth_token: invalid id_d=51
+01:04.672	ID:1	[GW] auth_token received
+01:04.723	ID:3	
+01:04.723	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.781	ID:1	[GW] auth_token: invalid id_d=59
+01:04.781	ID:1	[GW] auth_token received
+01:04.846	ID:3	
+01:04.846	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:04.871	ID:1	[GW] auth_token: invalid id_d=59
+01:04.871	ID:1	[GW] auth_token received
+01:04.922	ID:2	
+01:04.922	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:04.973	ID:1	[GW] auth_token: invalid id_d=51
+01:04.973	ID:1	[GW] auth_token received
+01:04.989	ID:1	[GW] auth_token: invalid id_d=51
+01:04.989	ID:1	[GW] auth_token received
+01:05.031	ID:2	
+01:05.031	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.038	ID:3	
+01:05.038	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.070	ID:1	[GW] auth_token: invalid id_d=59
+01:05.070	ID:1	[GW] auth_token received
+01:05.077	ID:1	[GW] auth_token: invalid id_d=59
+01:05.077	ID:1	[GW] auth_token received
+01:05.126	ID:2	
+01:05.126	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.163	ID:3	
+01:05.163	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.207	ID:1	[GW] auth_token: invalid id_d=51
+01:05.207	ID:1	[GW] auth_token received
+01:05.244	ID:1	[GW] auth_token: invalid id_d=51
+01:05.244	ID:1	[GW] auth_token received
+01:05.279	ID:3	
+01:05.279	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.316	ID:1	[GW] auth_token: invalid id_d=59
+01:05.316	ID:1	[GW] auth_token received
+01:05.344	ID:2	
+01:05.344	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.388	ID:3	
+01:05.388	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.439	ID:1	[GW] auth_token: invalid id_d=59
+01:05.439	ID:1	[GW] auth_token received
+01:05.492	ID:2	
+01:05.492	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.561	ID:1	[GW] auth_token: invalid id_d=51
+01:05.561	ID:1	[GW] auth_token received
+01:05.566	ID:1	[GW] auth_token: invalid id_d=59
+01:05.566	ID:1	[GW] auth_token received
+01:05.615	ID:2	
+01:05.615	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.628	ID:3	
+01:05.628	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.690	ID:1	[GW] auth_token: invalid id_d=51
+01:05.690	ID:1	[GW] auth_token received
+01:05.739	ID:1	[GW] auth_token: invalid id_d=51
+01:05.739	ID:1	[GW] auth_token received
+01:05.745	ID:2	
+01:05.745	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.782	ID:1	[GW] auth_token: invalid id_d=59
+01:05.782	ID:1	[GW] auth_token received
+01:05.798	ID:3	
+01:05.798	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.837	ID:1	[GW] auth_token: invalid id_d=51
+01:05.837	ID:1	[GW] auth_token received
+01:05.843	ID:2	
+01:05.843	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.903	ID:3	
+01:05.903	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.919	ID:1	[GW] auth_token: invalid id_d=59
+01:05.919	ID:1	[GW] auth_token received
+01:05.928	ID:1	[GW] auth_token: invalid id_d=51
+01:05.928	ID:1	[GW] auth_token received
+01:05.983	ID:2	
+01:05.983	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:05.987	ID:3	
+01:05.987	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:05.999	ID:1	[GW] auth_token: invalid id_d=59
+01:05.999	ID:1	[GW] auth_token received
+01:06.059	ID:2	
+01:06.059	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.068	ID:1	[GW] auth_token: invalid id_d=51
+01:06.068	ID:1	[GW] auth_token received
+01:06.142	ID:1	[GW] auth_token: invalid id_d=59
+01:06.142	ID:1	[GW] auth_token received
+01:06.155	ID:3	
+01:06.155	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.191	ID:1	[GW] auth_token: invalid id_d=51
+01:06.191	ID:1	[GW] auth_token received
+01:06.225	ID:2	
+01:06.225	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.243	ID:3	
+01:06.243	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.286	ID:1	[GW] auth_token: invalid id_d=59
+01:06.286	ID:1	[GW] auth_token received
+01:06.308	ID:1	[GW] auth_token: invalid id_d=59
+01:06.308	ID:1	[GW] auth_token received
+01:06.322	ID:3	
+01:06.322	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.344	ID:2	
+01:06.344	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.374	ID:1	[GW] auth_token: invalid id_d=51
+01:06.374	ID:1	[GW] auth_token received
+01:06.397	ID:1	[GW] auth_token: invalid id_d=51
+01:06.397	ID:1	[GW] auth_token received
+01:06.440	ID:3	
+01:06.440	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.493	ID:2	
+01:06.493	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.510	ID:1	[GW] auth_token: invalid id_d=59
+01:06.510	ID:1	[GW] auth_token received
+01:06.547	ID:3	
+01:06.547	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.572	ID:1	[GW] auth_token: invalid id_d=59
+01:06.572	ID:1	[GW] auth_token received
+01:06.637	ID:1	[GW] auth_token: invalid id_d=51
+01:06.637	ID:1	[GW] auth_token received
+01:06.660	ID:2	
+01:06.660	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.715	ID:3	
+01:06.715	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:06.746	ID:1	[GW] auth_token: invalid id_d=59
+01:06.746	ID:1	[GW] auth_token received
+01:06.802	ID:2	
+01:06.802	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.877	ID:1	[GW] auth_token: invalid id_d=51
+01:06.877	ID:1	[GW] auth_token received
+01:06.918	ID:2	
+01:06.918	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:06.931	ID:1	[GW] auth_token: invalid id_d=51
+01:06.931	ID:1	[GW] auth_token received
+01:06.988	ID:3	
+01:06.988	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:07.054	ID:1	[GW] auth_token: invalid id_d=59
+01:07.054	ID:1	[GW] auth_token received
+01:07.064	ID:1	[GW] auth_token: invalid id_d=59
+01:07.064	ID:1	[GW] auth_token received
+01:07.090	ID:2	
+01:07.090	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:07.170	ID:1	[GW] auth_token: invalid id_d=51
+01:07.170	ID:1	[GW] auth_token received
+01:07.177	ID:2	[INFO: coap-server] [AS2] reg
+01:07.177	ID:2	
+01:07.245	ID:2	[AS2] reg: client=52 c_d=1 SEL=1 m_d=46
+01:07.245	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:07.296	ID:3	
+01:07.296	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:07.349	ID:1	[GW] auth_token: invalid id_d=51
+01:07.349	ID:1	[GW] auth_token received
+01:07.360	ID:1	[GW] auth_token: invalid id_d=51
+01:07.360	ID:1	[GW] auth_token received
+01:07.426	ID:52	[52] sending reg ﾆﾒ AS-3
+01:07.426	ID:52	[52] reg: challenge payload received
+01:07.426	ID:52	[52] reg decoded: c_d=1 m_d=46 SEL=1
+01:07.426	ID:52	[52] R_d=1
+01:07.430	ID:3	
+01:07.430	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:07.510	ID:1	[GW] auth_token: invalid id_d=59
+01:07.510	ID:1	[GW] auth_token received
+01:07.587	ID:3	
+01:07.587	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:07.604	ID:2	
+01:07.604	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:07.657	ID:1	[GW] auth_token: invalid id_d=59
+01:07.657	ID:1	[GW] auth_token received
+01:07.675	ID:2	[INFO: coap-server] [AS2] reg1
+01:07.675	ID:2	
+01:07.710	ID:1	[GW] auth_token: invalid id_d=51
+01:07.710	ID:1	[GW] auth_token received
+01:07.773	ID:3	
+01:07.773	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:07.786	ID:2	[AS2] reg1: client=52 R_as_d=0 R_d=1 phi=1 SEL=1
+01:07.786	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:07.854	ID:1	[GW] auth_token: invalid id_d=59
+01:07.854	ID:1	[GW] auth_token received
+01:07.860	ID:52	[52] sending reg1 ﾆﾒ AS-3
+01:07.860	ID:52	[52] reg1: Registered
+01:07.860	ID:52	 The CPU time and energy at the end of registration 0 for client 52 are 67.308368 and 4.159359
+01:07.915	ID:2	
+01:07.915	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=5)
+01:07.958	ID:2	[INFO: coap-server] [AS2] auth
+01:07.958	ID:2	
+01:07.958	ID:2	attempt no. : 0
+01:07.958	ID:2	[AS2] auth: client 52 PASSED
+01:07.966	ID:1	[GW] auth_token: invalid id_d=51
+01:07.966	ID:1	[GW] auth_token received
+01:08.005	ID:2	[AS2] auth: token queued for GW (client=52)
+01:08.005	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.170	ID:52	[52] sending auth ﾆﾒ AS-3
+01:08.170	ID:52	[52] auth: Ack=2 ts2=67 R_d_prime=1
+01:08.170	ID:52	 The CPU time and energy at the end of authentication 1 for client 52 are 0.309800 and 0.019120
+01:08.170	ID:52	 The CPU time and energy at the end of session key sharing 1 for client 52 are 0.000000 and 0.000000
+01:08.170	ID:52	[52] keyupdate: alpha=0
+01:08.206	ID:1	[GW] auth_token: invalid id_d=51
+01:08.206	ID:1	[GW] auth_token received
+01:08.221	ID:1	[GW] auth_token: invalid id_d=51
+01:08.255	ID:1	[GW] keyupdate: invalid id_d=52
+01:08.255	ID:1	[GW] auth_token received
+01:08.278	ID:52	[52] sending keyupdate ﾆﾒ GW
+01:08.278	ID:52	[52] keyupdate: no/bad response
+01:08.311	ID:2	
+01:08.311	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.336	ID:3	
+01:08.336	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:08.398	ID:1	[GW] auth_token: invalid id_d=59
+01:08.398	ID:1	[GW] auth_token received
+01:08.440	ID:52	[52] sending data ﾆﾒ GW
+01:08.440	ID:52	[52] data: no ACK
+01:08.516	ID:1	[GW] auth_token: invalid id_d=59
+01:08.516	ID:1	[GW] auth_token received
+01:08.532	ID:3	
+01:08.532	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:08.612	ID:2	
+01:08.612	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.658	ID:1	[GW] auth_token: invalid id_d=51
+01:08.658	ID:1	[GW] auth_token received
+01:08.675	ID:2	
+01:08.675	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.701	ID:1	[GW] auth_token: invalid id_d=51
+01:08.701	ID:1	[GW] auth_token received
+01:08.737	ID:3	
+01:08.737	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:08.753	ID:1	[GW] auth_token: invalid id_d=59
+01:08.753	ID:1	[GW] auth_token received
+01:08.787	ID:1	[GW] auth_token: invalid id_d=51
+01:08.787	ID:1	[GW] auth_token received
+01:08.796	ID:2	
+01:08.796	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.814	ID:1	[GW] auth_token: invalid id_d=59
+01:08.814	ID:1	[GW] auth_token received
+01:08.844	ID:3	
+01:08.844	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:08.870	ID:2	
+01:08.870	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:08.895	ID:1	[GW] auth_token: invalid id_d=51
+01:08.895	ID:1	[GW] auth_token received
+01:08.951	ID:1	[GW] auth_token: invalid id_d=51
+01:08.951	ID:1	[GW] auth_token received
+01:08.972	ID:3	
+01:08.972	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.019	ID:1	[GW] auth_token: invalid id_d=59
+01:09.019	ID:1	[GW] auth_token received
+01:09.031	ID:2	
+01:09.031	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.076	ID:3	
+01:09.076	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.125	ID:1	[GW] auth_token: invalid id_d=59
+01:09.125	ID:1	[GW] auth_token received
+01:09.132	ID:1	[GW] auth_token: invalid id_d=51
+01:09.132	ID:1	[GW] auth_token received
+01:09.158	ID:3	
+01:09.158	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.196	ID:1	[GW] auth_token: invalid id_d=59
+01:09.196	ID:1	[GW] auth_token received
+01:09.241	ID:2	
+01:09.241	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.245	ID:3	
+01:09.245	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.270	ID:1	[GW] auth_token: invalid id_d=59
+01:09.270	ID:1	[GW] auth_token received
+01:09.306	ID:2	
+01:09.306	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.333	ID:1	[GW] auth_token: invalid id_d=51
+01:09.333	ID:1	[GW] auth_token received
+01:09.351	ID:1	[GW] auth_token: invalid id_d=59
+01:09.351	ID:1	[GW] auth_token received
+01:09.367	ID:3	
+01:09.367	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.397	ID:2	
+01:09.397	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.453	ID:1	[GW] auth_token: invalid id_d=51
+01:09.453	ID:1	[GW] auth_token received
+01:09.501	ID:2	
+01:09.501	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.579	ID:1	[GW] auth_token: invalid id_d=51
+01:09.579	ID:1	[GW] auth_token received
+01:09.598	ID:1	[GW] auth_token: invalid id_d=51
+01:09.598	ID:1	[GW] auth_token received
+01:09.654	ID:2	
+01:09.654	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.661	ID:3	
+01:09.661	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.702	ID:1	[GW] auth_token: invalid id_d=59
+01:09.702	ID:1	[GW] auth_token received
+01:09.744	ID:2	
+01:09.744	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.783	ID:1	[GW] auth_token: invalid id_d=51
+01:09.783	ID:1	[GW] auth_token received
+01:09.809	ID:1	[GW] auth_token: invalid id_d=59
+01:09.809	ID:1	[GW] auth_token received
+01:09.835	ID:2	
+01:09.835	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.866	ID:1	[GW] auth_token: invalid id_d=51
+01:09.866	ID:1	[GW] auth_token received
+01:09.910	ID:3	
+01:09.910	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:09.928	ID:1	[GW] auth_token: invalid id_d=51
+01:09.928	ID:1	[GW] auth_token received
+01:09.981	ID:2	
+01:09.981	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:09.990	ID:3	
+01:09.990	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.036	ID:1	[GW] auth_token: invalid id_d=59
+01:10.036	ID:1	[GW] auth_token received
+01:10.074	ID:3	
+01:10.074	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.086	ID:1	[GW] auth_token: invalid id_d=59
+01:10.086	ID:1	[GW] auth_token received
+01:10.161	ID:2	
+01:10.161	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:10.187	ID:1	[GW] auth_token: invalid id_d=51
+01:10.187	ID:1	[GW] auth_token received
+01:10.242	ID:1	[GW] auth_token: invalid id_d=59
+01:10.242	ID:1	[GW] auth_token received
+01:10.255	ID:3	
+01:10.255	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.303	ID:2	
+01:10.303	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:10.326	ID:1	[GW] auth_token: invalid id_d=51
+01:10.326	ID:1	[GW] auth_token received
+01:10.362	ID:1	[GW] auth_token: invalid id_d=59
+01:10.362	ID:1	[GW] auth_token received
+01:10.413	ID:3	
+01:10.413	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.478	ID:1	[GW] auth_token: invalid id_d=51
+01:10.478	ID:1	[GW] auth_token received
+01:10.536	ID:3	
+01:10.536	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.559	ID:2	
+01:10.559	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:10.608	ID:1	[GW] auth_token: invalid id_d=59
+01:10.608	ID:1	[GW] auth_token received
+01:10.642	ID:1	[GW] auth_token: invalid id_d=51
+01:10.642	ID:1	[GW] auth_token received
+01:10.658	ID:2	
+01:10.658	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:10.693	ID:3	
+01:10.693	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.727	ID:1	[GW] auth_token: invalid id_d=59
+01:10.727	ID:1	[GW] auth_token received
+01:10.832	ID:1	[GW] auth_token: invalid id_d=59
+01:10.832	ID:1	[GW] auth_token received
+01:10.844	ID:3	
+01:10.844	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.880	ID:1	[GW] auth_token: invalid id_d=51
+01:10.880	ID:1	[GW] auth_token received
+01:10.914	ID:2	
+01:10.914	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:10.933	ID:3	
+01:10.933	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:10.961	ID:1	[GW] auth_token: invalid id_d=59
+01:10.961	ID:1	[GW] auth_token received
+01:10.998	ID:1	[GW] auth_token: invalid id_d=59
+01:10.998	ID:1	[GW] auth_token received
+01:11.017	ID:3	
+01:11.017	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.051	ID:2	
+01:11.051	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.062	ID:1	[GW] auth_token: invalid id_d=51
+01:11.062	ID:1	[GW] auth_token received
+01:11.116	ID:1	[GW] auth_token: invalid id_d=59
+01:11.116	ID:1	[GW] auth_token received
+01:11.135	ID:3	
+01:11.135	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.186	ID:2	
+01:11.186	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.200	ID:1	[GW] auth_token: invalid id_d=51
+01:11.200	ID:1	[GW] auth_token received
+01:11.269	ID:3	
+01:11.269	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.309	ID:1	[GW] auth_token: invalid id_d=59
+01:11.309	ID:1	[GW] auth_token received
+01:11.334	ID:1	[GW] auth_token: invalid id_d=59
+01:11.334	ID:1	[GW] auth_token received
+01:11.396	ID:2	
+01:11.396	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.436	ID:1	[GW] auth_token: invalid id_d=51
+01:11.436	ID:1	[GW] auth_token received
+01:11.452	ID:3	
+01:11.452	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.499	ID:1	[GW] auth_token: invalid id_d=51
+01:11.499	ID:1	[GW] auth_token received
+01:11.590	ID:2	
+01:11.590	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.615	ID:1	[GW] auth_token: invalid id_d=59
+01:11.615	ID:1	[GW] auth_token received
+01:11.660	ID:2	
+01:11.660	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.667	ID:3	
+01:11.667	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.707	ID:1	[GW] auth_token: invalid id_d=51
+01:11.707	ID:1	[GW] auth_token received
+01:11.740	ID:2	
+01:11.740	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.809	ID:1	[GW] auth_token: invalid id_d=51
+01:11.809	ID:1	[GW] auth_token received
+01:11.841	ID:1	[GW] auth_token: invalid id_d=59
+01:11.841	ID:1	[GW] auth_token received
+01:11.872	ID:3	
+01:11.872	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:11.879	ID:2	
+01:11.879	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:11.952	ID:1	[GW] auth_token: invalid id_d=51
+01:11.952	ID:1	[GW] auth_token received
+01:11.957	ID:1	[GW] auth_token: invalid id_d=59
+01:11.957	ID:1	[GW] auth_token received
+01:12.000	ID:3	
+01:12.000	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.031	ID:1	[GW] auth_token: invalid id_d=51
+01:12.031	ID:1	[GW] auth_token received
+01:12.082	ID:3	
+01:12.082	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.119	ID:1	[GW] auth_token: invalid id_d=59
+01:12.119	ID:1	[GW] auth_token received
+01:12.133	ID:2	
+01:12.133	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.204	ID:3	
+01:12.204	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.214	ID:1	[GW] auth_token: invalid id_d=59
+01:12.214	ID:1	[GW] auth_token received
+01:12.233	ID:1	[GW] auth_token: invalid id_d=51
+01:12.233	ID:1	[GW] auth_token received
+01:12.265	ID:3	
+01:12.265	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.285	ID:2	
+01:12.285	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.339	ID:1	[GW] auth_token: invalid id_d=59
+01:12.339	ID:1	[GW] auth_token received
+01:12.394	ID:1	[GW] auth_token: invalid id_d=51
+01:12.394	ID:1	[GW] auth_token received
+01:12.442	ID:3	
+01:12.442	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.468	ID:2	
+01:12.468	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.503	ID:1	[GW] auth_token: invalid id_d=59
+01:12.503	ID:1	[GW] auth_token received
+01:12.572	ID:3	
+01:12.572	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.581	ID:1	[GW] auth_token: invalid id_d=59
+01:12.581	ID:1	[GW] auth_token received
+01:12.634	ID:2	
+01:12.634	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.685	ID:1	[GW] auth_token: invalid id_d=51
+01:12.685	ID:1	[GW] auth_token received
+01:12.710	ID:1	[GW] auth_token: invalid id_d=59
+01:12.710	ID:1	[GW] auth_token received
+01:12.761	ID:3	
+01:12.761	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.767	ID:2	
+01:12.767	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.835	ID:1	[GW] auth_token: invalid id_d=51
+01:12.835	ID:1	[GW] auth_token received
+01:12.857	ID:1	[GW] auth_token: invalid id_d=59
+01:12.857	ID:1	[GW] auth_token received
+01:12.881	ID:2	
+01:12.881	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:12.884	ID:3	
+01:12.884	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:12.954	ID:1	[GW] auth_token: invalid id_d=51
+01:12.954	ID:1	[GW] auth_token received
+01:12.994	ID:1	[GW] auth_token: invalid id_d=59
+01:12.994	ID:1	[GW] auth_token received
+01:13.011	ID:3	
+01:13.011	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.093	ID:2	
+01:13.093	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.171	ID:1	[GW] auth_token: invalid id_d=51
+01:13.171	ID:1	[GW] auth_token received
+01:13.246	ID:3	
+01:13.246	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.259	ID:1	[GW] auth_token: invalid id_d=59
+01:13.259	ID:1	[GW] auth_token received
+01:13.309	ID:2	
+01:13.309	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.352	ID:1	[GW] auth_token: invalid id_d=51
+01:13.352	ID:1	[GW] auth_token received
+01:13.368	ID:1	[GW] auth_token: invalid id_d=59
+01:13.368	ID:1	[GW] auth_token received
+01:13.375	ID:3	
+01:13.375	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.410	ID:2	
+01:13.410	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.498	ID:1	[GW] auth_token: invalid id_d=51
+01:13.498	ID:1	[GW] auth_token received
+01:13.511	ID:1	[GW] auth_token: invalid id_d=51
+01:13.511	ID:1	[GW] auth_token received
+01:13.525	ID:2	
+01:13.525	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.565	ID:3	
+01:13.565	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.580	ID:1	[GW] auth_token: invalid id_d=59
+01:13.580	ID:1	[GW] auth_token received
+01:13.611	ID:1	[GW] auth_token: invalid id_d=59
+01:13.611	ID:1	[GW] auth_token received
+01:13.642	ID:3	
+01:13.642	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.655	ID:2	
+01:13.655	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.705	ID:1	[GW] auth_token: invalid id_d=51
+01:13.705	ID:1	[GW] auth_token received
+01:13.737	ID:3	
+01:13.737	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.782	ID:1	[GW] auth_token: invalid id_d=59
+01:13.782	ID:1	[GW] auth_token received
+01:13.797	ID:1	[GW] auth_token: invalid id_d=59
+01:13.797	ID:1	[GW] auth_token received
+01:13.827	ID:2	
+01:13.827	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.856	ID:3	
+01:13.856	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:13.899	ID:1	[GW] auth_token: invalid id_d=51
+01:13.899	ID:1	[GW] auth_token received
+01:13.927	ID:2	
+01:13.927	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:13.938	ID:1	[GW] auth_token: invalid id_d=51
+01:13.938	ID:1	[GW] auth_token received
+01:13.984	ID:1	[GW] auth_token: invalid id_d=59
+01:13.984	ID:1	[GW] auth_token received
+01:14.013	ID:3	
+01:14.013	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.025	ID:2	
+01:14.025	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.064	ID:1	[GW] auth_token: invalid id_d=51
+01:14.064	ID:1	[GW] auth_token received
+01:14.131	ID:3	
+01:14.131	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.160	ID:1	[GW] auth_token: invalid id_d=59
+01:14.160	ID:1	[GW] auth_token received
+01:14.197	ID:2	
+01:14.197	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.231	ID:1	[GW] auth_token: invalid id_d=51
+01:14.231	ID:1	[GW] auth_token received
+01:14.299	ID:1	[GW] auth_token: invalid id_d=59
+01:14.299	ID:1	[GW] auth_token received
+01:14.314	ID:2	
+01:14.314	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.339	ID:3	
+01:14.339	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.351	ID:1	[GW] auth_token: invalid id_d=51
+01:14.351	ID:1	[GW] auth_token received
+01:14.390	ID:2	
+01:14.390	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.394	ID:1	[GW] auth_token: invalid id_d=51
+01:14.394	ID:1	[GW] auth_token received
+01:14.417	ID:3	
+01:14.417	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.435	ID:1	[GW] auth_token: invalid id_d=59
+01:14.435	ID:1	[GW] auth_token received
+01:14.526	ID:1	[GW] auth_token: invalid id_d=51
+01:14.526	ID:1	[GW] auth_token received
+01:14.652	ID:2	
+01:14.652	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.679	ID:3	
+01:14.679	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.699	ID:1	[GW] auth_token: invalid id_d=59
+01:14.699	ID:1	[GW] auth_token received
+01:14.724	ID:3	
+01:14.724	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.742	ID:1	[GW] auth_token: invalid id_d=59
+01:14.742	ID:1	[GW] auth_token received
+01:14.750	ID:1	[GW] auth_token: invalid id_d=59
+01:14.750	ID:1	[GW] auth_token received
+01:14.824	ID:3	
+01:14.824	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.847	ID:2	
+01:14.847	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:14.856	ID:1	[GW] auth_token: invalid id_d=51
+01:14.856	ID:1	[GW] auth_token received
+01:14.903	ID:1	[GW] auth_token: invalid id_d=59
+01:14.903	ID:1	[GW] auth_token received
+01:14.910	ID:3	
+01:14.910	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:14.960	ID:1	[GW] auth_token: invalid id_d=51
+01:14.960	ID:1	[GW] auth_token received
+01:14.994	ID:2	
+01:14.994	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.016	ID:3	
+01:15.016	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.105	ID:1	[GW] auth_token: invalid id_d=59
+01:15.105	ID:1	[GW] auth_token received
+01:15.156	ID:2	
+01:15.156	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.165	ID:1	[GW] auth_token: invalid id_d=51
+01:15.165	ID:1	[GW] auth_token received
+01:15.211	ID:1	[GW] auth_token: invalid id_d=59
+01:15.211	ID:1	[GW] auth_token received
+01:15.230	ID:3	
+01:15.230	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.258	ID:2	
+01:15.258	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.274	ID:1	[GW] auth_token: invalid id_d=51
+01:15.274	ID:1	[GW] auth_token received
+01:15.359	ID:2	
+01:15.359	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.419	ID:1	[GW] auth_token: invalid id_d=51
+01:15.419	ID:1	[GW] auth_token received
+01:15.447	ID:1	[GW] auth_token: invalid id_d=59
+01:15.447	ID:1	[GW] auth_token received
+01:15.490	ID:3	
+01:15.490	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.518	ID:2	
+01:15.518	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.534	ID:1	[GW] auth_token: invalid id_d=51
+01:15.534	ID:1	[GW] auth_token received
+01:15.558	ID:3	
+01:15.558	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.622	ID:1	[GW] auth_token: invalid id_d=59
+01:15.622	ID:1	[GW] auth_token received
+01:15.670	ID:3	
+01:15.670	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.735	ID:1	[GW] auth_token: invalid id_d=59
+01:15.735	ID:1	[GW] auth_token received
+01:15.786	ID:1	[GW] auth_token: invalid id_d=59
+01:15.786	ID:1	[GW] auth_token received
+01:15.852	ID:2	
+01:15.852	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.872	ID:3	
+01:15.872	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.911	ID:1	[GW] auth_token: invalid id_d=51
+01:15.911	ID:1	[GW] auth_token received
+01:15.930	ID:1	[GW] auth_token: invalid id_d=51
+01:15.930	ID:1	[GW] auth_token received
+01:15.959	ID:3	
+01:15.959	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:15.987	ID:2	
+01:15.987	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:15.998	ID:1	[GW] auth_token: invalid id_d=59
+01:15.998	ID:1	[GW] auth_token received
+01:16.035	ID:3	
+01:16.035	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.067	ID:1	[GW] auth_token: invalid id_d=59
+01:16.067	ID:1	[GW] auth_token received
+01:16.119	ID:1	[GW] auth_token: invalid id_d=59
+01:16.119	ID:1	[GW] auth_token received
+01:16.145	ID:3	
+01:16.145	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.200	ID:1	[GW] auth_token: invalid id_d=51
+01:16.200	ID:1	[GW] auth_token received
+01:16.203	ID:2	
+01:16.203	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:16.241	ID:3	
+01:16.241	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.301	ID:1	[GW] auth_token: invalid id_d=59
+01:16.301	ID:1	[GW] auth_token received
+01:16.309	ID:1	[GW] auth_token: invalid id_d=51
+01:16.309	ID:1	[GW] auth_token received
+01:16.345	ID:3	
+01:16.345	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.430	ID:1	[GW] auth_token: invalid id_d=59
+01:16.430	ID:1	[GW] auth_token received
+01:16.441	ID:2	
+01:16.441	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:16.491	ID:1	[GW] auth_token: invalid id_d=59
+01:16.491	ID:1	[GW] auth_token received
+01:16.498	ID:3	
+01:16.498	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.523	ID:1	[GW] auth_token: invalid id_d=51
+01:16.523	ID:1	[GW] auth_token received
+01:16.561	ID:3	
+01:16.561	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.587	ID:2	
+01:16.587	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:16.646	ID:1	[GW] auth_token: invalid id_d=59
+01:16.646	ID:1	[GW] auth_token received
+01:16.653	ID:1	[GW] auth_token: invalid id_d=51
+01:16.653	ID:1	[GW] auth_token received
+01:16.679	ID:3	
+01:16.679	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.747	ID:1	[GW] auth_token: invalid id_d=59
+01:16.747	ID:1	[GW] auth_token received
+01:16.755	ID:2	
+01:16.755	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:16.812	ID:3	
+01:16.812	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:16.831	ID:1	[GW] auth_token: invalid id_d=59
+01:16.831	ID:1	[GW] auth_token received
+01:16.915	ID:2	
+01:16.915	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:16.980	ID:1	[GW] auth_token: invalid id_d=51
+01:16.980	ID:1	[GW] auth_token received
+01:17.010	ID:2	
+01:17.010	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.053	ID:1	[GW] auth_token: invalid id_d=51
+01:17.053	ID:1	[GW] auth_token received
+01:17.076	ID:2	
+01:17.076	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.115	ID:1	[GW] auth_token: invalid id_d=51
+01:17.115	ID:1	[GW] auth_token received
+01:17.160	ID:2	
+01:17.160	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.238	ID:1	[GW] auth_token: invalid id_d=51
+01:17.238	ID:1	[GW] auth_token received
+01:17.262	ID:1	[GW] auth_token: invalid id_d=51
+01:17.262	ID:1	[GW] auth_token received
+01:17.269	ID:2	
+01:17.269	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.337	ID:1	[GW] auth_token: invalid id_d=59
+01:17.337	ID:1	[GW] auth_token received
+01:17.346	ID:3	
+01:17.346	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:17.417	ID:1	[GW] auth_token: invalid id_d=51
+01:17.417	ID:1	[GW] auth_token received
+01:17.453	ID:3	
+01:17.453	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:17.489	ID:2	
+01:17.489	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.521	ID:1	[GW] auth_token: invalid id_d=59
+01:17.521	ID:1	[GW] auth_token received
+01:17.574	ID:2	
+01:17.574	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.648	ID:1	[GW] auth_token: invalid id_d=51
+01:17.648	ID:1	[GW] auth_token received
+01:17.730	ID:2	
+01:17.730	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.746	ID:1	[GW] auth_token: invalid id_d=51
+01:17.746	ID:1	[GW] auth_token received
+01:17.784	ID:1	[GW] auth_token: invalid id_d=59
+01:17.784	ID:1	[GW] auth_token received
+01:17.828	ID:3	
+01:17.828	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:17.859	ID:2	
+01:17.859	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.893	ID:1	[GW] auth_token: invalid id_d=51
+01:17.893	ID:1	[GW] auth_token received
+01:17.952	ID:2	
+01:17.952	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:17.964	ID:1	[GW] auth_token: invalid id_d=51
+01:17.964	ID:1	[GW] auth_token received
+01:18.041	ID:3	
+01:18.041	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)
+01:18.058	ID:1	[GW] auth_token: invalid id_d=59
+01:18.058	ID:1	[GW] auth_token received
+01:18.094	ID:1	[GW] auth_token: invalid id_d=51
+01:18.094	ID:1	[GW] auth_token received
+01:18.107	ID:2	
+01:18.107	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:18.151	ID:1	[GW] auth_token: invalid id_d=59
+01:18.151	ID:1	[GW] auth_token received
+01:18.197	ID:2	
+01:18.197	ID:2	[AS2] no GW ACK for auth_token[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=6)
+01:18.234	ID:1	[GW] auth_token: invalid id_d=51
+01:18.234	ID:1	[GW] auth_token received
+01:18.251	ID:3	
+01:18.251	ID:3	[AS3] no GW ACK for auth_token[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=6)

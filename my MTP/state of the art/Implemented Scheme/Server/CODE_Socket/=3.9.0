@@ -1,0 +1,10 @@
+Defaulting to user installation because normal site-packages is not writeable
+Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
+Collecting pymongo
+  Downloading pymongo-4.15.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (1.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 48.3 kB/s eta 0:00:00
+Collecting dnspython<3.0.0,>=1.16.0
+  Downloading https://www.piwheels.org/simple/dnspython/dnspython-2.8.0-py3-none-any.whl (331 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 331.1/331.1 kB 388.2 kB/s eta 0:00:00
+Installing collected packages: dnspython, pymongo
+Successfully installed dnspython-2.8.0 pymongo-4.15.3

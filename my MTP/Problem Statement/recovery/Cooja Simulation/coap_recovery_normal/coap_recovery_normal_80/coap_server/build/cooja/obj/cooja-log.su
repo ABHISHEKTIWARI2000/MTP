@@ -1,0 +1,7 @@
+../../../arch/platform/cooja/sys/cooja-log.c:52:1:simlog_char	16	static
+../../../arch/platform/cooja/sys/cooja-log.c:66:1:simlog	48	static
+../../../arch/platform/cooja/sys/cooja-log.c:81:1:log_set_putchar_with_slip	16	static
+../../../arch/platform/cooja/sys/cooja-log.c:87:1:dbg_putchar	32	static
+/usr/include/stdio.h:556:12:putchar	32	static
+/usr/include/stdio.h:661:12:puts	32	static
+/usr/include/stdio.h:356:12:printf	256	static

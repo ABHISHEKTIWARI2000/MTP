@@ -1,0 +1,14 @@
+../../../os/lib/aes.c:146:13:KeyExpansion	64	static
+../../../os/lib/aes.c:219:6:AES_init_ctx	32	static
+../../../os/lib/aes.c:238:13:AddRoundKey	16	static
+../../../os/lib/aes.c:252:13:SubBytes	16	static
+../../../os/lib/aes.c:267:13:ShiftRows	16	static
+../../../os/lib/aes.c:295:16:xtime	16	static
+../../../os/lib/aes.c:301:13:MixColumns	40	static
+../../../os/lib/aes.c:351:13:InvMixColumns	56	static
+../../../os/lib/aes.c:372:13:InvSubBytes	16	static
+../../../os/lib/aes.c:384:13:InvShiftRows	16	static
+../../../os/lib/aes.c:414:13:Cipher	48	static
+../../../os/lib/aes.c:440:13:InvCipher	48	static
+../../../os/lib/aes.c:471:6:AES_ECB_encrypt	32	static
+../../../os/lib/aes.c:477:6:AES_ECB_decrypt	32	static

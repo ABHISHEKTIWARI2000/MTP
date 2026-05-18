@@ -1,0 +1,2015 @@
+00:00.073	ID:8	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.073	ID:8	[INFO: Main      ] - Routing: RPL Lite
+00:00.073	ID:8	[INFO: Main      ] - Net: sicslowpan
+00:00.073	ID:8	[INFO: Main      ] - MAC: CSMA
+00:00.073	ID:8	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.073	ID:8	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.073	ID:8	[INFO: Main      ] Node ID: 8
+00:00.073	ID:8	[INFO: Main      ] Link-layer address: 0008.0008.0008.0008
+00:00.073	ID:8	[INFO: Main      ] Tentative link-local IPv6 address: fe80::208:8:8:8
+00:00.073	ID:8	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.073	ID:8	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.073	ID:8	[INFO: coap-uip  ] Listening on port 5683
+00:00.073	ID:8	[INFO: Client-Node] === CLIENT NODE 8 STARTING === Secret X=53
+00:00.073	ID:8	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.073	ID:8	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.073	ID:8	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.073	ID:8	[INFO: Client-Node] Node 8: CoAP resources activated.
+00:00.190	ID:11	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.190	ID:11	[INFO: Main      ] - Routing: RPL Lite
+00:00.190	ID:11	[INFO: Main      ] - Net: sicslowpan
+00:00.190	ID:11	[INFO: Main      ] - MAC: CSMA
+00:00.190	ID:11	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.190	ID:11	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.190	ID:11	[INFO: Main      ] Node ID: 11
+00:00.190	ID:11	[INFO: Main      ] Link-layer address: 000b.000b.000b.000b
+00:00.190	ID:11	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20b:b:b:b
+00:00.190	ID:11	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.190	ID:11	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.190	ID:11	[INFO: coap-uip  ] Listening on port 5683
+00:00.190	ID:11	[INFO: Client-Node] === CLIENT NODE 11 STARTING === Secret X=93
+00:00.190	ID:11	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.190	ID:11	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.190	ID:11	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.190	ID:11	[INFO: Client-Node] Node 11: CoAP resources activated.
+00:00.236	ID:2	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.236	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.236	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.236	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.236	ID:2	[INFO: Main      ] Node ID: 2
+00:00.236	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.236	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.236	ID:2	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.236	ID:2	[INFO: coap-uip  ] Listening on port 5683
+00:00.236	ID:2	[INFO: Client-Node] === CLIENT NODE 2 STARTING === Secret X=151
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.236	ID:2	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.236	ID:2	[INFO: Client-Node] Node 2: CoAP resources activated.
+00:00.250	ID:6	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.250	ID:6	[INFO: Main      ] - Routing: RPL Lite
+00:00.250	ID:6	[INFO: Main      ] - Net: sicslowpan
+00:00.250	ID:6	[INFO: Main      ] - MAC: CSMA
+00:00.250	ID:6	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.250	ID:6	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.250	ID:6	[INFO: Main      ] Node ID: 6
+00:00.250	ID:6	[INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+00:00.250	ID:6	[INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+00:00.250	ID:6	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.250	ID:6	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.250	ID:6	[INFO: coap-uip  ] Listening on port 5683
+00:00.250	ID:6	[INFO: Client-Node] === CLIENT NODE 6 STARTING === Secret X=149
+00:00.250	ID:6	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.250	ID:6	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.250	ID:6	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.250	ID:6	[INFO: Client-Node] Node 6: CoAP resources activated.
+00:00.348	ID:4	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.348	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.348	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.348	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.348	ID:4	[INFO: Main      ] Node ID: 4
+00:00.348	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.348	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.348	ID:4	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.348	ID:4	[INFO: coap-uip  ] Listening on port 5683
+00:00.348	ID:4	[INFO: Client-Node] === CLIENT NODE 4 STARTING === Secret X=26
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.348	ID:4	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.348	ID:4	[INFO: Client-Node] Node 4: CoAP resources activated.
+00:00.382	ID:1	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.382	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:1	[INFO: Main      ] Node ID: 1
+00:00.382	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.382	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.382	ID:1	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.382	ID:1	[INFO: coap-uip  ] Listening on port 5683
+00:00.382	ID:1	[INFO: CA-Node   ] === CENTRAL AUTHORITY (CA) STARTING ===
+00:00.382	ID:1	[INFO: CA-Node   ] RSA Parameters: N=187, A=3
+00:00.382	ID:1	[INFO: CA-Node   ] Maximum nodes supported: 14
+00:00.382	ID:1	[INFO: CA-Node   ] Waiting for nodes to register...
+00:00.382	ID:1	[INFO: CA-Node   ] CA: RPL DAG Root IP: fd00::201:1:1:1
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: auth/register
+00:00.382	ID:1	[INFO: coap-eng  ] Activating: auth/verify
+00:00.382	ID:1	[INFO: CA-Node   ] CA: Authentication services activated:
+00:00.382	ID:1	[INFO: CA-Node   ]   - Registration: coap://[CA_IP]/auth/register
+00:00.382	ID:1	[INFO: CA-Node   ]   - Verification: coap://[CA_IP]/auth/verify
+00:00.382	ID:1	[INFO: CA-Node   ] CA: Ready to accept node registrations!
+00:00.402	ID:7	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.402	ID:7	[INFO: Main      ] - Routing: RPL Lite
+00:00.402	ID:7	[INFO: Main      ] - Net: sicslowpan
+00:00.402	ID:7	[INFO: Main      ] - MAC: CSMA
+00:00.402	ID:7	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.402	ID:7	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.402	ID:7	[INFO: Main      ] Node ID: 7
+00:00.402	ID:7	[INFO: Main      ] Link-layer address: 0007.0007.0007.0007
+00:00.402	ID:7	[INFO: Main      ] Tentative link-local IPv6 address: fe80::207:7:7:7
+00:00.402	ID:7	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.402	ID:7	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.402	ID:7	[INFO: coap-uip  ] Listening on port 5683
+00:00.402	ID:7	[INFO: Client-Node] === CLIENT NODE 7 STARTING === Secret X=146
+00:00.402	ID:7	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.402	ID:7	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.402	ID:7	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.402	ID:7	[INFO: Client-Node] Node 7: CoAP resources activated.
+00:00.450	ID:14	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.450	ID:14	[INFO: Main      ] - Routing: RPL Lite
+00:00.450	ID:14	[INFO: Main      ] - Net: sicslowpan
+00:00.450	ID:14	[INFO: Main      ] - MAC: CSMA
+00:00.450	ID:14	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.450	ID:14	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.450	ID:14	[INFO: Main      ] Node ID: 14
+00:00.450	ID:14	[INFO: Main      ] Link-layer address: 000e.000e.000e.000e
+00:00.450	ID:14	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20e:e:e:e
+00:00.450	ID:14	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.450	ID:14	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.450	ID:14	[INFO: coap-uip  ] Listening on port 5683
+00:00.450	ID:14	[INFO: Client-Node] === CLIENT NODE 14 STARTING === Secret X=33
+00:00.450	ID:14	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.450	ID:14	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.450	ID:14	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.450	ID:14	[INFO: Client-Node] Node 14: CoAP resources activated.
+00:00.462	ID:15	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.462	ID:15	[INFO: Main      ] - Routing: RPL Lite
+00:00.462	ID:15	[INFO: Main      ] - Net: sicslowpan
+00:00.462	ID:15	[INFO: Main      ] - MAC: CSMA
+00:00.462	ID:15	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.462	ID:15	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.462	ID:15	[INFO: Main      ] Node ID: 15
+00:00.462	ID:15	[INFO: Main      ] Link-layer address: 000f.000f.000f.000f
+00:00.462	ID:15	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20f:f:f:f
+00:00.462	ID:15	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.462	ID:15	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.462	ID:15	[INFO: coap-uip  ] Listening on port 5683
+00:00.462	ID:15	[INFO: Client-Node] === CLIENT NODE 15 STARTING === Secret X=45
+00:00.462	ID:15	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.462	ID:15	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.462	ID:15	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.462	ID:15	[INFO: Client-Node] Node 15: CoAP resources activated.
+00:00.556	ID:10	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.556	ID:10	[INFO: Main      ] - Routing: RPL Lite
+00:00.556	ID:10	[INFO: Main      ] - Net: sicslowpan
+00:00.556	ID:10	[INFO: Main      ] - MAC: CSMA
+00:00.556	ID:10	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.556	ID:10	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.556	ID:10	[INFO: Main      ] Node ID: 10
+00:00.556	ID:10	[INFO: Main      ] Link-layer address: 000a.000a.000a.000a
+00:00.556	ID:10	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20a:a:a:a
+00:00.556	ID:10	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.556	ID:10	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.556	ID:10	[INFO: coap-uip  ] Listening on port 5683
+00:00.556	ID:10	[INFO: Client-Node] === CLIENT NODE 10 STARTING === Secret X=57
+00:00.556	ID:10	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.556	ID:10	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.556	ID:10	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.556	ID:10	[INFO: Client-Node] Node 10: CoAP resources activated.
+00:00.594	ID:12	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.594	ID:12	[INFO: Main      ] - Routing: RPL Lite
+00:00.594	ID:12	[INFO: Main      ] - Net: sicslowpan
+00:00.594	ID:12	[INFO: Main      ] - MAC: CSMA
+00:00.594	ID:12	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.594	ID:12	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.594	ID:12	[INFO: Main      ] Node ID: 12
+00:00.594	ID:12	[INFO: Main      ] Link-layer address: 000c.000c.000c.000c
+00:00.594	ID:12	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20c:c:c:c
+00:00.594	ID:12	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.594	ID:12	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.594	ID:12	[INFO: coap-uip  ] Listening on port 5683
+00:00.594	ID:12	[INFO: Client-Node] === CLIENT NODE 12 STARTING === Secret X=153
+00:00.594	ID:12	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.594	ID:12	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.594	ID:12	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.594	ID:12	[INFO: Client-Node] Node 12: CoAP resources activated.
+00:00.708	ID:9	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.708	ID:9	[INFO: Main      ] - Routing: RPL Lite
+00:00.708	ID:9	[INFO: Main      ] - Net: sicslowpan
+00:00.708	ID:9	[INFO: Main      ] - MAC: CSMA
+00:00.708	ID:9	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.708	ID:9	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.708	ID:9	[INFO: Main      ] Node ID: 9
+00:00.708	ID:9	[INFO: Main      ] Link-layer address: 0009.0009.0009.0009
+00:00.708	ID:9	[INFO: Main      ] Tentative link-local IPv6 address: fe80::209:9:9:9
+00:00.708	ID:9	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.708	ID:9	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.708	ID:9	[INFO: coap-uip  ] Listening on port 5683
+00:00.708	ID:9	[INFO: Client-Node] === CLIENT NODE 9 STARTING === Secret X=91
+00:00.708	ID:9	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.708	ID:9	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.708	ID:9	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.708	ID:9	[INFO: Client-Node] Node 9: CoAP resources activated.
+00:00.715	ID:5	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.715	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.715	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.715	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.715	ID:5	[INFO: Main      ] Node ID: 5
+00:00.715	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.715	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.715	ID:5	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.715	ID:5	[INFO: coap-uip  ] Listening on port 5683
+00:00.715	ID:5	[INFO: Client-Node] === CLIENT NODE 5 STARTING === Secret X=162
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.715	ID:5	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.715	ID:5	[INFO: Client-Node] Node 5: CoAP resources activated.
+00:00.884	ID:13	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.884	ID:13	[INFO: Main      ] - Routing: RPL Lite
+00:00.884	ID:13	[INFO: Main      ] - Net: sicslowpan
+00:00.884	ID:13	[INFO: Main      ] - MAC: CSMA
+00:00.884	ID:13	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.884	ID:13	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.884	ID:13	[INFO: Main      ] Node ID: 13
+00:00.884	ID:13	[INFO: Main      ] Link-layer address: 000d.000d.000d.000d
+00:00.884	ID:13	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20d:d:d:d
+00:00.884	ID:13	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.884	ID:13	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.884	ID:13	[INFO: coap-uip  ] Listening on port 5683
+00:00.884	ID:13	[INFO: Client-Node] === CLIENT NODE 13 STARTING === Secret X=133
+00:00.884	ID:13	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.884	ID:13	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.884	ID:13	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.884	ID:13	[INFO: Client-Node] Node 13: CoAP resources activated.
+00:00.899	ID:3	[INFO: Main      ] Starting Contiki-NG-develop/v5.0-25-g20d6bb452-dirty
+00:00.899	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:3	[INFO: Main      ] Node ID: 3
+00:00.899	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.899	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.899	ID:3	[INFO: coap-eng  ] Starting CoAP engine...
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: .well-known/core
+00:00.899	ID:3	[INFO: coap-uip  ] Listening on port 5683
+00:00.899	ID:3	[INFO: Client-Node] === CLIENT NODE 3 STARTING === Secret X=134
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/receive_witness
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/mutual/msg1
+00:00.899	ID:3	[INFO: coap-eng  ] Activating: auth/mutual/msg3_ack
+00:00.899	ID:3	[INFO: Client-Node] Node 3: CoAP resources activated.
+00:02.472	ID:14	[INFO: Client-Node] Node 14: Still discovering CA...
+00:02.472	ID:14	[INFO: Client-Node] Node 14 IP: (no global addr) - Not in RPL DAG yet
+00:03.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:03.098	ID:8	[INFO: Client-Node] Node 8 IP: (no global addr) - Not in RPL DAG yet
+00:03.114	ID:9	[INFO: Client-Node] Node 9: Still discovering CA...
+00:03.114	ID:9	[INFO: Client-Node] Node 9 IP: (no global addr) - Not in RPL DAG yet
+00:03.749	ID:15	[INFO: Client-Node] Node 15: Still discovering CA...
+00:03.749	ID:15	[INFO: Client-Node] Node 15 IP: (no global addr) - Not in RPL DAG yet
+00:04.269	ID:12	[INFO: Client-Node] Node 12: Still discovering CA...
+00:04.269	ID:12	[INFO: Client-Node] Node 12 IP: (no global addr) - Not in RPL DAG yet
+00:04.382	ID:13	[INFO: Client-Node] Node 13: Still discovering CA...
+00:04.382	ID:13	[INFO: Client-Node] Node 13 IP: fd00::20d:d:d:d
+00:04.988	ID:2	[INFO: Client-Node] Node 2: Still discovering CA...
+00:04.988	ID:2	[INFO: Client-Node] Node 2 IP: fd00::202:2:2:2
+00:05.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:05.246	ID:4	[INFO: Client-Node] Node 4 IP: (no global addr) - Not in RPL DAG yet
+00:05.577	ID:6	[INFO: Client-Node] Node 6: Still discovering CA...
+00:05.577	ID:6	[INFO: Client-Node] Node 6 IP: fd00::206:6:6:6
+00:05.674	ID:11	[INFO: Client-Node] Node 11: Still discovering CA...
+00:05.674	ID:11	[INFO: Client-Node] Node 11 IP: fd00::20b:b:b:b
+00:05.848	ID:7	[INFO: Client-Node] Node 7: Still discovering CA...
+00:05.848	ID:7	[INFO: Client-Node] Node 7 IP: fd00::207:7:7:7
+00:06.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:06.542	ID:3	[INFO: Client-Node] Node 3 IP: (no global addr) - Not in RPL DAG yet
+00:06.724	ID:10	[INFO: Client-Node] Node 10: Still discovering CA...
+00:06.724	ID:10	[INFO: Client-Node] Node 10 IP: fd00::20a:a:a:a
+00:07.464	ID:5	[INFO: Client-Node] Node 5: Still discovering CA...
+00:07.464	ID:5	[INFO: Client-Node] Node 5 IP: fd00::205:5:5:5
+00:12.472	ID:14	[INFO: Client-Node] Node 14: Still discovering CA...
+00:12.472	ID:14	[INFO: Client-Node] Node 14 IP: (no global addr) - Not in RPL DAG yet
+00:13.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:13.098	ID:8	[INFO: Client-Node] Node 8 IP: (no global addr) - Not in RPL DAG yet
+00:13.114	ID:9	[INFO: Client-Node] Node 9: Still discovering CA...
+00:13.114	ID:9	[INFO: Client-Node] Node 9 IP: (no global addr) - Not in RPL DAG yet
+00:13.749	ID:15	[INFO: Client-Node] Node 15: Still discovering CA...
+00:13.749	ID:15	[INFO: Client-Node] Node 15 IP: (no global addr) - Not in RPL DAG yet
+00:14.269	ID:12	[INFO: Client-Node] Node 12: Still discovering CA...
+00:14.269	ID:12	[INFO: Client-Node] Node 12 IP: (no global addr) - Not in RPL DAG yet
+00:14.382	ID:13	[INFO: Client-Node] Node 13: Discovered CA at: fd00::201:1:1:1
+00:14.882	ID:13	[INFO: Client-Node] Node 13: Sending registration (X=133) to CA...
+00:14.883	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:14.899	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+00:14.899	ID:1	[INFO: coap-uip  ]   Length: 25
+00:14.899	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:14.899	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20d:d:d:d
+00:14.899	ID:1	[INFO: CA-Node   ] CA: Node 13 wants to register with secret X = 133
+00:14.899	ID:1	[INFO: CA-Node   ] CA: Node 13 registered successfully (1/14)
+00:14.899	ID:1	[INFO: CA-Node   ] CA: Waiting for 13 more nodes to register...
+00:14.900	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 31 bytes
+00:14.929	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:14.929	ID:13	[INFO: coap-uip  ]   Length: 31
+00:14.929	ID:13	[INFO: Client-Node] Node 13: CA Registration response code 68
+00:14.929	ID:13	[INFO: Client-Node] Node 13: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:14.988	ID:2	[INFO: Client-Node] Node 2: Still discovering CA...
+00:14.988	ID:2	[INFO: Client-Node] Node 2 IP: fd00::202:2:2:2 -> Parent: fe80::201:1:1:1, Rank: 342
+00:15.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:15.246	ID:4	[INFO: Client-Node] Node 4 IP: (no global addr) - Not in RPL DAG yet
+00:15.577	ID:6	[INFO: Client-Node] Node 6: Discovered CA at: fd00::201:1:1:1
+00:15.674	ID:11	[INFO: Client-Node] Node 11: Discovered CA at: fd00::201:1:1:1
+00:15.848	ID:7	[INFO: Client-Node] Node 7: Discovered CA at: fd00::201:1:1:1
+00:16.077	ID:6	[INFO: Client-Node] Node 6: Sending registration (X=149) to CA...
+00:16.078	ID:6	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:16.104	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::206:6:6:6]:5683
+00:16.104	ID:1	[INFO: coap-uip  ]   Length: 25
+00:16.104	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:16.104	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::206:6:6:6
+00:16.104	ID:1	[INFO: CA-Node   ] CA: Node 6 wants to register with secret X = 149
+00:16.104	ID:1	[INFO: CA-Node   ] CA: Node 6 registered successfully (2/14)
+00:16.104	ID:1	[INFO: CA-Node   ] CA: Waiting for 12 more nodes to register...
+00:16.105	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::206:6:6:6]:5683 31 bytes
+00:16.133	ID:6	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:16.133	ID:6	[INFO: coap-uip  ]   Length: 31
+00:16.133	ID:6	[INFO: Client-Node] Node 6: CA Registration response code 68
+00:16.133	ID:6	[INFO: Client-Node] Node 6: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:16.174	ID:11	[INFO: Client-Node] Node 11: Sending registration (X=93) to CA...
+00:16.175	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:16.216	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+00:16.216	ID:1	[INFO: coap-uip  ]   Length: 25
+00:16.216	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:16.216	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20b:b:b:b
+00:16.216	ID:1	[INFO: CA-Node   ] CA: Node 11 wants to register with secret X = 93
+00:16.216	ID:1	[INFO: CA-Node   ] CA: Node 11 registered successfully (3/14)
+00:16.216	ID:1	[INFO: CA-Node   ] CA: Waiting for 11 more nodes to register...
+00:16.217	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 31 bytes
+00:16.231	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:16.231	ID:11	[INFO: coap-uip  ]   Length: 31
+00:16.231	ID:11	[INFO: Client-Node] Node 11: CA Registration response code 68
+00:16.231	ID:11	[INFO: Client-Node] Node 11: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:16.348	ID:7	[INFO: Client-Node] Node 7: Sending registration (X=146) to CA...
+00:16.349	ID:7	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:16.360	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::207:7:7:7]:5683
+00:16.360	ID:1	[INFO: coap-uip  ]   Length: 25
+00:16.360	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:16.360	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::207:7:7:7
+00:16.360	ID:1	[INFO: CA-Node   ] CA: Node 7 wants to register with secret X = 146
+00:16.360	ID:1	[INFO: CA-Node   ] CA: Node 7 registered successfully (4/14)
+00:16.360	ID:1	[INFO: CA-Node   ] CA: Waiting for 10 more nodes to register...
+00:16.361	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::207:7:7:7]:5683 31 bytes
+00:16.394	ID:7	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:16.394	ID:7	[INFO: coap-uip  ]   Length: 31
+00:16.394	ID:7	[INFO: Client-Node] Node 7: CA Registration response code 68
+00:16.394	ID:7	[INFO: Client-Node] Node 7: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:16.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:16.542	ID:3	[INFO: Client-Node] Node 3 IP: fd00::203:3:3:3
+00:16.724	ID:10	[INFO: Client-Node] Node 10: Still discovering CA...
+00:16.724	ID:10	[INFO: Client-Node] Node 10 IP: fd00::20a:a:a:a -> Parent: fe80::201:1:1:1, Rank: 304
+00:17.464	ID:5	[INFO: Client-Node] Node 5: Still discovering CA...
+00:17.464	ID:5	[INFO: Client-Node] Node 5 IP: fd00::205:5:5:5 -> Parent: fe80::201:1:1:1, Rank: 353
+00:19.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:21.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:21.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:21.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:22.472	ID:14	[INFO: Client-Node] Node 14: Still discovering CA...
+00:22.472	ID:14	[INFO: Client-Node] Node 14 IP: fd00::20e:e:e:e
+00:23.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:23.098	ID:8	[INFO: Client-Node] Node 8 IP: (no global addr) - Not in RPL DAG yet
+00:23.114	ID:9	[INFO: Client-Node] Node 9: Still discovering CA...
+00:23.114	ID:9	[INFO: Client-Node] Node 9 IP: (no global addr) - Not in RPL DAG yet
+00:23.749	ID:15	[INFO: Client-Node] Node 15: Still discovering CA...
+00:23.749	ID:15	[INFO: Client-Node] Node 15 IP: fd00::20f:f:f:f -> Parent: fe80::20b:b:b:b, Rank: 548
+00:24.269	ID:12	[INFO: Client-Node] Node 12: Still discovering CA...
+00:24.269	ID:12	[INFO: Client-Node] Node 12 IP: fd00::20c:c:c:c
+00:24.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:24.988	ID:2	[INFO: Client-Node] Node 2: Discovered CA at: fd00::201:1:1:1
+00:25.246	ID:4	[INFO: Client-Node] Node 4: Still discovering CA...
+00:25.246	ID:4	[INFO: Client-Node] Node 4 IP: fd00::204:4:4:4
+00:25.488	ID:2	[INFO: Client-Node] Node 2: Sending registration (X=151) to CA...
+00:25.489	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:25.521	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+00:25.521	ID:1	[INFO: coap-uip  ]   Length: 25
+00:25.521	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:25.521	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::202:2:2:2
+00:25.521	ID:1	[INFO: CA-Node   ] CA: Node 2 wants to register with secret X = 151
+00:25.521	ID:1	[INFO: CA-Node   ] CA: Node 2 registered successfully (5/14)
+00:25.521	ID:1	[INFO: CA-Node   ] CA: Waiting for 9 more nodes to register...
+00:25.522	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 31 bytes
+00:25.546	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:25.546	ID:2	[INFO: coap-uip  ]   Length: 31
+00:25.546	ID:2	[INFO: Client-Node] Node 2: CA Registration response code 68
+00:25.546	ID:2	[INFO: Client-Node] Node 2: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:26.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:26.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:26.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:26.542	ID:3	[INFO: Client-Node] Node 3: Still discovering CA...
+00:26.542	ID:3	[INFO: Client-Node] Node 3 IP: fd00::203:3:3:3 -> Parent: fe80::20b:b:b:b, Rank: 486
+00:26.724	ID:10	[INFO: Client-Node] Node 10: Discovered CA at: fd00::201:1:1:1
+00:27.224	ID:10	[INFO: Client-Node] Node 10: Sending registration (X=57) to CA...
+00:27.225	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:27.240	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+00:27.240	ID:1	[INFO: coap-uip  ]   Length: 25
+00:27.240	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:27.240	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20a:a:a:a
+00:27.240	ID:1	[INFO: CA-Node   ] CA: Node 10 wants to register with secret X = 57
+00:27.240	ID:1	[INFO: CA-Node   ] CA: Node 10 registered successfully (6/14)
+00:27.240	ID:1	[INFO: CA-Node   ] CA: Waiting for 8 more nodes to register...
+00:27.241	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 31 bytes
+00:27.266	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:27.266	ID:10	[INFO: coap-uip  ]   Length: 31
+00:27.266	ID:10	[INFO: Client-Node] Node 10: CA Registration response code 68
+00:27.266	ID:10	[INFO: Client-Node] Node 10: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:27.464	ID:5	[INFO: Client-Node] Node 5: Discovered CA at: fd00::201:1:1:1
+00:27.964	ID:5	[INFO: Client-Node] Node 5: Sending registration (X=162) to CA...
+00:27.965	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:27.972	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+00:27.972	ID:1	[INFO: coap-uip  ]   Length: 25
+00:27.972	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:27.972	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::205:5:5:5
+00:27.972	ID:1	[INFO: CA-Node   ] CA: Node 5 wants to register with secret X = 162
+00:27.972	ID:1	[INFO: CA-Node   ] CA: Node 5 registered successfully (7/14)
+00:27.972	ID:1	[INFO: CA-Node   ] CA: Waiting for 7 more nodes to register...
+00:27.973	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 31 bytes
+00:27.979	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:27.979	ID:5	[INFO: coap-uip  ]   Length: 31
+00:27.979	ID:5	[INFO: Client-Node] Node 5: CA Registration response code 68
+00:27.979	ID:5	[INFO: Client-Node] Node 5: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:29.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=0, Registered=7/14, Verified=0/14
+00:30.382	ID:1	[INFO: CA-Node   ] CA: Waiting for 7 more nodes to register
+00:30.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:31.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:31.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:31.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:32.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:32.472	ID:14	[INFO: Client-Node] Node 14: Discovered CA at: fd00::201:1:1:1
+00:32.972	ID:14	[INFO: Client-Node] Node 14: Sending registration (X=33) to CA...
+00:32.973	ID:14	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:32.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:33.032	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20e:e:e:e]:5683
+00:33.032	ID:1	[INFO: coap-uip  ]   Length: 25
+00:33.032	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:33.032	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20e:e:e:e
+00:33.032	ID:1	[INFO: CA-Node   ] CA: Node 14 wants to register with secret X = 33
+00:33.032	ID:1	[INFO: CA-Node   ] CA: Node 14 registered successfully (8/14)
+00:33.032	ID:1	[INFO: CA-Node   ] CA: Waiting for 6 more nodes to register...
+00:33.033	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20e:e:e:e]:5683 31 bytes
+00:33.094	ID:14	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:33.094	ID:14	[INFO: coap-uip  ]   Length: 31
+00:33.094	ID:14	[INFO: Client-Node] Node 14: CA Registration response code 68
+00:33.094	ID:14	[INFO: Client-Node] Node 14: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:33.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:33.098	ID:8	[INFO: Client-Node] Node 8 IP: (no global addr) - Not in RPL DAG yet
+00:33.114	ID:9	[INFO: Client-Node] Node 9: Still discovering CA...
+00:33.114	ID:9	[INFO: Client-Node] Node 9 IP: fd00::209:9:9:9
+00:33.749	ID:15	[INFO: Client-Node] Node 15: Discovered CA at: fd00::201:1:1:1
+00:34.249	ID:15	[INFO: Client-Node] Node 15: Sending registration (X=45) to CA...
+00:34.250	ID:15	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:34.269	ID:12	[INFO: Client-Node] Node 12: Discovered CA at: fd00::201:1:1:1
+00:34.279	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20f:f:f:f]:5683
+00:34.279	ID:1	[INFO: coap-uip  ]   Length: 25
+00:34.279	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:34.279	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20f:f:f:f
+00:34.279	ID:1	[INFO: CA-Node   ] CA: Node 15 wants to register with secret X = 45
+00:34.279	ID:1	[INFO: CA-Node   ] CA: Node 15 registered successfully (9/14)
+00:34.279	ID:1	[INFO: CA-Node   ] CA: Waiting for 5 more nodes to register...
+00:34.280	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20f:f:f:f]:5683 31 bytes
+00:34.336	ID:15	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:34.336	ID:15	[INFO: coap-uip  ]   Length: 31
+00:34.336	ID:15	[INFO: Client-Node] Node 15: CA Registration response code 68
+00:34.336	ID:15	[INFO: Client-Node] Node 15: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:34.769	ID:12	[INFO: Client-Node] Node 12: Sending registration (X=153) to CA...
+00:34.770	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:34.818	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+00:34.818	ID:1	[INFO: coap-uip  ]   Length: 25
+00:34.818	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:34.818	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::20c:c:c:c
+00:34.818	ID:1	[INFO: CA-Node   ] CA: Node 12 wants to register with secret X = 153
+00:34.818	ID:1	[INFO: CA-Node   ] CA: Node 12 registered successfully (10/14)
+00:34.818	ID:1	[INFO: CA-Node   ] CA: Waiting for 4 more nodes to register...
+00:34.819	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 31 bytes
+00:34.881	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:34.881	ID:12	[INFO: coap-uip  ]   Length: 31
+00:34.881	ID:12	[INFO: Client-Node] Node 12: CA Registration response code 68
+00:34.881	ID:12	[INFO: Client-Node] Node 12: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:34.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:35.246	ID:4	[INFO: Client-Node] Node 4: Discovered CA at: fd00::201:1:1:1
+00:35.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:35.746	ID:4	[INFO: Client-Node] Node 4: Sending registration (X=26) to CA...
+00:35.747	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:35.814	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+00:35.814	ID:1	[INFO: coap-uip  ]   Length: 25
+00:35.814	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:35.814	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::204:4:4:4
+00:35.814	ID:1	[INFO: CA-Node   ] CA: Node 4 wants to register with secret X = 26
+00:35.814	ID:1	[INFO: CA-Node   ] CA: Node 4 registered successfully (11/14)
+00:35.814	ID:1	[INFO: CA-Node   ] CA: Waiting for 3 more nodes to register...
+00:35.815	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 31 bytes
+00:35.855	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:35.855	ID:4	[INFO: coap-uip  ]   Length: 31
+00:35.855	ID:4	[INFO: Client-Node] Node 4: CA Registration response code 68
+00:35.855	ID:4	[INFO: Client-Node] Node 4: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:36.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:36.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:36.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:36.542	ID:3	[INFO: Client-Node] Node 3: Discovered CA at: fd00::201:1:1:1
+00:37.042	ID:3	[INFO: Client-Node] Node 3: Sending registration (X=134) to CA...
+00:37.043	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:37.119	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+00:37.119	ID:1	[INFO: coap-uip  ]   Length: 25
+00:37.119	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:37.119	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::203:3:3:3
+00:37.119	ID:1	[INFO: CA-Node   ] CA: Node 3 wants to register with secret X = 134
+00:37.119	ID:1	[INFO: CA-Node   ] CA: Node 3 registered successfully (12/14)
+00:37.119	ID:1	[INFO: CA-Node   ] CA: Waiting for 2 more nodes to register...
+00:37.120	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 31 bytes
+00:37.172	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:37.172	ID:3	[INFO: coap-uip  ]   Length: 31
+00:37.172	ID:3	[INFO: Client-Node] Node 3: CA Registration response code 68
+00:37.172	ID:3	[INFO: Client-Node] Node 3: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:37.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:37.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:38.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+00:39.336	ID:15	[INFO: Client-Node] Node 15: Still waiting for witness from CA...
+00:39.881	ID:12	[INFO: Client-Node] Node 12: Still waiting for witness from CA...
+00:39.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:40.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:40.855	ID:4	[INFO: Client-Node] Node 4: Still waiting for witness from CA...
+00:41.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:41.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:41.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:42.172	ID:3	[INFO: Client-Node] Node 3: Still waiting for witness from CA...
+00:42.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:42.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:43.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+00:43.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:43.098	ID:8	[INFO: Client-Node] Node 8 IP: (no global addr) - Not in RPL DAG yet
+00:43.114	ID:9	[INFO: Client-Node] Node 9: Discovered CA at: fd00::201:1:1:1
+00:43.614	ID:9	[INFO: Client-Node] Node 9: Sending registration (X=91) to CA...
+00:43.615	ID:9	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+00:43.700	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::209:9:9:9]:5683
+00:43.700	ID:1	[INFO: coap-uip  ]   Length: 25
+00:43.700	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+00:43.700	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::209:9:9:9
+00:43.700	ID:1	[INFO: CA-Node   ] CA: Node 9 wants to register with secret X = 91
+00:43.700	ID:1	[INFO: CA-Node   ] CA: Node 9 registered successfully (13/14)
+00:43.700	ID:1	[INFO: CA-Node   ] CA: Waiting for 1 more nodes to register...
+00:43.701	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::209:9:9:9]:5683 31 bytes
+00:43.794	ID:9	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+00:43.794	ID:9	[INFO: coap-uip  ]   Length: 31
+00:43.794	ID:9	[INFO: Client-Node] Node 9: CA Registration response code 68
+00:43.794	ID:9	[INFO: Client-Node] Node 9: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+00:44.336	ID:15	[INFO: Client-Node] Node 15: Still waiting for witness from CA...
+00:44.881	ID:12	[INFO: Client-Node] Node 12: Still waiting for witness from CA...
+00:44.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:45.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:45.855	ID:4	[INFO: Client-Node] Node 4: Still waiting for witness from CA...
+00:46.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:46.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:46.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:47.172	ID:3	[INFO: Client-Node] Node 3: Still waiting for witness from CA...
+00:47.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:47.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:48.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+00:48.794	ID:9	[INFO: Client-Node] Node 9: Still waiting for witness from CA...
+00:49.336	ID:15	[INFO: Client-Node] Node 15: Still waiting for witness from CA...
+00:49.881	ID:12	[INFO: Client-Node] Node 12: Still waiting for witness from CA...
+00:49.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:50.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:50.855	ID:4	[INFO: Client-Node] Node 4: Still waiting for witness from CA...
+00:51.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:51.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:51.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:52.172	ID:3	[INFO: Client-Node] Node 3: Still waiting for witness from CA...
+00:52.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:52.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:53.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+00:53.098	ID:8	[INFO: Client-Node] Node 8: Still discovering CA...
+00:53.098	ID:8	[INFO: Client-Node] Node 8 IP: fd00::208:8:8:8 -> Parent: fe80::209:9:9:9, Rank: 834
+00:53.794	ID:9	[INFO: Client-Node] Node 9: Still waiting for witness from CA...
+00:54.336	ID:15	[INFO: Client-Node] Node 15: Still waiting for witness from CA...
+00:54.881	ID:12	[INFO: Client-Node] Node 12: Still waiting for witness from CA...
+00:54.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+00:55.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+00:55.855	ID:4	[INFO: Client-Node] Node 4: Still waiting for witness from CA...
+00:56.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+00:56.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+00:56.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+00:57.172	ID:3	[INFO: Client-Node] Node 3: Still waiting for witness from CA...
+00:57.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+00:57.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+00:58.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+00:58.794	ID:9	[INFO: Client-Node] Node 9: Still waiting for witness from CA...
+00:59.336	ID:15	[INFO: Client-Node] Node 15: Still waiting for witness from CA...
+00:59.881	ID:12	[INFO: Client-Node] Node 12: Still waiting for witness from CA...
+00:59.929	ID:13	[INFO: Client-Node] Node 13: Still waiting for witness from CA...
+01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=0, Registered=13/14, Verified=0/14
+01:00.382	ID:1	[INFO: CA-Node   ] CA: Waiting for 1 more nodes to register
+01:00.546	ID:2	[INFO: Client-Node] Node 2: Still waiting for witness from CA...
+01:00.855	ID:4	[INFO: Client-Node] Node 4: Still waiting for witness from CA...
+01:01.133	ID:6	[INFO: Client-Node] Node 6: Still waiting for witness from CA...
+01:01.231	ID:11	[INFO: Client-Node] Node 11: Still waiting for witness from CA...
+01:01.394	ID:7	[INFO: Client-Node] Node 7: Still waiting for witness from CA...
+01:02.172	ID:3	[INFO: Client-Node] Node 3: Still waiting for witness from CA...
+01:02.266	ID:10	[INFO: Client-Node] Node 10: Still waiting for witness from CA...
+01:02.979	ID:5	[INFO: Client-Node] Node 5: Still waiting for witness from CA...
+01:03.094	ID:14	[INFO: Client-Node] Node 14: Still waiting for witness from CA...
+01:03.098	ID:8	[INFO: Client-Node] Node 8: Discovered CA at: fd00::201:1:1:1
+01:03.598	ID:8	[INFO: Client-Node] Node 8: Sending registration (X=53) to CA...
+01:03.599	ID:8	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 25 bytes
+01:03.681	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::208:8:8:8]:5683
+01:03.681	ID:1	[INFO: coap-uip  ]   Length: 25
+01:03.681	ID:1	[INFO: coap-eng  ] /auth/register, method 2, resource->flags 0
+01:03.681	ID:1	[INFO: CA-Node   ] CA: Received registration request from fd00::208:8:8:8
+01:03.681	ID:1	[INFO: CA-Node   ] CA: Node 8 wants to register with secret X = 53
+01:03.681	ID:1	[INFO: CA-Node   ] CA: Node 8 registered successfully (14/14)
+01:03.681	ID:1	[INFO: CA-Node   ] CA: All 14 nodes registered! Ready to compute witnesses...
+01:03.682	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::208:8:8:8]:5683 31 bytes
+01:03.682	ID:1	[INFO: CA-Node   ] CA: All secrets received, computing witnesses...
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computing witnesses for all 14 nodes (using PHI_N = 160)...
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 13 secret: X_1 = 133
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 6 secret: X_2 = 149
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 11 secret: X_3 = 93
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 7 secret: X_4 = 146
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 2 secret: X_5 = 151
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 10 secret: X_6 = 57
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 5 secret: X_7 = 162
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 14 secret: X_8 = 33
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 15 secret: X_9 = 45
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 12 secret: X_10 = 153
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 4 secret: X_11 = 26
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 3 secret: X_12 = 134
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 9 secret: X_13 = 91
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Node 8 secret: X_14 = 53
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Product of all secrets (exponent for Z_common) = 80 (mod 160)
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed Z_common = A^(80) mod 187 = 1
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_1 = A^(80) mod 187 = 1 for node 13
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_2 = A^(80) mod 187 = 1 for node 6
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_3 = A^(80) mod 187 = 1 for node 11
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_4 = A^(120) mod 187 = 67 for node 7
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_5 = A^(80) mod 187 = 1 for node 2
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_6 = A^(80) mod 187 = 1 for node 10
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_7 = A^(120) mod 187 = 67 for node 5
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_8 = A^(80) mod 187 = 1 for node 14
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_9 = A^(112) mod 187 = 86 for node 15
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_10 = A^(80) mod 187 = 1 for node 12
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_11 = A^(120) mod 187 = 67 for node 4
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_12 = A^(40) mod 187 = 67 for node 3
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_13 = A^(80) mod 187 = 1 for node 9
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Computed W_14 = A^(80) mod 187 = 1 for node 8
+01:03.682	ID:1	[INFO: CA-Node   ] CA: All witnesses computed successfully!
+01:03.682	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 13 (1/14)...
+01:03.682	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_1 = 1 to node 13 at fd00::20d:d:d:d
+01:03.683	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 37 bytes
+01:03.691	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.691	ID:13	[INFO: coap-uip  ]   Length: 37
+01:03.691	ID:13	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.691	ID:13	[INFO: Client-Node] Node 13: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.691	ID:13	[INFO: Client-Node] Node 13: Parsed witness: node_id=13, W=1, N=187
+01:03.691	ID:13	[INFO: Client-Node] Node 13: Witness W=1 accepted. Computed my Z = 1
+01:03.692	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:03.732	ID:8	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.732	ID:8	[INFO: coap-uip  ]   Length: 31
+01:03.732	ID:8	[INFO: Client-Node] Node 8: CA Registration response code 68
+01:03.732	ID:8	[INFO: Client-Node] Node 8: CA Registration successful. Status: REGISTERED_WAITING_FOR_ALL. Waiting for witness.
+01:03.767	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+01:03.767	ID:1	[INFO: coap-uip  ]   Length: 15
+01:03.767	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:03.767	ID:1	[INFO: CA-Node   ] CA: Node 13 acknowledged: WITNESS_OK
+01:03.767	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 13
+01:03.767	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 6 (2/14)...
+01:03.767	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_2 = 1 to node 6 at fd00::206:6:6:6
+01:03.768	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::206:6:6:6]:5683 37 bytes
+01:03.794	ID:9	[INFO: Client-Node] Node 9: Still waiting for witness from CA...
+01:03.801	ID:6	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.801	ID:6	[INFO: coap-uip  ]   Length: 37
+01:03.801	ID:6	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.801	ID:6	[INFO: Client-Node] Node 6: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.801	ID:6	[INFO: Client-Node] Node 6: Parsed witness: node_id=6, W=1, N=187
+01:03.801	ID:6	[INFO: Client-Node] Node 6: Witness W=1 accepted. Computed my Z = 1
+01:03.802	ID:6	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:03.826	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::206:6:6:6]:5683
+01:03.826	ID:1	[INFO: coap-uip  ]   Length: 15
+01:03.826	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:03.826	ID:1	[INFO: CA-Node   ] CA: Node 6 acknowledged: WITNESS_OK
+01:03.826	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 6
+01:03.826	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 11 (3/14)...
+01:03.826	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_3 = 1 to node 11 at fd00::20b:b:b:b
+01:03.827	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 37 bytes
+01:03.850	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.850	ID:11	[INFO: coap-uip  ]   Length: 37
+01:03.850	ID:11	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.850	ID:11	[INFO: Client-Node] Node 11: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.850	ID:11	[INFO: Client-Node] Node 11: Parsed witness: node_id=11, W=1, N=187
+01:03.850	ID:11	[INFO: Client-Node] Node 11: Witness W=1 accepted. Computed my Z = 1
+01:03.851	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:03.868	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:03.868	ID:1	[INFO: coap-uip  ]   Length: 15
+01:03.868	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:03.868	ID:1	[INFO: CA-Node   ] CA: Node 11 acknowledged: WITNESS_OK
+01:03.868	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 11
+01:03.868	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 7 (4/14)...
+01:03.868	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_4 = 67 to node 7 at fd00::207:7:7:7
+01:03.869	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::207:7:7:7]:5683 37 bytes
+01:03.891	ID:7	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.891	ID:7	[INFO: coap-uip  ]   Length: 37
+01:03.891	ID:7	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.891	ID:7	[INFO: Client-Node] Node 7: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.891	ID:7	[INFO: Client-Node] Node 7: Parsed witness: node_id=7, W=67, N=187
+01:03.891	ID:7	[INFO: Client-Node] Node 7: Witness W=67 accepted. Computed my Z = 1
+01:03.892	ID:7	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:03.927	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::207:7:7:7]:5683
+01:03.927	ID:1	[INFO: coap-uip  ]   Length: 15
+01:03.927	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:03.927	ID:1	[INFO: CA-Node   ] CA: Node 7 acknowledged: WITNESS_OK
+01:03.927	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 7
+01:03.927	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 2 (5/14)...
+01:03.927	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_5 = 1 to node 2 at fd00::202:2:2:2
+01:03.928	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 37 bytes
+01:03.956	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.956	ID:2	[INFO: coap-uip  ]   Length: 37
+01:03.956	ID:2	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.956	ID:2	[INFO: Client-Node] Node 2: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.956	ID:2	[INFO: Client-Node] Node 2: Parsed witness: node_id=2, W=1, N=187
+01:03.956	ID:2	[INFO: Client-Node] Node 2: Witness W=1 accepted. Computed my Z = 1
+01:03.957	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:03.967	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+01:03.967	ID:1	[INFO: coap-uip  ]   Length: 15
+01:03.967	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:03.967	ID:1	[INFO: CA-Node   ] CA: Node 2 acknowledged: WITNESS_OK
+01:03.967	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 2
+01:03.967	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 10 (6/14)...
+01:03.967	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_6 = 1 to node 10 at fd00::20a:a:a:a
+01:03.968	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 37 bytes
+01:03.984	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:03.984	ID:10	[INFO: coap-uip  ]   Length: 37
+01:03.984	ID:10	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:03.984	ID:10	[INFO: Client-Node] Node 10: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:03.984	ID:10	[INFO: Client-Node] Node 10: Parsed witness: node_id=10, W=1, N=187
+01:03.984	ID:10	[INFO: Client-Node] Node 10: Witness W=1 accepted. Computed my Z = 1
+01:03.985	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.004	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:04.004	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.004	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.004	ID:1	[INFO: CA-Node   ] CA: Node 10 acknowledged: WITNESS_OK
+01:04.004	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 10
+01:04.004	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 5 (7/14)...
+01:04.004	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_7 = 67 to node 5 at fd00::205:5:5:5
+01:04.005	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 37 bytes
+01:04.033	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.033	ID:5	[INFO: coap-uip  ]   Length: 37
+01:04.033	ID:5	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.033	ID:5	[INFO: Client-Node] Node 5: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.033	ID:5	[INFO: Client-Node] Node 5: Parsed witness: node_id=5, W=67, N=187
+01:04.033	ID:5	[INFO: Client-Node] Node 5: Witness W=67 accepted. Computed my Z = 1
+01:04.034	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.051	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+01:04.051	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.051	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.051	ID:1	[INFO: CA-Node   ] CA: Node 5 acknowledged: WITNESS_OK
+01:04.051	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 5
+01:04.051	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 14 (8/14)...
+01:04.051	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_8 = 1 to node 14 at fd00::20e:e:e:e
+01:04.052	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20e:e:e:e]:5683 37 bytes
+01:04.085	ID:14	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.085	ID:14	[INFO: coap-uip  ]   Length: 37
+01:04.085	ID:14	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.085	ID:14	[INFO: Client-Node] Node 14: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.085	ID:14	[INFO: Client-Node] Node 14: Parsed witness: node_id=14, W=1, N=187
+01:04.085	ID:14	[INFO: Client-Node] Node 14: Witness W=1 accepted. Computed my Z = 1
+01:04.086	ID:14	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.113	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20e:e:e:e]:5683
+01:04.113	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.113	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.113	ID:1	[INFO: CA-Node   ] CA: Node 14 acknowledged: WITNESS_OK
+01:04.113	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 14
+01:04.113	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 15 (9/14)...
+01:04.113	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_9 = 86 to node 15 at fd00::20f:f:f:f
+01:04.114	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20f:f:f:f]:5683 37 bytes
+01:04.168	ID:15	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.168	ID:15	[INFO: coap-uip  ]   Length: 37
+01:04.168	ID:15	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.168	ID:15	[INFO: Client-Node] Node 15: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.168	ID:15	[INFO: Client-Node] Node 15: Parsed witness: node_id=15, W=86, N=187
+01:04.168	ID:15	[INFO: Client-Node] Node 15: Witness W=86 accepted. Computed my Z = 1
+01:04.169	ID:15	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.194	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20f:f:f:f]:5683
+01:04.194	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.194	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.194	ID:1	[INFO: CA-Node   ] CA: Node 15 acknowledged: WITNESS_OK
+01:04.194	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 15
+01:04.194	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 12 (10/14)...
+01:04.194	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_10 = 1 to node 12 at fd00::20c:c:c:c
+01:04.195	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 37 bytes
+01:04.247	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.247	ID:12	[INFO: coap-uip  ]   Length: 37
+01:04.247	ID:12	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.247	ID:12	[INFO: Client-Node] Node 12: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.247	ID:12	[INFO: Client-Node] Node 12: Parsed witness: node_id=12, W=1, N=187
+01:04.247	ID:12	[INFO: Client-Node] Node 12: Witness W=1 accepted. Computed my Z = 1
+01:04.248	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.310	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+01:04.310	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.310	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.310	ID:1	[INFO: CA-Node   ] CA: Node 12 acknowledged: WITNESS_OK
+01:04.310	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 12
+01:04.310	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 4 (11/14)...
+01:04.310	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_11 = 67 to node 4 at fd00::204:4:4:4
+01:04.311	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 37 bytes
+01:04.336	ID:15	[INFO: Client-Node] Node 15: Witness received, proceeding to CA verification...
+01:04.393	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.393	ID:4	[INFO: coap-uip  ]   Length: 37
+01:04.393	ID:4	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.393	ID:4	[INFO: Client-Node] Node 4: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.393	ID:4	[INFO: Client-Node] Node 4: Parsed witness: node_id=4, W=67, N=187
+01:04.393	ID:4	[INFO: Client-Node] Node 4: Witness W=67 accepted. Computed my Z = 1
+01:04.394	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.449	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+01:04.449	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.449	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.449	ID:1	[INFO: CA-Node   ] CA: Node 4 acknowledged: WITNESS_OK
+01:04.449	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 4
+01:04.449	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 3 (12/14)...
+01:04.449	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_12 = 67 to node 3 at fd00::203:3:3:3
+01:04.450	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 37 bytes
+01:04.478	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.478	ID:3	[INFO: coap-uip  ]   Length: 37
+01:04.478	ID:3	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.478	ID:3	[INFO: Client-Node] Node 3: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.478	ID:3	[INFO: Client-Node] Node 3: Parsed witness: node_id=3, W=67, N=187
+01:04.478	ID:3	[INFO: Client-Node] Node 3: Witness W=67 accepted. Computed my Z = 1
+01:04.479	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.517	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+01:04.517	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.517	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.517	ID:1	[INFO: CA-Node   ] CA: Node 3 acknowledged: WITNESS_OK
+01:04.517	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 3
+01:04.517	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 9 (13/14)...
+01:04.517	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_13 = 1 to node 9 at fd00::209:9:9:9
+01:04.518	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::209:9:9:9]:5683 37 bytes
+01:04.603	ID:9	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.603	ID:9	[INFO: coap-uip  ]   Length: 37
+01:04.603	ID:9	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.603	ID:9	[INFO: Client-Node] Node 9: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.603	ID:9	[INFO: Client-Node] Node 9: Parsed witness: node_id=9, W=1, N=187
+01:04.603	ID:9	[INFO: Client-Node] Node 9: Witness W=1 accepted. Computed my Z = 1
+01:04.604	ID:9	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.664	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::209:9:9:9]:5683
+01:04.664	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.664	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.664	ID:1	[INFO: CA-Node   ] CA: Node 9 acknowledged: WITNESS_OK
+01:04.664	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 9
+01:04.664	ID:1	[INFO: CA-Node   ] CA: Sending witness to node 8 (14/14)...
+01:04.664	ID:1	[INFO: CA-Node   ] CA: ﾆﾒ Sending W_14 = 1 to node 8 at fd00::208:8:8:8
+01:04.665	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::208:8:8:8]:5683 37 bytes
+01:04.747	ID:8	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.747	ID:8	[INFO: coap-uip  ]   Length: 37
+01:04.747	ID:8	[INFO: coap-eng  ] /auth/receive_witness, method 2, resource->flags 0
+01:04.747	ID:8	[INFO: Client-Node] Node 8: Received CoAP msg on /auth/receive_witness from fd00::201:1:1:1
+01:04.747	ID:8	[INFO: Client-Node] Node 8: Parsed witness: node_id=8, W=1, N=187
+01:04.747	ID:8	[INFO: Client-Node] Node 8: Witness W=1 accepted. Computed my Z = 1
+01:04.748	ID:8	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 15 bytes
+01:04.831	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::208:8:8:8]:5683
+01:04.831	ID:1	[INFO: coap-uip  ]   Length: 15
+01:04.831	ID:1	[INFO: CA-Node   ] CA: Witness sending response: Code 68
+01:04.831	ID:1	[INFO: CA-Node   ] CA: Node 8 acknowledged: WITNESS_OK
+01:04.831	ID:1	[INFO: CA-Node   ] CA: Witness successfully sent to node 8
+01:04.831	ID:1	[INFO: CA-Node   ] CA: All witnesses sent! Waiting for verification requests...
+01:04.836	ID:15	[INFO: Client-Node] Node 15: Sending verification (my_Z=1) to CA...
+01:04.837	ID:15	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:04.881	ID:12	[INFO: Client-Node] Node 12: Witness received, proceeding to CA verification...
+01:04.893	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20f:f:f:f]:5683
+01:04.893	ID:1	[INFO: coap-uip  ]   Length: 23
+01:04.893	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:04.893	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20f:f:f:f
+01:04.893	ID:1	[INFO: CA-Node   ] CA: Node 15 sent Z = 1 for verification
+01:04.893	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:04.893	ID:1	[INFO: CA-Node   ] CA: Node 15 VERIFICATION SUCCESS (1/14 verified)
+01:04.894	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20f:f:f:f]:5683 13 bytes
+01:04.929	ID:13	[INFO: Client-Node] Node 13: Witness received, proceeding to CA verification...
+01:04.933	ID:15	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:04.933	ID:15	[INFO: coap-uip  ]   Length: 13
+01:04.933	ID:15	[INFO: Client-Node] Node 15: CA Verification response code 68
+01:04.933	ID:15	[INFO: Client-Node] Node 15: CA Verification SUCCESSFUL! Result: VERIFIED
+01:04.933	ID:15	[INFO: Client-Node] Node 15: ========== REGISTRATION PHASE COMPLETE ==========
+01:05.381	ID:12	[INFO: Client-Node] Node 12: Sending verification (my_Z=1) to CA...
+01:05.382	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:05.429	ID:13	[INFO: Client-Node] Node 13: Sending verification (my_Z=1) to CA...
+01:05.430	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:05.446	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+01:05.446	ID:1	[INFO: coap-uip  ]   Length: 23
+01:05.446	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:05.446	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20c:c:c:c
+01:05.446	ID:1	[INFO: CA-Node   ] CA: Node 12 sent Z = 1 for verification
+01:05.446	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:05.446	ID:1	[INFO: CA-Node   ] CA: Node 12 VERIFICATION SUCCESS (2/14 verified)
+01:05.447	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 13 bytes
+01:05.468	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+01:05.468	ID:1	[INFO: coap-uip  ]   Length: 23
+01:05.468	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:05.468	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20d:d:d:d
+01:05.468	ID:1	[INFO: CA-Node   ] CA: Node 13 sent Z = 1 for verification
+01:05.468	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:05.468	ID:1	[INFO: CA-Node   ] CA: Node 13 VERIFICATION SUCCESS (3/14 verified)
+01:05.469	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 13 bytes
+01:05.479	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:05.479	ID:13	[INFO: coap-uip  ]   Length: 13
+01:05.479	ID:13	[INFO: Client-Node] Node 13: CA Verification response code 68
+01:05.479	ID:13	[INFO: Client-Node] Node 13: CA Verification SUCCESSFUL! Result: VERIFIED
+01:05.479	ID:13	[INFO: Client-Node] Node 13: ========== REGISTRATION PHASE COMPLETE ==========
+01:05.507	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:05.507	ID:12	[INFO: coap-uip  ]   Length: 13
+01:05.507	ID:12	[INFO: Client-Node] Node 12: CA Verification response code 68
+01:05.507	ID:12	[INFO: Client-Node] Node 12: CA Verification SUCCESSFUL! Result: VERIFIED
+01:05.507	ID:12	[INFO: Client-Node] Node 12: ========== REGISTRATION PHASE COMPLETE ==========
+01:05.546	ID:2	[INFO: Client-Node] Node 2: Witness received, proceeding to CA verification...
+01:05.855	ID:4	[INFO: Client-Node] Node 4: Witness received, proceeding to CA verification...
+01:06.046	ID:2	[INFO: Client-Node] Node 2: Sending verification (my_Z=1) to CA...
+01:06.047	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:06.056	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+01:06.056	ID:1	[INFO: coap-uip  ]   Length: 23
+01:06.056	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:06.056	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::202:2:2:2
+01:06.056	ID:1	[INFO: CA-Node   ] CA: Node 2 sent Z = 1 for verification
+01:06.056	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:06.056	ID:1	[INFO: CA-Node   ] CA: Node 2 VERIFICATION SUCCESS (4/14 verified)
+01:06.057	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 13 bytes
+01:06.062	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:06.062	ID:2	[INFO: coap-uip  ]   Length: 13
+01:06.062	ID:2	[INFO: Client-Node] Node 2: CA Verification response code 68
+01:06.062	ID:2	[INFO: Client-Node] Node 2: CA Verification SUCCESSFUL! Result: VERIFIED
+01:06.062	ID:2	[INFO: Client-Node] Node 2: ========== REGISTRATION PHASE COMPLETE ==========
+01:06.133	ID:6	[INFO: Client-Node] Node 6: Witness received, proceeding to CA verification...
+01:06.231	ID:11	[INFO: Client-Node] Node 11: Witness received, proceeding to CA verification...
+01:06.355	ID:4	[INFO: Client-Node] Node 4: Sending verification (my_Z=1) to CA...
+01:06.356	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:06.394	ID:7	[INFO: Client-Node] Node 7: Witness received, proceeding to CA verification...
+01:06.395	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+01:06.395	ID:1	[INFO: coap-uip  ]   Length: 23
+01:06.395	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:06.395	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::204:4:4:4
+01:06.395	ID:1	[INFO: CA-Node   ] CA: Node 4 sent Z = 1 for verification
+01:06.395	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:06.395	ID:1	[INFO: CA-Node   ] CA: Node 4 VERIFICATION SUCCESS (5/14 verified)
+01:06.396	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 13 bytes
+01:06.442	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:06.442	ID:4	[INFO: coap-uip  ]   Length: 13
+01:06.442	ID:4	[INFO: Client-Node] Node 4: CA Verification response code 68
+01:06.442	ID:4	[INFO: Client-Node] Node 4: CA Verification SUCCESSFUL! Result: VERIFIED
+01:06.442	ID:4	[INFO: Client-Node] Node 4: ========== REGISTRATION PHASE COMPLETE ==========
+01:06.633	ID:6	[INFO: Client-Node] Node 6: Sending verification (my_Z=1) to CA...
+01:06.634	ID:6	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:06.654	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::206:6:6:6]:5683
+01:06.654	ID:1	[INFO: coap-uip  ]   Length: 23
+01:06.654	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:06.654	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::206:6:6:6
+01:06.654	ID:1	[INFO: CA-Node   ] CA: Node 6 sent Z = 1 for verification
+01:06.654	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:06.654	ID:1	[INFO: CA-Node   ] CA: Node 6 VERIFICATION SUCCESS (6/14 verified)
+01:06.655	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::206:6:6:6]:5683 13 bytes
+01:06.661	ID:6	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:06.661	ID:6	[INFO: coap-uip  ]   Length: 13
+01:06.661	ID:6	[INFO: Client-Node] Node 6: CA Verification response code 68
+01:06.661	ID:6	[INFO: Client-Node] Node 6: CA Verification SUCCESSFUL! Result: VERIFIED
+01:06.661	ID:6	[INFO: Client-Node] Node 6: ========== REGISTRATION PHASE COMPLETE ==========
+01:06.731	ID:11	[INFO: Client-Node] Node 11: Sending verification (my_Z=1) to CA...
+01:06.732	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:06.774	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:06.774	ID:1	[INFO: coap-uip  ]   Length: 23
+01:06.774	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:06.774	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20b:b:b:b
+01:06.774	ID:1	[INFO: CA-Node   ] CA: Node 11 sent Z = 1 for verification
+01:06.774	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:06.774	ID:1	[INFO: CA-Node   ] CA: Node 11 VERIFICATION SUCCESS (7/14 verified)
+01:06.775	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 13 bytes
+01:06.781	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:06.781	ID:11	[INFO: coap-uip  ]   Length: 13
+01:06.781	ID:11	[INFO: Client-Node] Node 11: CA Verification response code 68
+01:06.781	ID:11	[INFO: Client-Node] Node 11: CA Verification SUCCESSFUL! Result: VERIFIED
+01:06.781	ID:11	[INFO: Client-Node] Node 11: ========== REGISTRATION PHASE COMPLETE ==========
+01:06.894	ID:7	[INFO: Client-Node] Node 7: Sending verification (my_Z=1) to CA...
+01:06.895	ID:7	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:06.901	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::207:7:7:7]:5683
+01:06.901	ID:1	[INFO: coap-uip  ]   Length: 23
+01:06.901	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:06.901	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::207:7:7:7
+01:06.901	ID:1	[INFO: CA-Node   ] CA: Node 7 sent Z = 1 for verification
+01:06.901	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:06.901	ID:1	[INFO: CA-Node   ] CA: Node 7 VERIFICATION SUCCESS (8/14 verified)
+01:06.902	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::207:7:7:7]:5683 13 bytes
+01:06.939	ID:7	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:06.939	ID:7	[INFO: coap-uip  ]   Length: 13
+01:06.939	ID:7	[INFO: Client-Node] Node 7: CA Verification response code 68
+01:06.939	ID:7	[INFO: Client-Node] Node 7: CA Verification SUCCESSFUL! Result: VERIFIED
+01:06.939	ID:7	[INFO: Client-Node] Node 7: ========== REGISTRATION PHASE COMPLETE ==========
+01:07.112	ID:15	[INFO: Client-Node] Node 15: Registration complete. Moving to Mutual Auth Idle.
+01:07.131	ID:2	[INFO: Client-Node] Node 2: Registration complete. Moving to Mutual Auth Idle.
+01:07.172	ID:3	[INFO: Client-Node] Node 3: Witness received, proceeding to CA verification...
+01:07.266	ID:10	[INFO: Client-Node] Node 10: Witness received, proceeding to CA verification...
+01:07.672	ID:3	[INFO: Client-Node] Node 3: Sending verification (my_Z=1) to CA...
+01:07.673	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:07.705	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+01:07.705	ID:1	[INFO: coap-uip  ]   Length: 23
+01:07.705	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:07.705	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::203:3:3:3
+01:07.705	ID:1	[INFO: CA-Node   ] CA: Node 3 sent Z = 1 for verification
+01:07.705	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:07.705	ID:1	[INFO: CA-Node   ] CA: Node 3 VERIFICATION SUCCESS (9/14 verified)
+01:07.706	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 13 bytes
+01:07.754	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:07.754	ID:3	[INFO: coap-uip  ]   Length: 13
+01:07.754	ID:3	[INFO: Client-Node] Node 3: CA Verification response code 68
+01:07.754	ID:3	[INFO: Client-Node] Node 3: CA Verification SUCCESSFUL! Result: VERIFIED
+01:07.754	ID:3	[INFO: Client-Node] Node 3: ========== REGISTRATION PHASE COMPLETE ==========
+01:07.766	ID:10	[INFO: Client-Node] Node 10: Sending verification (my_Z=1) to CA...
+01:07.767	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:07.778	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:07.778	ID:1	[INFO: coap-uip  ]   Length: 23
+01:07.778	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:07.778	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20a:a:a:a
+01:07.778	ID:1	[INFO: CA-Node   ] CA: Node 10 sent Z = 1 for verification
+01:07.778	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:07.778	ID:1	[INFO: CA-Node   ] CA: Node 10 VERIFICATION SUCCESS (10/14 verified)
+01:07.779	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 13 bytes
+01:07.805	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:07.805	ID:10	[INFO: coap-uip  ]   Length: 13
+01:07.805	ID:10	[INFO: Client-Node] Node 10: CA Verification response code 68
+01:07.805	ID:10	[INFO: Client-Node] Node 10: CA Verification SUCCESSFUL! Result: VERIFIED
+01:07.805	ID:10	[INFO: Client-Node] Node 10: ========== REGISTRATION PHASE COMPLETE ==========
+01:07.979	ID:5	[INFO: Client-Node] Node 5: Witness received, proceeding to CA verification...
+01:08.084	ID:2	[INFO: Client-Node] Node 2 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:08.094	ID:14	[INFO: Client-Node] Node 14: Witness received, proceeding to CA verification...
+01:08.315	ID:15	[INFO: Client-Node] Node 15 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:08.339	ID:11	[INFO: Client-Node] Node 11: Registration complete. Moving to Mutual Auth Idle.
+01:08.452	ID:13	[INFO: Client-Node] Node 13: Registration complete. Moving to Mutual Auth Idle.
+01:08.479	ID:5	[INFO: Client-Node] Node 5: Sending verification (my_Z=1) to CA...
+01:08.480	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:08.504	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+01:08.504	ID:1	[INFO: coap-uip  ]   Length: 23
+01:08.504	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:08.504	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::205:5:5:5
+01:08.504	ID:1	[INFO: CA-Node   ] CA: Node 5 sent Z = 1 for verification
+01:08.504	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:08.504	ID:1	[INFO: CA-Node   ] CA: Node 5 VERIFICATION SUCCESS (11/14 verified)
+01:08.505	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 13 bytes
+01:08.535	ID:2	[INFO: Client-Node] Node 2 (Initiator): Attempting to discover/select peer.
+01:08.535	ID:2	[INFO: Client-Node] Node 2: Selected peer Node 3 for mutual auth at fd00::203:3:3:3
+01:08.535	ID:2	[INFO: Client-Node] Node 2: Peer Node 3 selected. Will initiate M1.
+01:08.538	ID:12	[INFO: Client-Node] Node 12: Registration complete. Moving to Mutual Auth Idle.
+01:08.540	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:08.540	ID:5	[INFO: coap-uip  ]   Length: 13
+01:08.540	ID:5	[INFO: Client-Node] Node 5: CA Verification response code 68
+01:08.540	ID:5	[INFO: Client-Node] Node 5: CA Verification SUCCESSFUL! Result: VERIFIED
+01:08.540	ID:5	[INFO: Client-Node] Node 5: ========== REGISTRATION PHASE COMPLETE ==========
+01:08.594	ID:14	[INFO: Client-Node] Node 14: Sending verification (my_Z=1) to CA...
+01:08.595	ID:14	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:08.653	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20e:e:e:e]:5683
+01:08.653	ID:1	[INFO: coap-uip  ]   Length: 23
+01:08.653	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:08.653	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::20e:e:e:e
+01:08.653	ID:1	[INFO: CA-Node   ] CA: Node 14 sent Z = 1 for verification
+01:08.653	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:08.653	ID:1	[INFO: CA-Node   ] CA: Node 14 VERIFICATION SUCCESS (12/14 verified)
+01:08.654	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::20e:e:e:e]:5683 13 bytes
+01:08.711	ID:14	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:08.711	ID:14	[INFO: coap-uip  ]   Length: 13
+01:08.711	ID:14	[INFO: Client-Node] Node 14: CA Verification response code 68
+01:08.711	ID:14	[INFO: Client-Node] Node 14: CA Verification SUCCESSFUL! Result: VERIFIED
+01:08.711	ID:14	[INFO: Client-Node] Node 14: ========== REGISTRATION PHASE COMPLETE ==========
+01:08.732	ID:8	[INFO: Client-Node] Node 8: Witness received, proceeding to CA verification...
+01:08.756	ID:13	[INFO: Client-Node] Node 13 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:08.794	ID:9	[INFO: Client-Node] Node 9: Witness received, proceeding to CA verification...
+01:09.035	ID:2	[INFO: Client-Node] Node 2 (Initiator): Sending M1 to Node 3 (Attempt 1/1)
+01:09.035	ID:2	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 2, Peer 3)
+01:09.035	ID:2	[INFO: Client-Node] Node 2: Nonce_A(rand=20318, ts=68) for M1 to Node 3
+01:09.036	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 64 bytes
+01:09.048	ID:3	[INFO: Client-Node] Node 3: Registration complete. Moving to Mutual Auth Idle.
+01:09.102	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+01:09.102	ID:3	[INFO: coap-uip  ]   Length: 64
+01:09.102	ID:3	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:09.102	ID:3	[INFO: Client-Node] Node 3 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::202:2:2:2
+01:09.102	ID:3	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 3, Peer 2)
+01:09.102	ID:3	[INFO: Client-Node] Node 3: Parsed M1 from Node 2. Nonce_A(rand=20318, ts=68)
+01:09.102	ID:3	[INFO: Client-Node] Node 3: Nonce_A check: Current Responder Time=68, Received Nonce_A ts=68, Diff=0
+01:09.102	ID:3	[INFO: Client-Node] Node 3: Initiator Node 2 successfully authenticated to me!
+01:09.102	ID:3	[INFO: Client-Node] Node 3: Sent M2 (auth response) to Node 2. Nonce_B(rand=1511, ts=68)
+01:09.103	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 47 bytes
+01:09.103	ID:11	[INFO: Client-Node] Node 11 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:09.160	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+01:09.160	ID:2	[INFO: coap-uip  ]   Length: 47
+01:09.160	ID:2	[INFO: Client-Node] Node 2 (Initiator): Received M2 response from peer Node 3, code 68
+01:09.160	ID:2	[INFO: Client-Node] Node 2: Parsed M2 from Node 3. Nonce_B(rand=1511, ts=68)
+01:09.160	ID:2	[INFO: Client-Node] Node 2: Responder Node 3 successfully authenticated to me!
+01:09.160	ID:2	[INFO: Client-Node] Node 2 (Initiator): Sending M3 (ACK) to Node 3
+01:09.161	ID:2	[INFO: coap-uip  ] sent to coap://[fd00::203:3:3:3]:5683 34 bytes
+01:09.162	ID:2	[WARN: coap      ] Server not responding
+01:09.162	ID:2	[WARN: Client-Node] Node 2 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 3.
+01:09.162	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+01:09.162	ID:2	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:09.162	ID:2	[INFO: Client-Node] Role: Initiator, Node ID: 2, Peer ID: 3
+01:09.162	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+01:09.162	ID:2	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 127136 ticks (~127136 us)
+01:09.162	ID:2	[INFO: Client-Node]   Time CPU: 127 ms, LPM: 0 ms, TX: 6 ms, RX: 120 ms
+01:09.162	ID:2	[INFO: Client-Node]   Energy CPU: 0.687 mJ
+01:09.162	ID:2	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:09.162	ID:2	[INFO: Client-Node]   Energy TX:  0.347 mJ
+01:09.162	ID:2	[INFO: Client-Node]   Energy RX:  6.796 mJ
+01:09.162	ID:2	[INFO: Client-Node]   Total Energy Consumed: 7.829 mJ
+01:09.162	ID:2	[INFO: Client-Node] ----------------------------------------------------------
+01:09.162	ID:2	[INFO: Client-Node] Node 2: Mutual authentication with peer 3 completed successfully (I am Initiator).
+01:09.162	ID:2	[INFO: Client-Node] Node 2: M3 sequence complete. Stopping timer.
+01:09.232	ID:8	[INFO: Client-Node] Node 8: Sending verification (my_Z=1) to CA...
+01:09.233	ID:8	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:09.294	ID:9	[INFO: Client-Node] Node 9: Sending verification (my_Z=1) to CA...
+01:09.295	ID:9	[INFO: coap-uip  ] sent to coap://[fd00::201:1:1:1]:5683 23 bytes
+01:09.307	ID:3	[INFO: coap-uip  ] receiving UDP datagram from [fd00::202:2:2:2]:5683
+01:09.307	ID:3	[INFO: coap-uip  ]   Length: 34
+01:09.307	ID:3	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:09.307	ID:3	[INFO: Client-Node] Node 3 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::202:2:2:2
+01:09.307	ID:3	[INFO: Client-Node] Node 3: ACK payload from initiator: M_ACK_OK
+01:09.307	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+01:09.307	ID:3	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:09.307	ID:3	[INFO: Client-Node] Role: Responder, Node ID: 3, Peer ID: 2
+01:09.307	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+01:09.307	ID:3	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 205040 ticks (~205040 us)
+01:09.307	ID:3	[INFO: Client-Node]   Time CPU: 205 ms, LPM: 0 ms, TX: 7 ms, RX: 197 ms
+01:09.307	ID:3	[INFO: Client-Node]   Energy CPU: 1.107 mJ
+01:09.307	ID:3	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:09.307	ID:3	[INFO: Client-Node]   Energy TX:  0.376 mJ
+01:09.307	ID:3	[INFO: Client-Node]   Energy RX:  11.158 mJ
+01:09.307	ID:3	[INFO: Client-Node]   Total Energy Consumed: 12.641 mJ
+01:09.307	ID:3	[INFO: Client-Node] ----------------------------------------------------------
+01:09.307	ID:3	[INFO: Client-Node] Node 3: Mutual authentication with peer 2 completed successfully (I am Responder).
+01:09.308	ID:3	[INFO: coap-uip  ] sent to coap://[fd00::202:2:2:2]:5683 20 bytes
+01:09.385	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::208:8:8:8]:5683
+01:09.385	ID:1	[INFO: coap-uip  ]   Length: 23
+01:09.385	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:09.385	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::208:8:8:8
+01:09.385	ID:1	[INFO: CA-Node   ] CA: Node 8 sent Z = 1 for verification
+01:09.385	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:09.385	ID:1	[INFO: CA-Node   ] CA: Node 8 VERIFICATION SUCCESS (13/14 verified)
+01:09.386	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::208:8:8:8]:5683 13 bytes
+01:09.437	ID:2	[INFO: coap-uip  ] receiving UDP datagram from [fd00::203:3:3:3]:5683
+01:09.437	ID:2	[INFO: coap-uip  ]   Length: 20
+01:09.451	ID:1	[INFO: coap-uip  ] receiving UDP datagram from [fd00::209:9:9:9]:5683
+01:09.451	ID:1	[INFO: coap-uip  ]   Length: 23
+01:09.451	ID:1	[INFO: coap-eng  ] /auth/verify, method 2, resource->flags 0
+01:09.451	ID:1	[INFO: CA-Node   ] CA: Received verification request from fd00::209:9:9:9
+01:09.451	ID:1	[INFO: CA-Node   ] CA: Node 9 sent Z = 1 for verification
+01:09.451	ID:1	[INFO: CA-Node   ] CA: Expected Z_common = 1
+01:09.451	ID:1	[INFO: CA-Node   ] CA: Node 9 VERIFICATION SUCCESS (14/14 verified)
+01:09.451	ID:1	[INFO: CA-Node   ] CA: ALL NODES SUCCESSFULLY REGISTERED AND VERIFIED!
+01:09.451	ID:1	[INFO: CA-Node   ] CA: ========== REGISTRATION PHASE COMPLETE ==========
+01:09.452	ID:1	[INFO: coap-uip  ] sent to coap://[fd00::209:9:9:9]:5683 13 bytes
+01:09.509	ID:8	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:09.509	ID:8	[INFO: coap-uip  ]   Length: 13
+01:09.509	ID:8	[INFO: Client-Node] Node 8: CA Verification response code 68
+01:09.509	ID:8	[INFO: Client-Node] Node 8: CA Verification SUCCESSFUL! Result: VERIFIED
+01:09.509	ID:8	[INFO: Client-Node] Node 8: ========== REGISTRATION PHASE COMPLETE ==========
+01:09.520	ID:7	[INFO: Client-Node] Node 7: Registration complete. Moving to Mutual Auth Idle.
+01:09.556	ID:9	[INFO: coap-uip  ] receiving UDP datagram from [fd00::201:1:1:1]:5683
+01:09.556	ID:9	[INFO: coap-uip  ]   Length: 13
+01:09.556	ID:9	[INFO: Client-Node] Node 9: CA Verification response code 68
+01:09.556	ID:9	[INFO: Client-Node] Node 9: CA Verification SUCCESSFUL! Result: VERIFIED
+01:09.556	ID:9	[INFO: Client-Node] Node 9: ========== REGISTRATION PHASE COMPLETE ==========
+01:09.600	ID:12	[INFO: Client-Node] Node 12 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:09.628	ID:5	[INFO: Client-Node] Node 5: Registration complete. Moving to Mutual Auth Idle.
+01:09.947	ID:4	[INFO: Client-Node] Node 4: Registration complete. Moving to Mutual Auth Idle.
+01:09.994	ID:3	[INFO: Client-Node] Node 3: Mutual authentication session previously established. Idling permanently for this run.
+01:10.002	ID:6	[INFO: Client-Node] Node 6: Registration complete. Moving to Mutual Auth Idle.
+01:10.013	ID:5	[INFO: Client-Node] Node 5 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:10.143	ID:12	[INFO: Client-Node] Node 12 (Initiator): Attempting to discover/select peer.
+01:10.143	ID:12	[INFO: Client-Node] Node 12: Selected peer Node 13 for mutual auth at fd00::20d:d:d:d
+01:10.143	ID:12	[INFO: Client-Node] Node 12: Peer Node 13 selected. Will initiate M1.
+01:10.406	ID:7	[INFO: Client-Node] Node 7 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:10.437	ID:6	[INFO: Client-Node] Node 6 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:10.643	ID:12	[INFO: Client-Node] Node 12 (Initiator): Sending M1 to Node 13 (Attempt 1/1)
+01:10.643	ID:12	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 12, Peer 13)
+01:10.643	ID:12	[INFO: Client-Node] Node 12: Nonce_A(rand=44651, ts=70) for M1 to Node 13
+01:10.644	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 64 bytes
+01:10.715	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+01:10.715	ID:13	[INFO: coap-uip  ]   Length: 64
+01:10.715	ID:13	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:10.715	ID:13	[INFO: Client-Node] Node 13 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20c:c:c:c
+01:10.715	ID:13	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 13, Peer 12)
+01:10.715	ID:13	[INFO: Client-Node] Node 13: Parsed M1 from Node 12. Nonce_A(rand=44651, ts=70)
+01:10.715	ID:13	[INFO: Client-Node] Node 13: Nonce_A check: Current Responder Time=69, Received Nonce_A ts=70, Diff=-1
+01:10.715	ID:13	[WARN: Client-Node] Node 13: Nonce_A from Node 12 is not fresh.
+01:10.716	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 18 bytes
+01:10.790	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+01:10.790	ID:12	[INFO: coap-uip  ]   Length: 18
+01:10.790	ID:12	[INFO: Client-Node] Node 12 (Initiator): Received M2 response from peer Node 13, code 140
+01:10.790	ID:12	[WARN: Client-Node] Node 12: Peer Node 13 responded to M1 with error 140.
+01:10.955	ID:6	[INFO: Client-Node] Node 6 (Initiator): Attempting to discover/select peer.
+01:10.955	ID:6	[INFO: Client-Node] Node 6: Selected peer Node 7 for mutual auth at fd00::207:7:7:7
+01:10.955	ID:6	[INFO: Client-Node] Node 6: Peer Node 7 selected. Will initiate M1.
+01:11.085	ID:4	[INFO: Client-Node] Node 4 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:11.455	ID:6	[INFO: Client-Node] Node 6 (Initiator): Sending M1 to Node 7 (Attempt 1/1)
+01:11.455	ID:6	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 6, Peer 7)
+01:11.455	ID:6	[INFO: Client-Node] Node 6: Nonce_A(rand=26136, ts=71) for M1 to Node 7
+01:11.456	ID:6	[INFO: coap-uip  ] sent to coap://[fd00::207:7:7:7]:5683 64 bytes
+01:11.522	ID:7	[INFO: coap-uip  ] receiving UDP datagram from [fd00::206:6:6:6]:5683
+01:11.522	ID:7	[INFO: coap-uip  ]   Length: 64
+01:11.522	ID:7	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:11.522	ID:7	[INFO: Client-Node] Node 7 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::206:6:6:6
+01:11.522	ID:7	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 7, Peer 6)
+01:11.522	ID:7	[INFO: Client-Node] Node 7: Parsed M1 from Node 6. Nonce_A(rand=26136, ts=71)
+01:11.522	ID:7	[INFO: Client-Node] Node 7: Nonce_A check: Current Responder Time=71, Received Nonce_A ts=71, Diff=0
+01:11.522	ID:7	[INFO: Client-Node] Node 7: Initiator Node 6 successfully authenticated to me!
+01:11.522	ID:7	[INFO: Client-Node] Node 7: Sent M2 (auth response) to Node 6. Nonce_B(rand=50684, ts=71)
+01:11.523	ID:7	[INFO: coap-uip  ] sent to coap://[fd00::206:6:6:6]:5683 47 bytes
+01:11.552	ID:10	[INFO: Client-Node] Node 10: Registration complete. Moving to Mutual Auth Idle.
+01:11.554	ID:4	[INFO: Client-Node] Node 4 (Initiator): Attempting to discover/select peer.
+01:11.554	ID:4	[INFO: Client-Node] Node 4: Selected peer Node 5 for mutual auth at fd00::205:5:5:5
+01:11.554	ID:4	[INFO: Client-Node] Node 4: Peer Node 5 selected. Will initiate M1.
+01:11.561	ID:6	[INFO: coap-uip  ] receiving UDP datagram from [fd00::207:7:7:7]:5683
+01:11.561	ID:6	[INFO: coap-uip  ]   Length: 47
+01:11.561	ID:6	[INFO: Client-Node] Node 6 (Initiator): Received M2 response from peer Node 7, code 68
+01:11.561	ID:6	[INFO: Client-Node] Node 6: Parsed M2 from Node 7. Nonce_B(rand=50684, ts=71)
+01:11.561	ID:6	[INFO: Client-Node] Node 6: Responder Node 7 successfully authenticated to me!
+01:11.561	ID:6	[INFO: Client-Node] Node 6 (Initiator): Sending M3 (ACK) to Node 7
+01:11.562	ID:6	[INFO: coap-uip  ] sent to coap://[fd00::207:7:7:7]:5683 34 bytes
+01:11.563	ID:6	[WARN: coap      ] Server not responding
+01:11.563	ID:6	[WARN: Client-Node] Node 6 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 7.
+01:11.563	ID:6	[INFO: Client-Node] ----------------------------------------------------------
+01:11.563	ID:6	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:11.563	ID:6	[INFO: Client-Node] Role: Initiator, Node ID: 6, Peer ID: 7
+01:11.563	ID:6	[INFO: Client-Node] ----------------------------------------------------------
+01:11.563	ID:6	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 108136 ticks (~108136 us)
+01:11.563	ID:6	[INFO: Client-Node]   Time CPU: 108 ms, LPM: 0 ms, TX: 6 ms, RX: 101 ms
+01:11.563	ID:6	[INFO: Client-Node]   Energy CPU: 0.584 mJ
+01:11.563	ID:6	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:11.563	ID:6	[INFO: Client-Node]   Energy TX:  0.347 mJ
+01:11.563	ID:6	[INFO: Client-Node]   Energy RX:  5.724 mJ
+01:11.563	ID:6	[INFO: Client-Node]   Total Energy Consumed: 6.655 mJ
+01:11.563	ID:6	[INFO: Client-Node] ----------------------------------------------------------
+01:11.563	ID:6	[INFO: Client-Node] Node 6: Mutual authentication with peer 7 completed successfully (I am Initiator).
+01:11.563	ID:6	[INFO: Client-Node] Node 6: M3 sequence complete. Stopping timer.
+01:11.626	ID:7	[INFO: coap-uip  ] receiving UDP datagram from [fd00::206:6:6:6]:5683
+01:11.626	ID:7	[INFO: coap-uip  ]   Length: 34
+01:11.626	ID:7	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:11.626	ID:7	[INFO: Client-Node] Node 7 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::206:6:6:6
+01:11.626	ID:7	[INFO: Client-Node] Node 7: ACK payload from initiator: M_ACK_OK
+01:11.626	ID:7	[INFO: Client-Node] ----------------------------------------------------------
+01:11.626	ID:7	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:11.626	ID:7	[INFO: Client-Node] Role: Responder, Node ID: 7, Peer ID: 6
+01:11.626	ID:7	[INFO: Client-Node] ----------------------------------------------------------
+01:11.626	ID:7	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 104040 ticks (~104040 us)
+01:11.626	ID:7	[INFO: Client-Node]   Time CPU: 104 ms, LPM: 0 ms, TX: 6 ms, RX: 97 ms
+01:11.626	ID:7	[INFO: Client-Node]   Energy CPU: 0.562 mJ
+01:11.626	ID:7	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:11.626	ID:7	[INFO: Client-Node]   Energy TX:  0.319 mJ
+01:11.626	ID:7	[INFO: Client-Node]   Energy RX:  5.524 mJ
+01:11.626	ID:7	[INFO: Client-Node]   Total Energy Consumed: 6.404 mJ
+01:11.626	ID:7	[INFO: Client-Node] ----------------------------------------------------------
+01:11.626	ID:7	[INFO: Client-Node] Node 7: Mutual authentication with peer 6 completed successfully (I am Responder).
+01:11.627	ID:7	[INFO: coap-uip  ] sent to coap://[fd00::206:6:6:6]:5683 20 bytes
+01:11.662	ID:6	[INFO: coap-uip  ] receiving UDP datagram from [fd00::207:7:7:7]:5683
+01:11.662	ID:6	[INFO: coap-uip  ]   Length: 20
+01:11.966	ID:14	[INFO: Client-Node] Node 14: Registration complete. Moving to Mutual Auth Idle.
+01:12.054	ID:4	[INFO: Client-Node] Node 4 (Initiator): Sending M1 to Node 5 (Attempt 1/1)
+01:12.054	ID:4	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 4, Peer 5)
+01:12.054	ID:4	[INFO: Client-Node] Node 4: Nonce_A(rand=31917, ts=71) for M1 to Node 5
+01:12.055	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 64 bytes
+01:12.121	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+01:12.121	ID:5	[INFO: coap-uip  ]   Length: 64
+01:12.121	ID:5	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:12.121	ID:5	[INFO: Client-Node] Node 5 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::204:4:4:4
+01:12.121	ID:5	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 5, Peer 4)
+01:12.121	ID:5	[INFO: Client-Node] Node 5: Parsed M1 from Node 4. Nonce_A(rand=31917, ts=71)
+01:12.121	ID:5	[INFO: Client-Node] Node 5: Nonce_A check: Current Responder Time=71, Received Nonce_A ts=71, Diff=0
+01:12.121	ID:5	[INFO: Client-Node] Node 5: Initiator Node 4 successfully authenticated to me!
+01:12.121	ID:5	[INFO: Client-Node] Node 5: Sent M2 (auth response) to Node 4. Nonce_B(rand=38641, ts=71)
+01:12.122	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 47 bytes
+01:12.178	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+01:12.178	ID:4	[INFO: coap-uip  ]   Length: 47
+01:12.178	ID:4	[INFO: Client-Node] Node 4 (Initiator): Received M2 response from peer Node 5, code 68
+01:12.178	ID:4	[INFO: Client-Node] Node 4: Parsed M2 from Node 5. Nonce_B(rand=38641, ts=71)
+01:12.178	ID:4	[INFO: Client-Node] Node 4: Responder Node 5 successfully authenticated to me!
+01:12.178	ID:4	[INFO: Client-Node] Node 4 (Initiator): Sending M3 (ACK) to Node 5
+01:12.179	ID:4	[INFO: coap-uip  ] sent to coap://[fd00::205:5:5:5]:5683 34 bytes
+01:12.180	ID:4	[WARN: coap      ] Server not responding
+01:12.180	ID:4	[WARN: Client-Node] Node 4 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 5.
+01:12.180	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+01:12.180	ID:4	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:12.180	ID:4	[INFO: Client-Node] Role: Initiator, Node ID: 4, Peer ID: 5
+01:12.180	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+01:12.180	ID:4	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 126392 ticks (~126392 us)
+01:12.180	ID:4	[INFO: Client-Node]   Time CPU: 126 ms, LPM: 0 ms, TX: 6 ms, RX: 119 ms
+01:12.180	ID:4	[INFO: Client-Node]   Energy CPU: 0.683 mJ
+01:12.180	ID:4	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:12.180	ID:4	[INFO: Client-Node]   Energy TX:  0.347 mJ
+01:12.180	ID:4	[INFO: Client-Node]   Energy RX:  6.754 mJ
+01:12.180	ID:4	[INFO: Client-Node]   Total Energy Consumed: 7.783 mJ
+01:12.180	ID:4	[INFO: Client-Node] ----------------------------------------------------------
+01:12.180	ID:4	[INFO: Client-Node] Node 4: Mutual authentication with peer 5 completed successfully (I am Initiator).
+01:12.180	ID:4	[INFO: Client-Node] Node 4: M3 sequence complete. Stopping timer.
+01:12.216	ID:10	[INFO: Client-Node] Node 10 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:12.262	ID:5	[INFO: coap-uip  ] receiving UDP datagram from [fd00::204:4:4:4]:5683
+01:12.262	ID:5	[INFO: coap-uip  ]   Length: 34
+01:12.262	ID:5	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:12.262	ID:5	[INFO: Client-Node] Node 5 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::204:4:4:4
+01:12.262	ID:5	[INFO: Client-Node] Node 5: ACK payload from initiator: M_ACK_OK
+01:12.262	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+01:12.262	ID:5	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:12.262	ID:5	[INFO: Client-Node] Role: Responder, Node ID: 5, Peer ID: 4
+01:12.262	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+01:12.262	ID:5	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 141040 ticks (~141040 us)
+01:12.262	ID:5	[INFO: Client-Node]   Time CPU: 141 ms, LPM: 0 ms, TX: 6 ms, RX: 134 ms
+01:12.262	ID:5	[INFO: Client-Node]   Energy CPU: 0.762 mJ
+01:12.262	ID:5	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:12.262	ID:5	[INFO: Client-Node]   Energy TX:  0.319 mJ
+01:12.262	ID:5	[INFO: Client-Node]   Energy RX:  7.610 mJ
+01:12.262	ID:5	[INFO: Client-Node]   Total Energy Consumed: 8.691 mJ
+01:12.262	ID:5	[INFO: Client-Node] ----------------------------------------------------------
+01:12.262	ID:5	[INFO: Client-Node] Node 5: Mutual authentication with peer 4 completed successfully (I am Responder).
+01:12.263	ID:5	[INFO: coap-uip  ] sent to coap://[fd00::204:4:4:4]:5683 20 bytes
+01:12.351	ID:4	[INFO: coap-uip  ] receiving UDP datagram from [fd00::205:5:5:5]:5683
+01:12.351	ID:4	[INFO: coap-uip  ]   Length: 20
+01:12.440	ID:14	[INFO: Client-Node] Node 14 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:12.775	ID:8	[INFO: Client-Node] Node 8: Registration complete. Moving to Mutual Auth Idle.
+01:12.779	ID:10	[INFO: Client-Node] Node 10 (Initiator): Attempting to discover/select peer.
+01:12.779	ID:10	[INFO: Client-Node] Node 10: Selected peer Node 11 for mutual auth at fd00::20b:b:b:b
+01:12.779	ID:10	[INFO: Client-Node] Node 10: Peer Node 11 selected. Will initiate M1.
+01:12.790	ID:12	[INFO: Client-Node] Node 12 (Initiator): Attempting to discover/select peer.
+01:12.790	ID:12	[INFO: Client-Node] Node 12: Selected peer Node 13 for mutual auth at fd00::20d:d:d:d
+01:12.790	ID:12	[INFO: Client-Node] Node 12: Peer Node 13 selected. Will initiate M1.
+01:13.029	ID:14	[INFO: Client-Node] Node 14 (Initiator): Attempting to discover/select peer.
+01:13.029	ID:14	[INFO: Client-Node] Node 14: Selected peer Node 15 for mutual auth at fd00::20f:f:f:f
+01:13.029	ID:14	[INFO: Client-Node] Node 14: Peer Node 15 selected. Will initiate M1.
+01:13.279	ID:10	[INFO: Client-Node] Node 10 (Initiator): Sending M1 to Node 11 (Attempt 1/1)
+01:13.279	ID:10	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 10, Peer 11)
+01:13.279	ID:10	[INFO: Client-Node] Node 10: Nonce_A(rand=50476, ts=72) for M1 to Node 11
+01:13.280	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 64 bytes
+01:13.290	ID:12	[INFO: Client-Node] Node 12 (Initiator): Sending M1 to Node 13 (Attempt 1/1)
+01:13.290	ID:12	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:13.290	ID:12	[INFO: Client-Node] Node 12: Nonce_A(rand=39481, ts=72) for M1 to Node 13
+01:13.291	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 64 bytes
+01:13.328	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:13.328	ID:11	[INFO: coap-uip  ]   Length: 64
+01:13.328	ID:11	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:13.328	ID:11	[INFO: Client-Node] Node 11 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20a:a:a:a
+01:13.328	ID:11	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 11, Peer 10)
+01:13.328	ID:11	[INFO: Client-Node] Node 11: Parsed M1 from Node 10. Nonce_A(rand=50476, ts=72)
+01:13.328	ID:11	[INFO: Client-Node] Node 11: Nonce_A check: Current Responder Time=73, Received Nonce_A ts=72, Diff=1
+01:13.328	ID:11	[INFO: Client-Node] Node 11: Initiator Node 10 successfully authenticated to me!
+01:13.328	ID:11	[INFO: Client-Node] Node 11: Sent M2 (auth response) to Node 10. Nonce_B(rand=35967, ts=73)
+01:13.329	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 47 bytes
+01:13.350	ID:9	[INFO: Client-Node] Node 9: Registration complete. Moving to Mutual Auth Idle.
+01:13.420	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:13.420	ID:10	[INFO: coap-uip  ]   Length: 47
+01:13.420	ID:10	[INFO: Client-Node] Node 10 (Initiator): Received M2 response from peer Node 11, code 68
+01:13.420	ID:10	[INFO: Client-Node] Node 10: Parsed M2 from Node 11. Nonce_B(rand=35967, ts=73)
+01:13.435	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+01:13.435	ID:13	[INFO: coap-uip  ]   Length: 64
+01:13.435	ID:13	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:13.435	ID:13	[INFO: Client-Node] Node 13 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20c:c:c:c
+01:13.435	ID:13	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:13.435	ID:13	[INFO: Client-Node] Node 13: Parsed M1 from Node 12. Nonce_A(rand=39481, ts=72)
+01:13.435	ID:13	[INFO: Client-Node] Node 13: Nonce_A check: Current Responder Time=72, Received Nonce_A ts=72, Diff=0
+01:13.435	ID:13	[INFO: Client-Node] Node 13: Initiator Node 12 successfully authenticated to me!
+01:13.435	ID:13	[INFO: Client-Node] Node 13: Sent M2 (auth response) to Node 12. Nonce_B(rand=62082, ts=72)
+01:13.436	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 47 bytes
+01:13.529	ID:14	[INFO: Client-Node] Node 14 (Initiator): Sending M1 to Node 15 (Attempt 1/1)
+01:13.529	ID:14	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 14, Peer 15)
+01:13.529	ID:14	[INFO: Client-Node] Node 14: Nonce_A(rand=38456, ts=73) for M1 to Node 15
+01:13.530	ID:14	[INFO: coap-uip  ] sent to coap://[fd00::20f:f:f:f]:5683 64 bytes
+01:13.535	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+01:13.535	ID:12	[INFO: coap-uip  ]   Length: 47
+01:13.535	ID:12	[INFO: Client-Node] Node 12 (Initiator): Received M2 response from peer Node 13, code 68
+01:13.535	ID:12	[INFO: Client-Node] Node 12: Parsed M2 from Node 13. Nonce_B(rand=62082, ts=72)
+01:13.535	ID:12	[INFO: Client-Node] Node 12: Responder Node 13 successfully authenticated to me!
+01:13.535	ID:12	[INFO: Client-Node] Node 12 (Initiator): Sending M3 (ACK) to Node 13
+01:13.536	ID:12	[INFO: coap-uip  ] sent to coap://[fd00::20d:d:d:d]:5683 34 bytes
+01:13.537	ID:12	[WARN: coap      ] Server not responding
+01:13.537	ID:12	[WARN: Client-Node] Node 12 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 13.
+01:13.537	ID:12	[INFO: Client-Node] ----------------------------------------------------------
+01:13.537	ID:12	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:13.537	ID:12	[INFO: Client-Node] Role: Initiator, Node ID: 12, Peer ID: 13
+01:13.537	ID:12	[INFO: Client-Node] ----------------------------------------------------------
+01:13.537	ID:12	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 2894392 ticks (~2894392 us)
+01:13.537	ID:12	[INFO: Client-Node]   Time CPU: 2894 ms, LPM: 0 ms, TX: 12 ms, RX: 2881 ms
+01:13.537	ID:12	[INFO: Client-Node]   Energy CPU: 15.630 mJ
+01:13.537	ID:12	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:13.537	ID:12	[INFO: Client-Node]   Energy TX:  0.676 mJ
+01:13.537	ID:12	[INFO: Client-Node]   Energy RX:  162.514 mJ
+01:13.537	ID:12	[INFO: Client-Node]   Total Energy Consumed: 178.819 mJ
+01:13.537	ID:12	[INFO: Client-Node] ----------------------------------------------------------
+01:13.537	ID:12	[INFO: Client-Node] Node 12: Mutual authentication with peer 13 completed successfully (I am Initiator).
+01:13.537	ID:12	[INFO: Client-Node] Node 12: M3 sequence complete. Stopping timer.
+01:13.596	ID:8	[INFO: Client-Node] Node 8 (Initiator): Is an initiator. Moving to discover peer (Overall attempt 1).
+01:13.623	ID:13	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20c:c:c:c]:5683
+01:13.623	ID:13	[INFO: coap-uip  ]   Length: 34
+01:13.623	ID:13	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:13.623	ID:13	[INFO: Client-Node] Node 13 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::20c:c:c:c
+01:13.623	ID:13	[INFO: Client-Node] Node 13: ACK payload from initiator: M_ACK_OK
+01:13.623	ID:13	[INFO: Client-Node] ----------------------------------------------------------
+01:13.623	ID:13	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:13.623	ID:13	[INFO: Client-Node] Role: Responder, Node ID: 13, Peer ID: 12
+01:13.623	ID:13	[INFO: Client-Node] ----------------------------------------------------------
+01:13.623	ID:13	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 2908040 ticks (~2908040 us)
+01:13.623	ID:13	[INFO: Client-Node]   Time CPU: 2908 ms, LPM: 0 ms, TX: 11 ms, RX: 2896 ms
+01:13.623	ID:13	[INFO: Client-Node]   Energy CPU: 15.703 mJ
+01:13.623	ID:13	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:13.623	ID:13	[INFO: Client-Node]   Energy TX:  0.589 mJ
+01:13.623	ID:13	[INFO: Client-Node]   Energy RX:  163.377 mJ
+01:13.623	ID:13	[INFO: Client-Node]   Total Energy Consumed: 179.670 mJ
+01:13.623	ID:13	[INFO: Client-Node] ----------------------------------------------------------
+01:13.623	ID:13	[INFO: Client-Node] Node 13: Mutual authentication with peer 12 completed successfully (I am Responder).
+01:13.624	ID:13	[INFO: coap-uip  ] sent to coap://[fd00::20c:c:c:c]:5683 20 bytes
+01:13.678	ID:12	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20d:d:d:d]:5683
+01:13.678	ID:12	[INFO: coap-uip  ]   Length: 20
+01:13.718	ID:15	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20e:e:e:e]:5683
+01:13.718	ID:15	[INFO: coap-uip  ]   Length: 64
+01:13.718	ID:15	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:13.718	ID:15	[INFO: Client-Node] Node 15 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20e:e:e:e
+01:13.718	ID:15	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 15, Peer 14)
+01:13.718	ID:15	[INFO: Client-Node] Node 15: Parsed M1 from Node 14. Nonce_A(rand=38456, ts=73)
+01:13.718	ID:15	[INFO: Client-Node] Node 15: Nonce_A check: Current Responder Time=73, Received Nonce_A ts=73, Diff=0
+01:13.718	ID:15	[INFO: Client-Node] Node 15: Initiator Node 14 successfully authenticated to me!
+01:13.718	ID:15	[INFO: Client-Node] Node 15: Sent M2 (auth response) to Node 14. Nonce_B(rand=8892, ts=73)
+01:13.719	ID:15	[INFO: coap-uip  ] sent to coap://[fd00::20e:e:e:e]:5683 47 bytes
+01:13.834	ID:14	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20f:f:f:f]:5683
+01:13.834	ID:14	[INFO: coap-uip  ]   Length: 47
+01:13.834	ID:14	[INFO: Client-Node] Node 14 (Initiator): Received M2 response from peer Node 15, code 68
+01:13.834	ID:14	[INFO: Client-Node] Node 14: Parsed M2 from Node 15. Nonce_B(rand=8892, ts=73)
+01:13.834	ID:14	[INFO: Client-Node] Node 14: Responder Node 15 successfully authenticated to me!
+01:13.834	ID:14	[INFO: Client-Node] Node 14 (Initiator): Sending M3 (ACK) to Node 15
+01:13.835	ID:14	[INFO: coap-uip  ] sent to coap://[fd00::20f:f:f:f]:5683 34 bytes
+01:13.836	ID:14	[WARN: coap      ] Server not responding
+01:13.836	ID:14	[WARN: Client-Node] Node 14 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 15.
+01:13.836	ID:14	[INFO: Client-Node] ----------------------------------------------------------
+01:13.836	ID:14	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:13.836	ID:14	[INFO: Client-Node] Role: Initiator, Node ID: 14, Peer ID: 15
+01:13.836	ID:14	[INFO: Client-Node] ----------------------------------------------------------
+01:13.836	ID:14	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 307784 ticks (~307784 us)
+01:13.836	ID:14	[INFO: Client-Node]   Time CPU: 307 ms, LPM: 0 ms, TX: 6 ms, RX: 301 ms
+01:13.836	ID:14	[INFO: Client-Node]   Energy CPU: 1.662 mJ
+01:13.836	ID:14	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:13.836	ID:14	[INFO: Client-Node]   Energy TX:  0.347 mJ
+01:13.836	ID:14	[INFO: Client-Node]   Energy RX:  16.984 mJ
+01:13.836	ID:14	[INFO: Client-Node]   Total Energy Consumed: 18.993 mJ
+01:13.836	ID:14	[INFO: Client-Node] ----------------------------------------------------------
+01:13.836	ID:14	[INFO: Client-Node] Node 14: Mutual authentication with peer 15 completed successfully (I am Initiator).
+01:13.836	ID:14	[INFO: Client-Node] Node 14: M3 sequence complete. Stopping timer.
+01:13.939	ID:15	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20e:e:e:e]:5683
+01:13.939	ID:15	[INFO: coap-uip  ]   Length: 34
+01:13.939	ID:15	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:13.939	ID:15	[INFO: Client-Node] Node 15 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::20e:e:e:e
+01:13.939	ID:15	[INFO: Client-Node] Node 15: ACK payload from initiator: M_ACK_OK
+01:13.939	ID:15	[INFO: Client-Node] ----------------------------------------------------------
+01:13.939	ID:15	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:13.939	ID:15	[INFO: Client-Node] Role: Responder, Node ID: 15, Peer ID: 14
+01:13.939	ID:15	[INFO: Client-Node] ----------------------------------------------------------
+01:13.939	ID:15	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 221040 ticks (~221040 us)
+01:13.939	ID:15	[INFO: Client-Node]   Time CPU: 221 ms, LPM: 0 ms, TX: 6 ms, RX: 214 ms
+01:13.939	ID:15	[INFO: Client-Node]   Energy CPU: 1.194 mJ
+01:13.939	ID:15	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:13.939	ID:15	[INFO: Client-Node]   Energy TX:  0.319 mJ
+01:13.939	ID:15	[INFO: Client-Node]   Energy RX:  12.122 mJ
+01:13.939	ID:15	[INFO: Client-Node]   Total Energy Consumed: 13.635 mJ
+01:13.939	ID:15	[INFO: Client-Node] ----------------------------------------------------------
+01:13.939	ID:15	[INFO: Client-Node] Node 15: Mutual authentication with peer 14 completed successfully (I am Responder).
+01:13.940	ID:15	[INFO: coap-uip  ] sent to coap://[fd00::20e:e:e:e]:5683 20 bytes
+01:14.029	ID:14	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20f:f:f:f]:5683
+01:14.029	ID:14	[INFO: coap-uip  ]   Length: 20
+01:14.317	ID:8	[INFO: Client-Node] Node 8 (Initiator): Attempting to discover/select peer.
+01:14.317	ID:8	[INFO: Client-Node] Node 8: Selected peer Node 9 for mutual auth at fd00::209:9:9:9
+01:14.317	ID:8	[INFO: Client-Node] Node 8: Peer Node 9 selected. Will initiate M1.
+01:14.339	ID:9	[INFO: Client-Node] Node 9 (Responder): Is a responder or not an initiator. Idling and waiting for M1.
+01:14.817	ID:8	[INFO: Client-Node] Node 8 (Initiator): Sending M1 to Node 9 (Attempt 1/1)
+01:14.817	ID:8	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 8, Peer 9)
+01:14.817	ID:8	[INFO: Client-Node] Node 8: Nonce_A(rand=24938, ts=74) for M1 to Node 9
+01:14.818	ID:8	[INFO: coap-uip  ] sent to coap://[fd00::209:9:9:9]:5683 64 bytes
+01:14.862	ID:9	[INFO: coap-uip  ] receiving UDP datagram from [fd00::208:8:8:8]:5683
+01:14.862	ID:9	[INFO: coap-uip  ]   Length: 64
+01:14.862	ID:9	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:14.862	ID:9	[INFO: Client-Node] Node 9 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::208:8:8:8
+01:14.862	ID:9	[INFO: Client-Node] Scheme2: MA Phase Measurement START (Node 9, Peer 8)
+01:14.862	ID:9	[INFO: Client-Node] Node 9: Parsed M1 from Node 8. Nonce_A(rand=24938, ts=74)
+01:14.862	ID:9	[INFO: Client-Node] Node 9: Nonce_A check: Current Responder Time=74, Received Nonce_A ts=74, Diff=0
+01:14.862	ID:9	[INFO: Client-Node] Node 9: Initiator Node 8 successfully authenticated to me!
+01:14.862	ID:9	[INFO: Client-Node] Node 9: Sent M2 (auth response) to Node 8. Nonce_B(rand=42356, ts=74)
+01:14.863	ID:9	[INFO: coap-uip  ] sent to coap://[fd00::208:8:8:8]:5683 47 bytes
+01:15.082	ID:8	[INFO: coap-uip  ] receiving UDP datagram from [fd00::209:9:9:9]:5683
+01:15.082	ID:8	[INFO: coap-uip  ]   Length: 47
+01:15.082	ID:8	[INFO: Client-Node] Node 8 (Initiator): Received M2 response from peer Node 9, code 68
+01:15.082	ID:8	[INFO: Client-Node] Node 8: Parsed M2 from Node 9. Nonce_B(rand=42356, ts=74)
+01:15.082	ID:8	[INFO: Client-Node] Node 8: Responder Node 9 successfully authenticated to me!
+01:15.082	ID:8	[INFO: Client-Node] Node 8 (Initiator): Sending M3 (ACK) to Node 9
+01:15.083	ID:8	[INFO: coap-uip  ] sent to coap://[fd00::209:9:9:9]:5683 34 bytes
+01:15.084	ID:8	[WARN: coap      ] Server not responding
+01:15.084	ID:8	[WARN: Client-Node] Node 8 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 9.
+01:15.084	ID:8	[INFO: Client-Node] ----------------------------------------------------------
+01:15.084	ID:8	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:15.084	ID:8	[INFO: Client-Node] Role: Initiator, Node ID: 8, Peer ID: 9
+01:15.084	ID:8	[INFO: Client-Node] ----------------------------------------------------------
+01:15.084	ID:8	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 267648 ticks (~267648 us)
+01:15.084	ID:8	[INFO: Client-Node]   Time CPU: 267 ms, LPM: 0 ms, TX: 6 ms, RX: 261 ms
+01:15.084	ID:8	[INFO: Client-Node]   Energy CPU: 1.445 mJ
+01:15.084	ID:8	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:15.084	ID:8	[INFO: Client-Node]   Energy TX:  0.334 mJ
+01:15.084	ID:8	[INFO: Client-Node]   Energy RX:  14.735 mJ
+01:15.084	ID:8	[INFO: Client-Node]   Total Energy Consumed: 16.514 mJ
+01:15.084	ID:8	[INFO: Client-Node] ----------------------------------------------------------
+01:15.084	ID:8	[INFO: Client-Node] Node 8: Mutual authentication with peer 9 completed successfully (I am Initiator).
+01:15.084	ID:8	[INFO: Client-Node] Node 8: M3 sequence complete. Stopping timer.
+01:15.118	ID:9	[INFO: coap-uip  ] receiving UDP datagram from [fd00::208:8:8:8]:5683
+01:15.118	ID:9	[INFO: coap-uip  ]   Length: 34
+01:15.118	ID:9	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:15.118	ID:9	[INFO: Client-Node] Node 9 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::208:8:8:8
+01:15.118	ID:9	[INFO: Client-Node] Node 9: ACK payload from initiator: M_ACK_OK
+01:15.118	ID:9	[INFO: Client-Node] ----------------------------------------------------------
+01:15.118	ID:9	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:15.118	ID:9	[INFO: Client-Node] Role: Responder, Node ID: 9, Peer ID: 8
+01:15.118	ID:9	[INFO: Client-Node] ----------------------------------------------------------
+01:15.118	ID:9	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 256040 ticks (~256040 us)
+01:15.118	ID:9	[INFO: Client-Node]   Time CPU: 256 ms, LPM: 0 ms, TX: 12 ms, RX: 243 ms
+01:15.118	ID:9	[INFO: Client-Node]   Energy CPU: 1.383 mJ
+01:15.118	ID:9	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:15.118	ID:9	[INFO: Client-Node]   Energy TX:  0.666 mJ
+01:15.118	ID:9	[INFO: Client-Node]   Energy RX:  13.721 mJ
+01:15.118	ID:9	[INFO: Client-Node]   Total Energy Consumed: 15.770 mJ
+01:15.118	ID:9	[INFO: Client-Node] ----------------------------------------------------------
+01:15.118	ID:9	[INFO: Client-Node] Node 9: Mutual authentication with peer 8 completed successfully (I am Responder).
+01:15.119	ID:9	[INFO: coap-uip  ] sent to coap://[fd00::208:8:8:8]:5683 20 bytes
+01:15.318	ID:8	[INFO: coap-uip  ] receiving UDP datagram from [fd00::209:9:9:9]:5683
+01:15.318	ID:8	[INFO: coap-uip  ]   Length: 20
+01:15.420	ID:10	[INFO: Client-Node] Node 10 (Initiator): Sending M1 to Node 11 (Attempt 1/1)
+01:15.420	ID:10	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:15.420	ID:10	[INFO: Client-Node] Node 10: Nonce_A(rand=33839, ts=74) for M1 to Node 11
+01:15.420	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 64 bytes
+01:15.461	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:15.461	ID:11	[INFO: coap-uip  ]   Length: 64
+01:15.461	ID:11	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:15.461	ID:11	[INFO: Client-Node] Node 11 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20a:a:a:a
+01:15.461	ID:11	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:15.461	ID:11	[INFO: Client-Node] Node 11: Parsed M1 from Node 10. Nonce_A(rand=33839, ts=74)
+01:15.461	ID:11	[INFO: Client-Node] Node 11: Nonce_A check: Current Responder Time=75, Received Nonce_A ts=74, Diff=1
+01:15.461	ID:11	[INFO: Client-Node] Node 11: Initiator Node 10 successfully authenticated to me!
+01:15.461	ID:11	[INFO: Client-Node] Node 11: Sent M2 (auth response) to Node 10. Nonce_B(rand=135, ts=75)
+01:15.462	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 47 bytes
+01:15.486	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:15.486	ID:10	[INFO: coap-uip  ]   Length: 47
+01:15.486	ID:10	[INFO: Client-Node] Node 10 (Initiator): Received M2 response from peer Node 11, code 68
+01:15.486	ID:10	[INFO: Client-Node] Node 10: Parsed M2 from Node 11. Nonce_B(rand=135, ts=75)
+01:17.486	ID:10	[INFO: Client-Node] Node 10 (Initiator): Sending M1 to Node 11 (Attempt 1/1)
+01:17.486	ID:10	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:17.486	ID:10	[INFO: Client-Node] Node 10: Nonce_A(rand=34354, ts=76) for M1 to Node 11
+01:17.487	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 64 bytes
+01:17.532	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:17.532	ID:11	[INFO: coap-uip  ]   Length: 64
+01:17.532	ID:11	[INFO: coap-eng  ] /auth/mutual/msg1, method 2, resource->flags 0
+01:17.532	ID:11	[INFO: Client-Node] Node 11 (Responder): Received CoAP on /auth/mutual/msg1 from fd00::20a:a:a:a
+01:17.532	ID:11	[WARN: Client-Node] Scheme2: Auth measurement already active. Not restarting.
+01:17.532	ID:11	[INFO: Client-Node] Node 11: Parsed M1 from Node 10. Nonce_A(rand=34354, ts=76)
+01:17.532	ID:11	[INFO: Client-Node] Node 11: Nonce_A check: Current Responder Time=77, Received Nonce_A ts=76, Diff=1
+01:17.532	ID:11	[INFO: Client-Node] Node 11: Initiator Node 10 successfully authenticated to me!
+01:17.532	ID:11	[INFO: Client-Node] Node 11: Sent M2 (auth response) to Node 10. Nonce_B(rand=40236, ts=77)
+01:17.533	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 47 bytes
+01:17.582	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:17.582	ID:10	[INFO: coap-uip  ]   Length: 47
+01:17.582	ID:10	[INFO: Client-Node] Node 10 (Initiator): Received M2 response from peer Node 11, code 68
+01:17.582	ID:10	[INFO: Client-Node] Node 10: Parsed M2 from Node 11. Nonce_B(rand=40236, ts=77)
+01:17.582	ID:10	[INFO: Client-Node] Node 10: Responder Node 11 successfully authenticated to me!
+01:17.582	ID:10	[INFO: Client-Node] Node 10 (Initiator): Sending M3 (ACK) to Node 11
+01:17.583	ID:10	[INFO: coap-uip  ] sent to coap://[fd00::20b:b:b:b]:5683 34 bytes
+01:17.584	ID:10	[WARN: coap      ] Server not responding
+01:17.584	ID:10	[WARN: Client-Node] Node 10 (Initiator): Timeout waiting for CoAP ACK for M3 sent to Node 11.
+01:17.584	ID:10	[INFO: Client-Node] ----------------------------------------------------------
+01:17.584	ID:10	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:17.584	ID:10	[INFO: Client-Node] Role: Initiator, Node ID: 10, Peer ID: 11
+01:17.584	ID:10	[INFO: Client-Node] ----------------------------------------------------------
+01:17.584	ID:10	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 4305240 ticks (~4305240 us)
+01:17.584	ID:10	[INFO: Client-Node]   Time CPU: 4305 ms, LPM: 0 ms, TX: 25 ms, RX: 4280 ms
+01:17.584	ID:10	[INFO: Client-Node]   Energy CPU: 23.248 mJ
+01:17.584	ID:10	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:17.584	ID:10	[INFO: Client-Node]   Energy TX:  1.313 mJ
+01:17.584	ID:10	[INFO: Client-Node]   Energy RX:  241.397 mJ
+01:17.584	ID:10	[INFO: Client-Node]   Total Energy Consumed: 265.958 mJ
+01:17.584	ID:10	[INFO: Client-Node] ----------------------------------------------------------
+01:17.584	ID:10	[INFO: Client-Node] Node 10: Mutual authentication with peer 11 completed successfully (I am Initiator).
+01:17.584	ID:10	[INFO: Client-Node] Node 10: M3 sequence complete. Stopping timer.
+01:17.643	ID:11	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20a:a:a:a]:5683
+01:17.643	ID:11	[INFO: coap-uip  ]   Length: 34
+01:17.643	ID:11	[INFO: coap-eng  ] /auth/mutual/msg3_ack, method 2, resource->flags 0
+01:17.643	ID:11	[INFO: Client-Node] Node 11 (Responder): Received CoAP on /auth/mutual/msg3_ack from fd00::20a:a:a:a
+01:17.643	ID:11	[INFO: Client-Node] Node 11: ACK payload from initiator: M_ACK_OK
+01:17.643	ID:11	[INFO: Client-Node] ----------------------------------------------------------
+01:17.643	ID:11	[INFO: Client-Node] Scheme2 MUTUAL AUTHENTICATION PHASE - ENERGY METRICS
+01:17.643	ID:11	[INFO: Client-Node] Role: Responder, Node ID: 11, Peer ID: 10
+01:17.643	ID:11	[INFO: Client-Node] ----------------------------------------------------------
+01:17.643	ID:11	[INFO: Client-Node]   Total MA Phase Duration (RTimer): 4315040 ticks (~4315040 us)
+01:17.643	ID:11	[INFO: Client-Node]   Time CPU: 4315 ms, LPM: 0 ms, TX: 116 ms, RX: 4198 ms
+01:17.643	ID:11	[INFO: Client-Node]   Energy CPU: 23.301 mJ
+01:17.643	ID:11	[INFO: Client-Node]   Energy LPM: 0.000 mJ
+01:17.643	ID:11	[INFO: Client-Node]   Energy TX:  6.085 mJ
+01:17.643	ID:11	[INFO: Client-Node]   Energy RX:  236.793 mJ
+01:17.643	ID:11	[INFO: Client-Node]   Total Energy Consumed: 266.180 mJ
+01:17.643	ID:11	[INFO: Client-Node] ----------------------------------------------------------
+01:17.643	ID:11	[INFO: Client-Node] Node 11: Mutual authentication with peer 10 completed successfully (I am Responder).
+01:17.644	ID:11	[INFO: coap-uip  ] sent to coap://[fd00::20a:a:a:a]:5683 20 bytes
+01:17.698	ID:10	[INFO: coap-uip  ] receiving UDP datagram from [fd00::20b:b:b:b]:5683
+01:17.698	ID:10	[INFO: coap-uip  ]   Length: 20
+01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+01:38.965	ID:13	[INFO: Client-Node] Node 13: Mutual authentication session previously established. Idling permanently for this run.
+01:39.819	ID:11	[INFO: Client-Node] Node 11: Mutual authentication session previously established. Idling permanently for this run.
+01:40.863	ID:15	[INFO: Client-Node] Node 15: Mutual authentication session previously established. Idling permanently for this run.
+01:40.977	ID:5	[INFO: Client-Node] Node 5: Mutual authentication session previously established. Idling permanently for this run.
+01:41.941	ID:7	[INFO: Client-Node] Node 7: Mutual authentication session previously established. Idling permanently for this run.
+01:48.523	ID:9	[INFO: Client-Node] Node 9: Mutual authentication session previously established. Idling permanently for this run.
+02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+40:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+40:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+41:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+41:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+41:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+41:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+42:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+42:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+42:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+42:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+43:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+43:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+43:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+43:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+44:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+44:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+44:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+44:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+45:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+45:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+45:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+45:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+46:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+46:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+46:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+46:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+47:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+47:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+47:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+47:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+48:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+48:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+48:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+48:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+49:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+49:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+49:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+49:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+50:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+50:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+50:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+50:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+51:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+51:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+51:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+51:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+52:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+52:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+52:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+52:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+53:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+53:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+53:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+53:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+54:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+54:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+54:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+54:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+55:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+55:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+55:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+55:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+56:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+56:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+56:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+56:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+57:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+57:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+57:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+57:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+58:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+58:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+58:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+58:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+59:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+59:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+59:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+59:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:00:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:00:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:00:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:00:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:01:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:01:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:01:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:01:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:02:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:02:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:02:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:02:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:03:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:03:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:03:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:03:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:04:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:04:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:04:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:04:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:05:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:05:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:05:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:05:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:06:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:06:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:06:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:06:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:07:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:07:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:07:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:07:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:08:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:08:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:08:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:08:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:09:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:09:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:09:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:09:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:10:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:10:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:10:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:10:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:11:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:11:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:11:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:11:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:12:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:12:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:12:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:12:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:13:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:13:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:13:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:13:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:14:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:14:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:14:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:14:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:15:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:15:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:15:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:15:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:16:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:16:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:16:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:16:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:17:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:17:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:17:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:17:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:18:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:18:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:18:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:18:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:19:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:19:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:19:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:19:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:20:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:20:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:20:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:20:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:21:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:21:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:21:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:21:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:22:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:22:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:22:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:22:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:23:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:23:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:23:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:23:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:24:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:24:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:24:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:24:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:25:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:25:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:25:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:25:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:26:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:26:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:26:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:26:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:27:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:27:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:27:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:27:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:28:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:28:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:28:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:28:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:29:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:29:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:29:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:29:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:30:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:30:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:30:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:30:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:31:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:31:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:31:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:31:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:32:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:32:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:32:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:32:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:33:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:33:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:33:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:33:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:34:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:34:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:34:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:34:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:35:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:35:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:35:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:35:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:36:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:36:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:36:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:36:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:37:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:37:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:37:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:37:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:38:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:38:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:38:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:38:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:39:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:39:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:39:30.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:39:30.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!
+1:40:00.382	ID:1	[INFO: CA-Node   ] CA Status: State=4, Registered=14/14, Verified=14/14
+1:40:00.382	ID:1	[INFO: CA-Node   ] CA: Registration phase complete!

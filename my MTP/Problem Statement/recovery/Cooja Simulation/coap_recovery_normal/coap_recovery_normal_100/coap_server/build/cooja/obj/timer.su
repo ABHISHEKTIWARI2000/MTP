@@ -1,0 +1,5 @@
+../../../os/sys/timer.c:64:1:timer_set	32	static
+../../../os/sys/timer.c:84:1:timer_reset	32	static
+../../../os/sys/timer.c:106:1:timer_restart	32	static
+../../../os/sys/timer.c:123:1:timer_expired	48	static
+../../../os/sys/timer.c:143:1:timer_remaining	48	static

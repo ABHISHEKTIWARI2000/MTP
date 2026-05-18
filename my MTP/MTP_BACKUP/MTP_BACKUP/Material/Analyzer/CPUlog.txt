@@ -1,0 +1,8 @@
+00:42.414	ID:4	[INFO: Client-Node]   Time CPU: 2724 ms, LPM: 0 ms, TX: 13 ms, RX: 2710 ms
+00:42.414	ID:4	[INFO: Client-Node]   Energy CPU: 14.710 mJ
+00:42.470	ID:5	[INFO: Client-Node]   Time CPU: 123 ms, LPM: 0 ms, TX: 6 ms, RX: 116 ms
+00:42.470	ID:5	[INFO: Client-Node]   Energy CPU: 0.664 mJ
+00:44.323	ID:2	[INFO: Client-Node]   Time CPU: 136 ms, LPM: 0 ms, TX: 6 ms, RX: 129 ms
+00:44.323	ID:2	[INFO: Client-Node]   Energy CPU: 0.735 mJ
+00:44.336	ID:3	[INFO: Client-Node]   Time CPU: 110 ms, LPM: 0 ms, TX: 12 ms, RX: 97 ms
+00:44.336	ID:3	[INFO: Client-Node]   Energy CPU: 0.594 mJ

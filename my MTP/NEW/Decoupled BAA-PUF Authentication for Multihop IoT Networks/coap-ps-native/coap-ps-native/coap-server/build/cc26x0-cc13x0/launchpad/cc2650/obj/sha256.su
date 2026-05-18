@@ -1,0 +1,4 @@
+../../../os/lib/sha256.c:45:6:sha256_transform	336	static
+../../../os/lib/sha256.c:86:6:sha256_init	28	static
+../../../os/lib/sha256.c:100:6:sha256_update	24	static
+../../../os/lib/sha256.c:115:6:sha256_final	16	static

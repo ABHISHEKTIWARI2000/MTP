@@ -1,0 +1,10 @@
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:674:1:dao_ack_input	8	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:474:1:dao_input	80	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:133:1:dis_input	8	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:173:1:dio_input	136	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:113:1:rpl_icmp6_update_nbr_table	32	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:151:1:rpl_icmp6_dis_output	16	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:358:1:rpl_icmp6_dio_output	80	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:594:1:rpl_icmp6_dao_output	40	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:705:1:rpl_icmp6_dao_ack_output	16	static
+../../../os/net/routing/rpl-lite/rpl-icmp6.c:728:1:rpl_icmp6_init	8	static

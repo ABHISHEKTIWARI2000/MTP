@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/./slip-arch.c:37:1:slip_arch_writeb	0	static
+../../../arch/cpu/cc26x0-cc13x0/./slip-arch.c:43:1:slip_arch_init	0	static

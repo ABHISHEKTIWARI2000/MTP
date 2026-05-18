@@ -1,0 +1,113 @@
+(* Types and channels *)
+type skey.
+type pkey.
+
+(* Secure channel - private prevents attackers from accessing *)
+free sc: channel [private].
+
+free Secretx_i:bitstring [private].
+
+(******** Shared Key Encryption *************)
+(* Shared key crypto primitives ---------------------------------------------
+   Shared key encryption and decryption primitives.
+------------------------------------------------------------------------------*)
+
+(* SharedEncrypt(msg, key): Authenticated encryption of 'msg' using symmetric key 'key' *)
+fun SharedEncrypt(bitstring, bitstring):bitstring.
+
+(* SharedDecrypt(ciphertext, key): Decrypt 'ciphertext' using symmetric key 'key' *)
+fun SharedDecrypt(bitstring, bitstring):bitstring
+reduc
+   forall key:bitstring, message:bitstring;
+      SharedDecrypt(SharedEncrypt(message, key), key) = message.
+
+(* Cryptographic primitives *)
+fun mod(bitstring, bitstring): bitstring.
+fun multiply(bitstring, bitstring): bitstring.
+fun exp(bitstring, bitstring): bitstring.
+
+(* Accumulator*)
+fun acc(bitstring, bitstring):bitstring.
+fun accDel(bitstring, bitstring):bitstring
+reduc forall tag: bitstring, x:bitstring; accDel(acc(tag, x), x)=tag.
+
+
+(* Private constants *)
+free N: bitstring [private].
+free A: bitstring [private].
+free Z: bitstring [private].
+
+(* Events for verification *)
+event NodeStartsRegistration(bitstring).
+event CAStartsRegistration(bitstring).
+event NodeRegistrationComplete(bitstring).
+event CARegistrationComplete(bitstring).
+
+
+
+(* Secrecy queries *)
+query attacker(Secretx_i).
+
+
+
+(* Central Authority Process *)
+let processCA =
+    (* Generate p and q securely *)
+    new p: bitstring;
+    new q: bitstring;
+    new Z: bitstring;
+   
+    (* Generate seed A *)
+    new A: bitstring;
+    
+    (* Receive secret from Node over secure channel *)
+    in(sc, x_i: bitstring);
+    
+    (* Calculate Z = A^(x1*x2*...*xn) mod N *)
+    
+    let Z_new = acc(Z, x_i) in
+    
+    (* Calculate W_i *)
+    let W_i = accDel(Z_new,x_i) in
+    
+    (* Send W_i and N over secure channel *)
+    out(sc, W_i);
+    
+    (* Receive Z_i over secure channel *)
+    in(sc, Z_i: bitstring);
+    
+    (* Verify Z = Z_i *)
+    if Z_new = Z_i then
+        new ack:bitstring;
+        out(sc,ack)
+    	
+    else
+    out(sc, SharedEncrypt(Secretx_i, x_i)).
+    
+    
+
+(* Node Process *)
+let processNode =
+    (* Generate secret x_i *)
+    new x_i: bitstring;
+    event NodeStartsRegistration(x_i);
+    
+    (* Send secret over secure channel *)
+    out(sc, x_i);
+    
+    (* Receive W_i and N over secure channel *)
+    in(sc, W_i: bitstring);
+    
+    (* Calculate Z_i = W_i^x_i mod N *)
+    let Z_i = acc(W_i, x_i) in
+    
+    (* Send Z_i over secure channel *)
+    out(sc, Z_i);
+    new ack:bitstring;
+    in(sc,ack:bitstring);
+    event NodeRegistrationComplete(x_i);
+    out(sc, SharedEncrypt(Secretx_i, x_i)).
+
+(* Main process *)
+process
+    (!processCA | !processNode)

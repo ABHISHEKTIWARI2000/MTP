@@ -1,0 +1,8 @@
+../../../os/lib/list.h:152:1:list_init	16	static
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../arch/platform/cooja/./mtype.c:63:1:cooja_add_pre_tick_action	32	static
+../../../arch/platform/cooja/./mtype.c:75:1:cooja_add_post_tick_action	32	static
+../../../arch/platform/cooja/./mtype.c:139:1:rtimer_thread_loop	16	static
+../../../arch/platform/cooja/./mtype.c:150:1:process_run_thread_loop	16	static
+../../../arch/platform/cooja/./mtype.c:160:1:cooja_init	32	static
+../../../arch/platform/cooja/./mtype.c:173:1:cooja_tick	32	static

@@ -1,0 +1,6 @@
+../../../arch/platform/cooja/./rtimer-arch.c:58:1:rtimer_arch_init	16	static
+../../../arch/platform/cooja/./rtimer-arch.c:65:1:rtimer_arch_schedule	16	static
+../../../arch/platform/cooja/./rtimer-arch.c:72:1:rtimer_arch_next	16	static
+../../../arch/platform/cooja/./rtimer-arch.c:78:1:rtimer_arch_pending	16	static
+../../../arch/platform/cooja/./rtimer-arch.c:84:1:rtimer_arch_check	16	static
+../../../arch/platform/cooja/./rtimer-arch.c:96:1:rtimer_arch_now	16	static

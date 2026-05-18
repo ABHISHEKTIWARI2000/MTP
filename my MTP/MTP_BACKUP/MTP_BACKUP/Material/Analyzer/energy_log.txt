@@ -1,0 +1,4 @@
+00:42.414	ID:4	[INFO: Client-Node]   Total Energy Consumed: 168.296 mJ
+00:42.470	ID:5	[INFO: Client-Node]   Total Energy Consumed: 7.578 mJ
+00:44.323	ID:2	[INFO: Client-Node]   Total Energy Consumed: 8.386 mJ
+00:44.336	ID:3	[INFO: Client-Node]   Total Energy Consumed: 6.749 mJ

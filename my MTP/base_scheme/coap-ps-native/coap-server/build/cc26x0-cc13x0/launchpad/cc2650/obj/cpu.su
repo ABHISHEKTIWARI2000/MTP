@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/cpu.c:111:1:NOROM_CPUcpsid	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/cpu.c:179:1:NOROM_CPUprimask	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/cpu.c:249:1:NOROM_CPUcpsie	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/cpu.c:317:1:NOROM_CPUbasepriGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/cpu.c:395:1:NOROM_CPUdelay	0	static

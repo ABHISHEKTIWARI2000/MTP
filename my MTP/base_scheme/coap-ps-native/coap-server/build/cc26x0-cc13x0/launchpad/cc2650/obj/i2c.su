@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2c.h:196:13:NOROM_I2CMasterInitExpClk	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2c.h:475:17:NOROM_I2CMasterErr	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2c.h:989:13:NOROM_I2CIntRegister	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2c.h:1007:13:NOROM_I2CIntUnregister	8	static

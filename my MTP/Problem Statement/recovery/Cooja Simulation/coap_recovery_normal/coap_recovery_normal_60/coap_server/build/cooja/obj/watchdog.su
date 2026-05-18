@@ -1,0 +1,5 @@
+../../../arch/platform/cooja/dev/watchdog.c:40:1:watchdog_init	16	static
+../../../arch/platform/cooja/dev/watchdog.c:45:1:watchdog_start	16	static
+../../../arch/platform/cooja/dev/watchdog.c:50:1:watchdog_periodic	16	static
+../../../arch/platform/cooja/dev/watchdog.c:58:1:watchdog_stop	16	static
+../../../arch/platform/cooja/dev/watchdog.c:63:1:watchdog_reboot	16	static

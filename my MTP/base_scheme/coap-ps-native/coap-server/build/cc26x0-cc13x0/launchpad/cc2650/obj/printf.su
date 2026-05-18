@@ -1,0 +1,2 @@
+../../../os/lib/dbg-io/printf.c:40:1:write_str	8	static
+/usr/include/newlib/stdio.h:200:5:printf	16	static

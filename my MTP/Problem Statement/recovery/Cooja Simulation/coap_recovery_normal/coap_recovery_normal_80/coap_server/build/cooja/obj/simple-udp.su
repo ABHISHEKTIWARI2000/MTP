@@ -1,0 +1,6 @@
+../../../os/net/ipv6/simple-udp.c:57:1:init_simple_udp	16	static
+../../../os/net/ipv6/simple-udp.c:66:1:simple_udp_send	48	static
+../../../os/net/ipv6/simple-udp.c:77:1:simple_udp_sendto	48	static
+../../../os/net/ipv6/simple-udp.c:89:1:simple_udp_sendto_port	48	static
+../../../os/net/ipv6/simple-udp.c:102:1:simple_udp_register	64	static
+../../../os/net/ipv6/simple-udp.c:132:1:process_thread_simple_udp_process	96	dynamic,bounded

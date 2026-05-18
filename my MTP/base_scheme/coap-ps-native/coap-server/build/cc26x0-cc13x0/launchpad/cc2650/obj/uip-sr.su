@@ -1,0 +1,11 @@
+../../../os/net/ipv6/uip-sr.c:63:1:uip_sr_num_nodes	0	static
+../../../os/net/ipv6/uip-sr.c:82:1:uip_sr_get_node	40	static
+../../../os/net/ipv6/uip-sr.c:95:1:uip_sr_is_addr_reachable	32	static
+../../../os/net/ipv6/uip-sr.c:114:1:uip_sr_expire_parent	32	static
+../../../os/net/ipv6/uip-sr.c:127:1:uip_sr_update_node	32	static
+../../../os/net/ipv6/uip-sr.c:191:1:uip_sr_init	8	static
+../../../os/net/ipv6/uip-sr.c:199:1:uip_sr_node_head	0	static
+../../../os/net/ipv6/uip-sr.c:205:1:uip_sr_node_next	0	static
+../../../os/net/ipv6/uip-sr.c:211:1:uip_sr_periodic	32	static
+../../../os/net/ipv6/uip-sr.c:248:1:uip_sr_free_all	24	static
+../../../os/net/ipv6/uip-sr.c:261:1:uip_sr_link_snprint	56	static

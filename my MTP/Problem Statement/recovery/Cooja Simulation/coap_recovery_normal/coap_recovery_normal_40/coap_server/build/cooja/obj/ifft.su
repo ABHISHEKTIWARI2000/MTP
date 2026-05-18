@@ -1,0 +1,5 @@
+../../../os/lib/ifft.c:63:17:bitrev	16	static
+../../../os/lib/ifft.c:76:16:sinI	16	static
+../../../os/lib/ifft.c:83:16:cosI	24	static
+../../../os/lib/ifft.c:88:17:ilog2	16	static
+../../../os/lib/ifft.c:115:1:ifft	88	static

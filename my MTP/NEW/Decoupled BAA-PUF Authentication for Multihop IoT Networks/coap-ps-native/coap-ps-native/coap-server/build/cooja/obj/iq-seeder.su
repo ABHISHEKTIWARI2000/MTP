@@ -1,0 +1,5 @@
+../../../os/lib/iq-seeder.c:62:1:get_toeplitz_element	16	static
+../../../os/lib/iq-seeder.c:75:1:mul_gf_256	16	static
+../../../os/lib/iq-seeder.c:99:1:extract	56	static
+../../../os/lib/iq-seeder.c:113:1:seed_16_bytes	112	static
+../../../os/lib/iq-seeder.c:148:1:iq_seeder_seed	64	static

@@ -1,0 +1,7 @@
+../../../os/net/ipv6/psock.c:158:1:psock_send	8	static
+../../../os/net/ipv6/psock.c:191:1:psock_generator_send	8	static
+../../../os/net/ipv6/psock.c:226:1:psock_datalen	0	static
+../../../os/net/ipv6/psock.c:232:1:psock_newdata	0	static
+../../../os/net/ipv6/psock.c:251:1:psock_readto	8	static
+../../../os/net/ipv6/psock.c:278:1:psock_readbuf_len	16	static
+../../../os/net/ipv6/psock.c:308:1:psock_init	0	static

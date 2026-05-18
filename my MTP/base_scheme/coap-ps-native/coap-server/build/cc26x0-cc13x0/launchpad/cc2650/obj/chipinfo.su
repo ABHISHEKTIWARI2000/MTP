@@ -1,0 +1,6 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:114:28:NOROM_ChipInfo_GetSupportedProtocol_BV	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:182:22:NOROM_ChipInfo_GetPackageType	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:362:21:NOROM_ChipInfo_GetChipFamily	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:337:19:NOROM_ChipInfo_GetChipType	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:457:21:NOROM_ChipInfo_GetHwRevision	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/chipinfo.h:579:13:NOROM_ThisCodeIsBuiltForCC26xxHwRev22AndLater_HaltIfViolated	8	static

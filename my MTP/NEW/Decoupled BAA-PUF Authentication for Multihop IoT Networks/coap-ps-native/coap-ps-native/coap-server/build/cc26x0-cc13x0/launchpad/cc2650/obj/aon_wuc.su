@@ -1,0 +1,3 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_wuc.h:501:13:NOROM_AONWUCAuxReset	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_wuc.h:741:13:NOROM_AONWUCRechargeCtrlConfigSet	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_wuc.h:798:13:NOROM_AONWUCOscConfig	0	static

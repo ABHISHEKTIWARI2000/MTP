@@ -1,0 +1,14 @@
+../../../os/sys/etimer.c:58:1:update_time	48	static
+../../../os/sys/etimer.c:80:1:process_thread_etimer_process	80	static
+../../../os/sys/etimer.c:145:1:etimer_request_poll	16	static
+../../../os/sys/etimer.c:151:1:add_timer	48	static
+../../../os/sys/etimer.c:177:1:etimer_set	32	static
+../../../os/sys/etimer.c:184:1:etimer_reset_with_new_interval	32	static
+../../../os/sys/etimer.c:192:1:etimer_reset	32	static
+../../../os/sys/etimer.c:199:1:etimer_restart	32	static
+../../../os/sys/etimer.c:206:1:etimer_adjust	32	static
+../../../os/sys/etimer.c:213:1:etimer_expiration_time	16	static
+../../../os/sys/etimer.c:219:1:etimer_start_time	16	static
+../../../os/sys/etimer.c:225:1:etimer_pending	16	static
+../../../os/sys/etimer.c:231:1:etimer_next_expiration_time	16	static
+../../../os/sys/etimer.c:237:1:etimer_stop	48	static

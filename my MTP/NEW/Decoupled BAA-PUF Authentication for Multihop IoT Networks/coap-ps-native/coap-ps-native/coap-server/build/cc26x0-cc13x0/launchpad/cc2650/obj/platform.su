@@ -1,0 +1,5 @@
+../../../arch/platform/cc26x0-cc13x0/./platform.c:94:1:fade	32	static
+../../../arch/platform/cc26x0-cc13x0/./platform.c:135:1:platform_init_stage_one	16	static
+../../../arch/platform/cc26x0-cc13x0/./platform.c:173:1:platform_init_stage_two	8	static
+../../../arch/platform/cc26x0-cc13x0/./platform.c:203:1:platform_init_stage_three	40	static
+../../../arch/platform/cc26x0-cc13x0/./platform.c:235:1:platform_idle	0	static

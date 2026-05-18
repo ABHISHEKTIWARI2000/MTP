@@ -1,0 +1,1707 @@
+00:00.015	ID:84	[INFO: Main      ] Starting Contiki-NG
+00:00.015	ID:84	[INFO: Main      ] - Routing: RPL Lite
+00:00.015	ID:84	[INFO: Main      ] - Net: sicslowpan
+00:00.015	ID:84	[INFO: Main      ] - MAC: CSMA
+00:00.015	ID:84	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.015	ID:84	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.015	ID:84	[INFO: Main      ] Node ID: 84
+00:00.015	ID:84	[INFO: Main      ] Link-layer address: 0054.0054.0054.0054
+00:00.015	ID:84	[INFO: Main      ] Tentative link-local IPv6 address: fe80::254:54:54:54
+00:00.015	ID:84	[INFO: client-91-100] Node 84 addr: fe80::254:54:54:54
+00:00.020	ID:43	[INFO: Main      ] Starting Contiki-NG
+00:00.020	ID:43	[INFO: Main      ] - Routing: RPL Lite
+00:00.020	ID:43	[INFO: Main      ] - Net: sicslowpan
+00:00.020	ID:43	[INFO: Main      ] - MAC: CSMA
+00:00.020	ID:43	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.020	ID:43	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.020	ID:43	[INFO: Main      ] Node ID: 43
+00:00.020	ID:43	[INFO: Main      ] Link-layer address: 002b.002b.002b.002b
+00:00.020	ID:43	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22b:2b:2b:2b
+00:00.020	ID:43	[INFO: coap-server] Node 43 addr: fe80::22b:2b:2b:2b
+00:00.020	ID:43	[INFO: coap-server] Node 43: data-server role
+00:00.051	ID:91	[INFO: Main      ] Starting Contiki-NG
+00:00.051	ID:91	[INFO: Main      ] - Routing: RPL Lite
+00:00.051	ID:91	[INFO: Main      ] - Net: sicslowpan
+00:00.051	ID:91	[INFO: Main      ] - MAC: CSMA
+00:00.051	ID:91	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.051	ID:91	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.051	ID:91	[INFO: Main      ] Node ID: 91
+00:00.051	ID:91	[INFO: Main      ] Link-layer address: 005b.005b.005b.005b
+00:00.051	ID:91	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25b:5b:5b:5b
+00:00.051	ID:91	[INFO: client-91-100] Node 91 addr: fe80::25b:5b:5b:5b
+00:00.056	ID:2	[INFO: Main      ] Starting Contiki-NG
+00:00.056	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.056	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.056	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.056	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.056	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.056	ID:2	[INFO: Main      ] Node ID: 2
+00:00.056	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.056	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.056	ID:2	[INFO: coap-server] Node 2 addr: fe80::202:2:2:2
+00:00.056	ID:2	[INFO: coap-server] Node 2: Auth-Server role (BAPUF active)
+00:00.058	ID:83	[INFO: Main      ] Starting Contiki-NG
+00:00.058	ID:83	[INFO: Main      ] - Routing: RPL Lite
+00:00.058	ID:83	[INFO: Main      ] - Net: sicslowpan
+00:00.058	ID:83	[INFO: Main      ] - MAC: CSMA
+00:00.058	ID:83	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.058	ID:83	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.058	ID:83	[INFO: Main      ] Node ID: 83
+00:00.058	ID:83	[INFO: Main      ] Link-layer address: 0053.0053.0053.0053
+00:00.058	ID:83	[INFO: Main      ] Tentative link-local IPv6 address: fe80::253:53:53:53
+00:00.058	ID:83	[INFO: client-91-100] Node 83 addr: fe80::253:53:53:53
+00:00.060	ID:78	[INFO: Main      ] Starting Contiki-NG
+00:00.060	ID:78	[INFO: Main      ] - Routing: RPL Lite
+00:00.060	ID:78	[INFO: Main      ] - Net: sicslowpan
+00:00.060	ID:78	[INFO: Main      ] - MAC: CSMA
+00:00.060	ID:78	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.060	ID:78	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.060	ID:78	[INFO: Main      ] Node ID: 78
+00:00.060	ID:78	[INFO: Main      ] Link-layer address: 004e.004e.004e.004e
+00:00.060	ID:78	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24e:4e:4e:4e
+00:00.060	ID:78	[INFO: coap-server] Node 78 addr: fe80::24e:4e:4e:4e
+00:00.060	ID:78	[INFO: coap-server] Node 78: data-server role
+00:00.076	ID:72	[INFO: Main      ] Starting Contiki-NG
+00:00.076	ID:72	[INFO: Main      ] - Routing: RPL Lite
+00:00.076	ID:72	[INFO: Main      ] - Net: sicslowpan
+00:00.076	ID:72	[INFO: Main      ] - MAC: CSMA
+00:00.076	ID:72	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.076	ID:72	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.076	ID:72	[INFO: Main      ] Node ID: 72
+00:00.076	ID:72	[INFO: Main      ] Link-layer address: 0048.0048.0048.0048
+00:00.076	ID:72	[INFO: Main      ] Tentative link-local IPv6 address: fe80::248:48:48:48
+00:00.076	ID:72	[INFO: coap-server] Node 72 addr: fe80::248:48:48:48
+00:00.076	ID:72	[INFO: coap-server] Node 72: data-server role
+00:00.077	ID:30	[INFO: Main      ] Starting Contiki-NG
+00:00.077	ID:30	[INFO: Main      ] - Routing: RPL Lite
+00:00.077	ID:30	[INFO: Main      ] - Net: sicslowpan
+00:00.077	ID:30	[INFO: Main      ] - MAC: CSMA
+00:00.077	ID:30	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.077	ID:30	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.077	ID:30	[INFO: Main      ] Node ID: 30
+00:00.077	ID:30	[INFO: Main      ] Link-layer address: 001e.001e.001e.001e
+00:00.077	ID:30	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21e:1e:1e:1e
+00:00.077	ID:30	[INFO: coap-server] Node 30 addr: fe80::21e:1e:1e:1e
+00:00.077	ID:30	[INFO: coap-server] Node 30: data-server role
+00:00.096	ID:46	[INFO: Main      ] Starting Contiki-NG
+00:00.096	ID:46	[INFO: Main      ] - Routing: RPL Lite
+00:00.096	ID:46	[INFO: Main      ] - Net: sicslowpan
+00:00.096	ID:46	[INFO: Main      ] - MAC: CSMA
+00:00.096	ID:46	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.096	ID:46	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.096	ID:46	[INFO: Main      ] Node ID: 46
+00:00.096	ID:46	[INFO: Main      ] Link-layer address: 002e.002e.002e.002e
+00:00.096	ID:46	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22e:2e:2e:2e
+00:00.096	ID:46	[INFO: coap-server] Node 46 addr: fe80::22e:2e:2e:2e
+00:00.096	ID:46	[INFO: coap-server] Node 46: data-server role
+00:00.101	ID:11	[INFO: Main      ] Starting Contiki-NG
+00:00.101	ID:11	[INFO: Main      ] - Routing: RPL Lite
+00:00.101	ID:11	[INFO: Main      ] - Net: sicslowpan
+00:00.101	ID:11	[INFO: Main      ] - MAC: CSMA
+00:00.101	ID:11	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.101	ID:11	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.101	ID:11	[INFO: Main      ] Node ID: 11
+00:00.101	ID:11	[INFO: Main      ] Link-layer address: 000b.000b.000b.000b
+00:00.101	ID:11	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20b:b:b:b
+00:00.101	ID:11	[INFO: coap-server] Node 11 addr: fe80::20b:b:b:b
+00:00.101	ID:11	[INFO: coap-server] Node 11: data-server role
+00:00.112	ID:77	[INFO: Main      ] Starting Contiki-NG
+00:00.112	ID:77	[INFO: Main      ] - Routing: RPL Lite
+00:00.112	ID:77	[INFO: Main      ] - Net: sicslowpan
+00:00.112	ID:77	[INFO: Main      ] - MAC: CSMA
+00:00.112	ID:77	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.112	ID:77	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.112	ID:77	[INFO: Main      ] Node ID: 77
+00:00.112	ID:77	[INFO: Main      ] Link-layer address: 004d.004d.004d.004d
+00:00.112	ID:77	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24d:4d:4d:4d
+00:00.112	ID:77	[INFO: coap-server] Node 77 addr: fe80::24d:4d:4d:4d
+00:00.112	ID:77	[INFO: coap-server] Node 77: data-server role
+00:00.113	ID:52	[INFO: Main      ] Starting Contiki-NG
+00:00.113	ID:52	[INFO: Main      ] - Routing: RPL Lite
+00:00.113	ID:52	[INFO: Main      ] - Net: sicslowpan
+00:00.113	ID:52	[INFO: Main      ] - MAC: CSMA
+00:00.113	ID:52	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.113	ID:52	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.113	ID:52	[INFO: Main      ] Node ID: 52
+00:00.113	ID:52	[INFO: Main      ] Link-layer address: 0034.0034.0034.0034
+00:00.113	ID:52	[INFO: Main      ] Tentative link-local IPv6 address: fe80::234:34:34:34
+00:00.113	ID:52	[INFO: coap-server] Node 52 addr: fe80::234:34:34:34
+00:00.113	ID:52	[INFO: coap-server] Node 52: data-server role
+00:00.125	ID:44	[INFO: Main      ] Starting Contiki-NG
+00:00.125	ID:44	[INFO: Main      ] - Routing: RPL Lite
+00:00.125	ID:44	[INFO: Main      ] - Net: sicslowpan
+00:00.125	ID:44	[INFO: Main      ] - MAC: CSMA
+00:00.125	ID:44	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.125	ID:44	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.125	ID:44	[INFO: Main      ] Node ID: 44
+00:00.125	ID:44	[INFO: Main      ] Link-layer address: 002c.002c.002c.002c
+00:00.125	ID:44	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22c:2c:2c:2c
+00:00.125	ID:44	[INFO: coap-server] Node 44 addr: fe80::22c:2c:2c:2c
+00:00.125	ID:44	[INFO: coap-server] Node 44: data-server role
+00:00.144	ID:33	[INFO: Main      ] Starting Contiki-NG
+00:00.144	ID:33	[INFO: Main      ] - Routing: RPL Lite
+00:00.144	ID:33	[INFO: Main      ] - Net: sicslowpan
+00:00.144	ID:33	[INFO: Main      ] - MAC: CSMA
+00:00.144	ID:33	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.144	ID:33	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.144	ID:33	[INFO: Main      ] Node ID: 33
+00:00.144	ID:33	[INFO: Main      ] Link-layer address: 0021.0021.0021.0021
+00:00.144	ID:33	[INFO: Main      ] Tentative link-local IPv6 address: fe80::221:21:21:21
+00:00.144	ID:33	[INFO: coap-server] Node 33 addr: fe80::221:21:21:21
+00:00.144	ID:33	[INFO: coap-server] Node 33: data-server role
+00:00.164	ID:74	[INFO: Main      ] Starting Contiki-NG
+00:00.164	ID:74	[INFO: Main      ] - Routing: RPL Lite
+00:00.164	ID:74	[INFO: Main      ] - Net: sicslowpan
+00:00.164	ID:74	[INFO: Main      ] - MAC: CSMA
+00:00.164	ID:74	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.164	ID:74	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.164	ID:74	[INFO: Main      ] Node ID: 74
+00:00.164	ID:74	[INFO: Main      ] Link-layer address: 004a.004a.004a.004a
+00:00.164	ID:74	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24a:4a:4a:4a
+00:00.164	ID:74	[INFO: coap-server] Node 74 addr: fe80::24a:4a:4a:4a
+00:00.164	ID:74	[INFO: coap-server] Node 74: data-server role
+00:00.165	ID:57	[INFO: Main      ] Starting Contiki-NG
+00:00.165	ID:57	[INFO: Main      ] - Routing: RPL Lite
+00:00.165	ID:57	[INFO: Main      ] - Net: sicslowpan
+00:00.165	ID:57	[INFO: Main      ] - MAC: CSMA
+00:00.165	ID:57	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.165	ID:57	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.165	ID:57	[INFO: Main      ] Node ID: 57
+00:00.165	ID:57	[INFO: Main      ] Link-layer address: 0039.0039.0039.0039
+00:00.165	ID:57	[INFO: Main      ] Tentative link-local IPv6 address: fe80::239:39:39:39
+00:00.165	ID:57	[INFO: coap-server] Node 57 addr: fe80::239:39:39:39
+00:00.165	ID:57	[INFO: coap-server] Node 57: data-server role
+00:00.220	ID:61	[INFO: Main      ] Starting Contiki-NG
+00:00.220	ID:61	[INFO: Main      ] - Routing: RPL Lite
+00:00.220	ID:61	[INFO: Main      ] - Net: sicslowpan
+00:00.220	ID:61	[INFO: Main      ] - MAC: CSMA
+00:00.220	ID:61	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.220	ID:61	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.220	ID:61	[INFO: Main      ] Node ID: 61
+00:00.220	ID:61	[INFO: Main      ] Link-layer address: 003d.003d.003d.003d
+00:00.220	ID:61	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23d:3d:3d:3d
+00:00.220	ID:61	[INFO: coap-server] Node 61 addr: fe80::23d:3d:3d:3d
+00:00.220	ID:61	[INFO: coap-server] Node 61: data-server role
+00:00.242	ID:41	[INFO: Main      ] Starting Contiki-NG
+00:00.242	ID:41	[INFO: Main      ] - Routing: RPL Lite
+00:00.242	ID:41	[INFO: Main      ] - Net: sicslowpan
+00:00.242	ID:41	[INFO: Main      ] - MAC: CSMA
+00:00.242	ID:41	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.242	ID:41	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.242	ID:41	[INFO: Main      ] Node ID: 41
+00:00.242	ID:41	[INFO: Main      ] Link-layer address: 0029.0029.0029.0029
+00:00.242	ID:41	[INFO: Main      ] Tentative link-local IPv6 address: fe80::229:29:29:29
+00:00.242	ID:41	[INFO: coap-server] Node 41 addr: fe80::229:29:29:29
+00:00.242	ID:41	[INFO: coap-server] Node 41: data-server role
+00:00.272	ID:20	[INFO: Main      ] Starting Contiki-NG
+00:00.272	ID:20	[INFO: Main      ] - Routing: RPL Lite
+00:00.272	ID:20	[INFO: Main      ] - Net: sicslowpan
+00:00.272	ID:20	[INFO: Main      ] - MAC: CSMA
+00:00.272	ID:20	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.272	ID:20	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.272	ID:20	[INFO: Main      ] Node ID: 20
+00:00.272	ID:20	[INFO: Main      ] Link-layer address: 0014.0014.0014.0014
+00:00.272	ID:20	[INFO: Main      ] Tentative link-local IPv6 address: fe80::214:14:14:14
+00:00.272	ID:20	[INFO: coap-server] Node 20 addr: fe80::214:14:14:14
+00:00.272	ID:20	[INFO: coap-server] Node 20: data-server role
+00:00.297	ID:86	[INFO: Main      ] Starting Contiki-NG
+00:00.297	ID:86	[INFO: Main      ] - Routing: RPL Lite
+00:00.297	ID:86	[INFO: Main      ] - Net: sicslowpan
+00:00.297	ID:86	[INFO: Main      ] - MAC: CSMA
+00:00.297	ID:86	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.297	ID:86	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.297	ID:86	[INFO: Main      ] Node ID: 86
+00:00.297	ID:86	[INFO: Main      ] Link-layer address: 0056.0056.0056.0056
+00:00.297	ID:86	[INFO: Main      ] Tentative link-local IPv6 address: fe80::256:56:56:56
+00:00.297	ID:86	[INFO: client-91-100] Node 86 addr: fe80::256:56:56:56
+00:00.310	ID:96	[INFO: Main      ] Starting Contiki-NG
+00:00.310	ID:96	[INFO: Main      ] - Routing: RPL Lite
+00:00.310	ID:96	[INFO: Main      ] - Net: sicslowpan
+00:00.310	ID:96	[INFO: Main      ] - MAC: CSMA
+00:00.310	ID:96	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.310	ID:96	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.310	ID:96	[INFO: Main      ] Node ID: 96
+00:00.310	ID:96	[INFO: Main      ] Link-layer address: 0060.0060.0060.0060
+00:00.310	ID:96	[INFO: Main      ] Tentative link-local IPv6 address: fe80::260:60:60:60
+00:00.310	ID:96	[INFO: client-91-100] Node 96 addr: fe80::260:60:60:60
+00:00.315	ID:63	[INFO: Main      ] Starting Contiki-NG
+00:00.315	ID:63	[INFO: Main      ] - Routing: RPL Lite
+00:00.315	ID:63	[INFO: Main      ] - Net: sicslowpan
+00:00.315	ID:63	[INFO: Main      ] - MAC: CSMA
+00:00.315	ID:63	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.315	ID:63	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.315	ID:63	[INFO: Main      ] Node ID: 63
+00:00.315	ID:63	[INFO: Main      ] Link-layer address: 003f.003f.003f.003f
+00:00.315	ID:63	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23f:3f:3f:3f
+00:00.315	ID:63	[INFO: coap-server] Node 63 addr: fe80::23f:3f:3f:3f
+00:00.315	ID:63	[INFO: coap-server] Node 63: data-server role
+00:00.334	ID:68	[INFO: Main      ] Starting Contiki-NG
+00:00.334	ID:68	[INFO: Main      ] - Routing: RPL Lite
+00:00.334	ID:68	[INFO: Main      ] - Net: sicslowpan
+00:00.334	ID:68	[INFO: Main      ] - MAC: CSMA
+00:00.334	ID:68	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.334	ID:68	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.334	ID:68	[INFO: Main      ] Node ID: 68
+00:00.334	ID:68	[INFO: Main      ] Link-layer address: 0044.0044.0044.0044
+00:00.334	ID:68	[INFO: Main      ] Tentative link-local IPv6 address: fe80::244:44:44:44
+00:00.334	ID:68	[INFO: coap-server] Node 68 addr: fe80::244:44:44:44
+00:00.334	ID:68	[INFO: coap-server] Node 68: data-server role
+00:00.338	ID:31	[INFO: Main      ] Starting Contiki-NG
+00:00.338	ID:31	[INFO: Main      ] - Routing: RPL Lite
+00:00.338	ID:31	[INFO: Main      ] - Net: sicslowpan
+00:00.338	ID:31	[INFO: Main      ] - MAC: CSMA
+00:00.338	ID:31	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.338	ID:31	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.338	ID:31	[INFO: Main      ] Node ID: 31
+00:00.338	ID:31	[INFO: Main      ] Link-layer address: 001f.001f.001f.001f
+00:00.338	ID:31	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21f:1f:1f:1f
+00:00.338	ID:31	[INFO: coap-server] Node 31 addr: fe80::21f:1f:1f:1f
+00:00.338	ID:31	[INFO: coap-server] Node 31: data-server role
+00:00.359	ID:12	[INFO: Main      ] Starting Contiki-NG
+00:00.359	ID:12	[INFO: Main      ] - Routing: RPL Lite
+00:00.359	ID:12	[INFO: Main      ] - Net: sicslowpan
+00:00.359	ID:12	[INFO: Main      ] - MAC: CSMA
+00:00.359	ID:12	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.359	ID:12	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.359	ID:12	[INFO: Main      ] Node ID: 12
+00:00.359	ID:12	[INFO: Main      ] Link-layer address: 000c.000c.000c.000c
+00:00.359	ID:12	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20c:c:c:c
+00:00.359	ID:12	[INFO: coap-server] Node 12 addr: fe80::20c:c:c:c
+00:00.359	ID:12	[INFO: coap-server] Node 12: data-server role
+00:00.360	ID:14	[INFO: Main      ] Starting Contiki-NG
+00:00.360	ID:14	[INFO: Main      ] - Routing: RPL Lite
+00:00.360	ID:14	[INFO: Main      ] - Net: sicslowpan
+00:00.360	ID:14	[INFO: Main      ] - MAC: CSMA
+00:00.360	ID:14	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.360	ID:14	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.360	ID:14	[INFO: Main      ] Node ID: 14
+00:00.360	ID:14	[INFO: Main      ] Link-layer address: 000e.000e.000e.000e
+00:00.360	ID:14	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20e:e:e:e
+00:00.360	ID:14	[INFO: coap-server] Node 14 addr: fe80::20e:e:e:e
+00:00.360	ID:14	[INFO: coap-server] Node 14: data-server role
+00:00.362	ID:53	[INFO: Main      ] Starting Contiki-NG
+00:00.362	ID:53	[INFO: Main      ] - Routing: RPL Lite
+00:00.362	ID:53	[INFO: Main      ] - Net: sicslowpan
+00:00.362	ID:53	[INFO: Main      ] - MAC: CSMA
+00:00.362	ID:53	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.362	ID:53	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.362	ID:53	[INFO: Main      ] Node ID: 53
+00:00.362	ID:53	[INFO: Main      ] Link-layer address: 0035.0035.0035.0035
+00:00.362	ID:53	[INFO: Main      ] Tentative link-local IPv6 address: fe80::235:35:35:35
+00:00.362	ID:53	[INFO: coap-server] Node 53 addr: fe80::235:35:35:35
+00:00.362	ID:53	[INFO: coap-server] Node 53: data-server role
+00:00.373	ID:66	[INFO: Main      ] Starting Contiki-NG
+00:00.373	ID:66	[INFO: Main      ] - Routing: RPL Lite
+00:00.373	ID:66	[INFO: Main      ] - Net: sicslowpan
+00:00.373	ID:66	[INFO: Main      ] - MAC: CSMA
+00:00.373	ID:66	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.373	ID:66	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.373	ID:66	[INFO: Main      ] Node ID: 66
+00:00.373	ID:66	[INFO: Main      ] Link-layer address: 0042.0042.0042.0042
+00:00.373	ID:66	[INFO: Main      ] Tentative link-local IPv6 address: fe80::242:42:42:42
+00:00.373	ID:66	[INFO: coap-server] Node 66 addr: fe80::242:42:42:42
+00:00.373	ID:66	[INFO: coap-server] Node 66: data-server role
+00:00.380	ID:39	[INFO: Main      ] Starting Contiki-NG
+00:00.380	ID:39	[INFO: Main      ] - Routing: RPL Lite
+00:00.380	ID:39	[INFO: Main      ] - Net: sicslowpan
+00:00.380	ID:39	[INFO: Main      ] - MAC: CSMA
+00:00.380	ID:39	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.380	ID:39	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.380	ID:39	[INFO: Main      ] Node ID: 39
+00:00.380	ID:39	[INFO: Main      ] Link-layer address: 0027.0027.0027.0027
+00:00.380	ID:39	[INFO: Main      ] Tentative link-local IPv6 address: fe80::227:27:27:27
+00:00.380	ID:39	[INFO: coap-server] Node 39 addr: fe80::227:27:27:27
+00:00.380	ID:39	[INFO: coap-server] Node 39: data-server role
+00:00.382	ID:42	[INFO: Main      ] Starting Contiki-NG
+00:00.382	ID:42	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:42	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:42	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:42	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:42	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:42	[INFO: Main      ] Node ID: 42
+00:00.382	ID:42	[INFO: Main      ] Link-layer address: 002a.002a.002a.002a
+00:00.382	ID:42	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22a:2a:2a:2a
+00:00.382	ID:42	[INFO: coap-server] Node 42 addr: fe80::22a:2a:2a:2a
+00:00.382	ID:42	[INFO: coap-server] Node 42: data-server role
+00:00.382	ID:75	[INFO: Main      ] Starting Contiki-NG
+00:00.382	ID:75	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:75	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:75	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:75	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:75	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:75	[INFO: Main      ] Node ID: 75
+00:00.382	ID:75	[INFO: Main      ] Link-layer address: 004b.004b.004b.004b
+00:00.382	ID:75	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24b:4b:4b:4b
+00:00.382	ID:75	[INFO: coap-server] Node 75 addr: fe80::24b:4b:4b:4b
+00:00.382	ID:75	[INFO: coap-server] Node 75: data-server role
+00:00.386	ID:69	[INFO: Main      ] Starting Contiki-NG
+00:00.386	ID:69	[INFO: Main      ] - Routing: RPL Lite
+00:00.386	ID:69	[INFO: Main      ] - Net: sicslowpan
+00:00.386	ID:69	[INFO: Main      ] - MAC: CSMA
+00:00.386	ID:69	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.386	ID:69	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.386	ID:69	[INFO: Main      ] Node ID: 69
+00:00.386	ID:69	[INFO: Main      ] Link-layer address: 0045.0045.0045.0045
+00:00.386	ID:69	[INFO: Main      ] Tentative link-local IPv6 address: fe80::245:45:45:45
+00:00.386	ID:69	[INFO: coap-server] Node 69 addr: fe80::245:45:45:45
+00:00.386	ID:69	[INFO: coap-server] Node 69: data-server role
+00:00.387	ID:95	[INFO: Main      ] Starting Contiki-NG
+00:00.387	ID:95	[INFO: Main      ] - Routing: RPL Lite
+00:00.387	ID:95	[INFO: Main      ] - Net: sicslowpan
+00:00.387	ID:95	[INFO: Main      ] - MAC: CSMA
+00:00.387	ID:95	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.387	ID:95	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.387	ID:95	[INFO: Main      ] Node ID: 95
+00:00.387	ID:95	[INFO: Main      ] Link-layer address: 005f.005f.005f.005f
+00:00.387	ID:95	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25f:5f:5f:5f
+00:00.387	ID:95	[INFO: client-91-100] Node 95 addr: fe80::25f:5f:5f:5f
+00:00.396	ID:47	[INFO: Main      ] Starting Contiki-NG
+00:00.396	ID:47	[INFO: Main      ] - Routing: RPL Lite
+00:00.396	ID:47	[INFO: Main      ] - Net: sicslowpan
+00:00.396	ID:47	[INFO: Main      ] - MAC: CSMA
+00:00.396	ID:47	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.396	ID:47	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.396	ID:47	[INFO: Main      ] Node ID: 47
+00:00.396	ID:47	[INFO: Main      ] Link-layer address: 002f.002f.002f.002f
+00:00.396	ID:47	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22f:2f:2f:2f
+00:00.396	ID:47	[INFO: coap-server] Node 47 addr: fe80::22f:2f:2f:2f
+00:00.396	ID:47	[INFO: coap-server] Node 47: data-server role
+00:00.398	ID:1	[INFO: Main      ] Starting Contiki-NG
+00:00.398	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.398	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.398	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.398	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.398	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.398	ID:1	[INFO: Main      ] Node ID: 1
+00:00.398	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.398	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.398	ID:1	[INFO: coap-gateway] RPL root IP: fd00::201:1:1:1
+00:00.398	ID:1	[INFO: coap-gateway] Prefix fd00::/64 set
+00:00.398	ID:1	[INFO: coap-gateway] Gateway Node 1 starting
+00:00.398	ID:1	[INFO: coap-gateway] Resources: auth_token, keyupdate, data
+00:00.411	ID:60	[INFO: Main      ] Starting Contiki-NG
+00:00.411	ID:60	[INFO: Main      ] - Routing: RPL Lite
+00:00.411	ID:60	[INFO: Main      ] - Net: sicslowpan
+00:00.411	ID:60	[INFO: Main      ] - MAC: CSMA
+00:00.411	ID:60	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.411	ID:60	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.411	ID:60	[INFO: Main      ] Node ID: 60
+00:00.411	ID:60	[INFO: Main      ] Link-layer address: 003c.003c.003c.003c
+00:00.411	ID:60	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23c:3c:3c:3c
+00:00.411	ID:60	[INFO: coap-server] Node 60 addr: fe80::23c:3c:3c:3c
+00:00.411	ID:60	[INFO: coap-server] Node 60: data-server role
+00:00.422	ID:29	[INFO: Main      ] Starting Contiki-NG
+00:00.422	ID:29	[INFO: Main      ] - Routing: RPL Lite
+00:00.422	ID:29	[INFO: Main      ] - Net: sicslowpan
+00:00.422	ID:29	[INFO: Main      ] - MAC: CSMA
+00:00.422	ID:29	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.422	ID:29	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.422	ID:29	[INFO: Main      ] Node ID: 29
+00:00.422	ID:29	[INFO: Main      ] Link-layer address: 001d.001d.001d.001d
+00:00.422	ID:29	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21d:1d:1d:1d
+00:00.422	ID:29	[INFO: coap-server] Node 29 addr: fe80::21d:1d:1d:1d
+00:00.422	ID:29	[INFO: coap-server] Node 29: data-server role
+00:00.437	ID:54	[INFO: Main      ] Starting Contiki-NG
+00:00.437	ID:54	[INFO: Main      ] - Routing: RPL Lite
+00:00.437	ID:54	[INFO: Main      ] - Net: sicslowpan
+00:00.437	ID:54	[INFO: Main      ] - MAC: CSMA
+00:00.437	ID:54	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.437	ID:54	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.437	ID:54	[INFO: Main      ] Node ID: 54
+00:00.437	ID:54	[INFO: Main      ] Link-layer address: 0036.0036.0036.0036
+00:00.437	ID:54	[INFO: Main      ] Tentative link-local IPv6 address: fe80::236:36:36:36
+00:00.437	ID:54	[INFO: coap-server] Node 54 addr: fe80::236:36:36:36
+00:00.437	ID:54	[INFO: coap-server] Node 54: data-server role
+00:00.455	ID:13	[INFO: Main      ] Starting Contiki-NG
+00:00.455	ID:13	[INFO: Main      ] - Routing: RPL Lite
+00:00.455	ID:13	[INFO: Main      ] - Net: sicslowpan
+00:00.455	ID:13	[INFO: Main      ] - MAC: CSMA
+00:00.455	ID:13	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.455	ID:13	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.455	ID:13	[INFO: Main      ] Node ID: 13
+00:00.455	ID:13	[INFO: Main      ] Link-layer address: 000d.000d.000d.000d
+00:00.455	ID:13	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20d:d:d:d
+00:00.455	ID:13	[INFO: coap-server] Node 13 addr: fe80::20d:d:d:d
+00:00.455	ID:13	[INFO: coap-server] Node 13: data-server role
+00:00.456	ID:51	[INFO: Main      ] Starting Contiki-NG
+00:00.456	ID:51	[INFO: Main      ] - Routing: RPL Lite
+00:00.456	ID:51	[INFO: Main      ] - Net: sicslowpan
+00:00.456	ID:51	[INFO: Main      ] - MAC: CSMA
+00:00.456	ID:51	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.456	ID:51	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.456	ID:51	[INFO: Main      ] Node ID: 51
+00:00.456	ID:51	[INFO: Main      ] Link-layer address: 0033.0033.0033.0033
+00:00.456	ID:51	[INFO: Main      ] Tentative link-local IPv6 address: fe80::233:33:33:33
+00:00.456	ID:51	[INFO: coap-server] Node 51 addr: fe80::233:33:33:33
+00:00.456	ID:51	[INFO: coap-server] Node 51: data-server role
+00:00.462	ID:7	[INFO: Main      ] Starting Contiki-NG
+00:00.462	ID:7	[INFO: Main      ] - Routing: RPL Lite
+00:00.462	ID:7	[INFO: Main      ] - Net: sicslowpan
+00:00.462	ID:7	[INFO: Main      ] - MAC: CSMA
+00:00.462	ID:7	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.462	ID:7	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.462	ID:7	[INFO: Main      ] Node ID: 7
+00:00.462	ID:7	[INFO: Main      ] Link-layer address: 0007.0007.0007.0007
+00:00.462	ID:7	[INFO: Main      ] Tentative link-local IPv6 address: fe80::207:7:7:7
+00:00.462	ID:7	[INFO: coap-server] Node 7 addr: fe80::207:7:7:7
+00:00.462	ID:7	[INFO: coap-server] Node 7: data-server role
+00:00.463	ID:85	[INFO: Main      ] Starting Contiki-NG
+00:00.463	ID:85	[INFO: Main      ] - Routing: RPL Lite
+00:00.463	ID:85	[INFO: Main      ] - Net: sicslowpan
+00:00.463	ID:85	[INFO: Main      ] - MAC: CSMA
+00:00.463	ID:85	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.463	ID:85	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.463	ID:85	[INFO: Main      ] Node ID: 85
+00:00.463	ID:85	[INFO: Main      ] Link-layer address: 0055.0055.0055.0055
+00:00.463	ID:85	[INFO: Main      ] Tentative link-local IPv6 address: fe80::255:55:55:55
+00:00.463	ID:85	[INFO: client-91-100] Node 85 addr: fe80::255:55:55:55
+00:00.472	ID:5	[INFO: Main      ] Starting Contiki-NG
+00:00.472	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.472	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.472	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.472	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.472	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.472	ID:5	[INFO: Main      ] Node ID: 5
+00:00.472	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.472	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.472	ID:5	[INFO: coap-server] Node 5 addr: fe80::205:5:5:5
+00:00.472	ID:5	[INFO: coap-server] Node 5: data-server role
+00:00.475	ID:24	[INFO: Main      ] Starting Contiki-NG
+00:00.475	ID:24	[INFO: Main      ] - Routing: RPL Lite
+00:00.475	ID:24	[INFO: Main      ] - Net: sicslowpan
+00:00.475	ID:24	[INFO: Main      ] - MAC: CSMA
+00:00.475	ID:24	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.475	ID:24	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.475	ID:24	[INFO: Main      ] Node ID: 24
+00:00.475	ID:24	[INFO: Main      ] Link-layer address: 0018.0018.0018.0018
+00:00.475	ID:24	[INFO: Main      ] Tentative link-local IPv6 address: fe80::218:18:18:18
+00:00.475	ID:24	[INFO: coap-server] Node 24 addr: fe80::218:18:18:18
+00:00.475	ID:24	[INFO: coap-server] Node 24: data-server role
+00:00.483	ID:3	[INFO: Main      ] Starting Contiki-NG
+00:00.483	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.483	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.483	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.483	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.483	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.483	ID:3	[INFO: Main      ] Node ID: 3
+00:00.483	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.483	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.483	ID:3	[INFO: coap-server] Node 3 addr: fe80::203:3:3:3
+00:00.483	ID:3	[INFO: coap-server] Node 3: Auth-Server role (BAPUF active)
+00:00.487	ID:71	[INFO: Main      ] Starting Contiki-NG
+00:00.487	ID:71	[INFO: Main      ] - Routing: RPL Lite
+00:00.487	ID:71	[INFO: Main      ] - Net: sicslowpan
+00:00.487	ID:71	[INFO: Main      ] - MAC: CSMA
+00:00.487	ID:71	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.487	ID:71	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.487	ID:71	[INFO: Main      ] Node ID: 71
+00:00.487	ID:71	[INFO: Main      ] Link-layer address: 0047.0047.0047.0047
+00:00.487	ID:71	[INFO: Main      ] Tentative link-local IPv6 address: fe80::247:47:47:47
+00:00.487	ID:71	[INFO: coap-server] Node 71 addr: fe80::247:47:47:47
+00:00.487	ID:71	[INFO: coap-server] Node 71: data-server role
+00:00.489	ID:55	[INFO: Main      ] Starting Contiki-NG
+00:00.489	ID:55	[INFO: Main      ] - Routing: RPL Lite
+00:00.489	ID:55	[INFO: Main      ] - Net: sicslowpan
+00:00.489	ID:55	[INFO: Main      ] - MAC: CSMA
+00:00.489	ID:55	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.489	ID:55	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.489	ID:55	[INFO: Main      ] Node ID: 55
+00:00.489	ID:55	[INFO: Main      ] Link-layer address: 0037.0037.0037.0037
+00:00.489	ID:55	[INFO: Main      ] Tentative link-local IPv6 address: fe80::237:37:37:37
+00:00.489	ID:55	[INFO: coap-server] Node 55 addr: fe80::237:37:37:37
+00:00.489	ID:55	[INFO: coap-server] Node 55: data-server role
+00:00.489	ID:73	[INFO: Main      ] Starting Contiki-NG
+00:00.489	ID:73	[INFO: Main      ] - Routing: RPL Lite
+00:00.489	ID:73	[INFO: Main      ] - Net: sicslowpan
+00:00.489	ID:73	[INFO: Main      ] - MAC: CSMA
+00:00.489	ID:73	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.489	ID:73	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.489	ID:73	[INFO: Main      ] Node ID: 73
+00:00.489	ID:73	[INFO: Main      ] Link-layer address: 0049.0049.0049.0049
+00:00.489	ID:73	[INFO: Main      ] Tentative link-local IPv6 address: fe80::249:49:49:49
+00:00.489	ID:73	[INFO: coap-server] Node 73 addr: fe80::249:49:49:49
+00:00.489	ID:73	[INFO: coap-server] Node 73: data-server role
+00:00.507	ID:6	[INFO: Main      ] Starting Contiki-NG
+00:00.507	ID:6	[INFO: Main      ] - Routing: RPL Lite
+00:00.507	ID:6	[INFO: Main      ] - Net: sicslowpan
+00:00.507	ID:6	[INFO: Main      ] - MAC: CSMA
+00:00.507	ID:6	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.507	ID:6	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.507	ID:6	[INFO: Main      ] Node ID: 6
+00:00.507	ID:6	[INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+00:00.507	ID:6	[INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+00:00.507	ID:6	[INFO: coap-server] Node 6 addr: fe80::206:6:6:6
+00:00.507	ID:6	[INFO: coap-server] Node 6: data-server role
+00:00.522	ID:17	[INFO: Main      ] Starting Contiki-NG
+00:00.522	ID:17	[INFO: Main      ] - Routing: RPL Lite
+00:00.522	ID:17	[INFO: Main      ] - Net: sicslowpan
+00:00.522	ID:17	[INFO: Main      ] - MAC: CSMA
+00:00.522	ID:17	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.522	ID:17	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.522	ID:17	[INFO: Main      ] Node ID: 17
+00:00.522	ID:17	[INFO: Main      ] Link-layer address: 0011.0011.0011.0011
+00:00.522	ID:17	[INFO: Main      ] Tentative link-local IPv6 address: fe80::211:11:11:11
+00:00.522	ID:17	[INFO: coap-server] Node 17 addr: fe80::211:11:11:11
+00:00.522	ID:17	[INFO: coap-server] Node 17: data-server role
+00:00.525	ID:56	[INFO: Main      ] Starting Contiki-NG
+00:00.525	ID:56	[INFO: Main      ] - Routing: RPL Lite
+00:00.525	ID:56	[INFO: Main      ] - Net: sicslowpan
+00:00.525	ID:56	[INFO: Main      ] - MAC: CSMA
+00:00.525	ID:56	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.525	ID:56	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.525	ID:56	[INFO: Main      ] Node ID: 56
+00:00.525	ID:56	[INFO: Main      ] Link-layer address: 0038.0038.0038.0038
+00:00.525	ID:56	[INFO: Main      ] Tentative link-local IPv6 address: fe80::238:38:38:38
+00:00.525	ID:56	[INFO: coap-server] Node 56 addr: fe80::238:38:38:38
+00:00.525	ID:56	[INFO: coap-server] Node 56: data-server role
+00:00.551	ID:26	[INFO: Main      ] Starting Contiki-NG
+00:00.551	ID:26	[INFO: Main      ] - Routing: RPL Lite
+00:00.551	ID:26	[INFO: Main      ] - Net: sicslowpan
+00:00.551	ID:26	[INFO: Main      ] - MAC: CSMA
+00:00.551	ID:26	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.551	ID:26	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.551	ID:26	[INFO: Main      ] Node ID: 26
+00:00.551	ID:26	[INFO: Main      ] Link-layer address: 001a.001a.001a.001a
+00:00.551	ID:26	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21a:1a:1a:1a
+00:00.551	ID:26	[INFO: coap-server] Node 26 addr: fe80::21a:1a:1a:1a
+00:00.551	ID:26	[INFO: coap-server] Node 26: data-server role
+00:00.557	ID:48	[INFO: Main      ] Starting Contiki-NG
+00:00.557	ID:48	[INFO: Main      ] - Routing: RPL Lite
+00:00.557	ID:48	[INFO: Main      ] - Net: sicslowpan
+00:00.557	ID:48	[INFO: Main      ] - MAC: CSMA
+00:00.557	ID:48	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.557	ID:48	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.557	ID:48	[INFO: Main      ] Node ID: 48
+00:00.557	ID:48	[INFO: Main      ] Link-layer address: 0030.0030.0030.0030
+00:00.557	ID:48	[INFO: Main      ] Tentative link-local IPv6 address: fe80::230:30:30:30
+00:00.557	ID:48	[INFO: coap-server] Node 48 addr: fe80::230:30:30:30
+00:00.557	ID:48	[INFO: coap-server] Node 48: data-server role
+00:00.558	ID:38	[INFO: Main      ] Starting Contiki-NG
+00:00.558	ID:38	[INFO: Main      ] - Routing: RPL Lite
+00:00.558	ID:38	[INFO: Main      ] - Net: sicslowpan
+00:00.558	ID:38	[INFO: Main      ] - MAC: CSMA
+00:00.558	ID:38	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.558	ID:38	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.558	ID:38	[INFO: Main      ] Node ID: 38
+00:00.558	ID:38	[INFO: Main      ] Link-layer address: 0026.0026.0026.0026
+00:00.558	ID:38	[INFO: Main      ] Tentative link-local IPv6 address: fe80::226:26:26:26
+00:00.558	ID:38	[INFO: coap-server] Node 38 addr: fe80::226:26:26:26
+00:00.558	ID:38	[INFO: coap-server] Node 38: data-server role
+00:00.574	ID:4	[INFO: Main      ] Starting Contiki-NG
+00:00.574	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.574	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.574	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.574	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.574	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.574	ID:4	[INFO: Main      ] Node ID: 4
+00:00.574	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.574	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.574	ID:4	[INFO: coap-server] Node 4 addr: fe80::204:4:4:4
+00:00.574	ID:4	[INFO: coap-server] Node 4: data-server role
+00:00.605	ID:79	[INFO: Main      ] Starting Contiki-NG
+00:00.605	ID:79	[INFO: Main      ] - Routing: RPL Lite
+00:00.605	ID:79	[INFO: Main      ] - Net: sicslowpan
+00:00.605	ID:79	[INFO: Main      ] - MAC: CSMA
+00:00.605	ID:79	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.605	ID:79	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.605	ID:79	[INFO: Main      ] Node ID: 79
+00:00.605	ID:79	[INFO: Main      ] Link-layer address: 004f.004f.004f.004f
+00:00.605	ID:79	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24f:4f:4f:4f
+00:00.605	ID:79	[INFO: coap-server] Node 79 addr: fe80::24f:4f:4f:4f
+00:00.605	ID:79	[INFO: coap-server] Node 79: data-server role
+00:00.615	ID:32	[INFO: Main      ] Starting Contiki-NG
+00:00.615	ID:32	[INFO: Main      ] - Routing: RPL Lite
+00:00.615	ID:32	[INFO: Main      ] - Net: sicslowpan
+00:00.615	ID:32	[INFO: Main      ] - MAC: CSMA
+00:00.615	ID:32	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.615	ID:32	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.615	ID:32	[INFO: Main      ] Node ID: 32
+00:00.615	ID:32	[INFO: Main      ] Link-layer address: 0020.0020.0020.0020
+00:00.615	ID:32	[INFO: Main      ] Tentative link-local IPv6 address: fe80::220:20:20:20
+00:00.615	ID:32	[INFO: coap-server] Node 32 addr: fe80::220:20:20:20
+00:00.615	ID:32	[INFO: coap-server] Node 32: data-server role
+00:00.616	ID:40	[INFO: Main      ] Starting Contiki-NG
+00:00.616	ID:40	[INFO: Main      ] - Routing: RPL Lite
+00:00.616	ID:40	[INFO: Main      ] - Net: sicslowpan
+00:00.616	ID:40	[INFO: Main      ] - MAC: CSMA
+00:00.616	ID:40	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.616	ID:40	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.616	ID:40	[INFO: Main      ] Node ID: 40
+00:00.616	ID:40	[INFO: Main      ] Link-layer address: 0028.0028.0028.0028
+00:00.616	ID:40	[INFO: Main      ] Tentative link-local IPv6 address: fe80::228:28:28:28
+00:00.616	ID:40	[INFO: coap-server] Node 40 addr: fe80::228:28:28:28
+00:00.616	ID:40	[INFO: coap-server] Node 40: data-server role
+00:00.616	ID:65	[INFO: Main      ] Starting Contiki-NG
+00:00.616	ID:65	[INFO: Main      ] - Routing: RPL Lite
+00:00.616	ID:65	[INFO: Main      ] - Net: sicslowpan
+00:00.616	ID:65	[INFO: Main      ] - MAC: CSMA
+00:00.616	ID:65	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.616	ID:65	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.616	ID:65	[INFO: Main      ] Node ID: 65
+00:00.616	ID:65	[INFO: Main      ] Link-layer address: 0041.0041.0041.0041
+00:00.616	ID:65	[INFO: Main      ] Tentative link-local IPv6 address: fe80::241:41:41:41
+00:00.616	ID:65	[INFO: coap-server] Node 65 addr: fe80::241:41:41:41
+00:00.616	ID:65	[INFO: coap-server] Node 65: data-server role
+00:00.631	ID:16	[INFO: Main      ] Starting Contiki-NG
+00:00.631	ID:16	[INFO: Main      ] - Routing: RPL Lite
+00:00.631	ID:16	[INFO: Main      ] - Net: sicslowpan
+00:00.631	ID:16	[INFO: Main      ] - MAC: CSMA
+00:00.631	ID:16	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.631	ID:16	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.631	ID:16	[INFO: Main      ] Node ID: 16
+00:00.631	ID:16	[INFO: Main      ] Link-layer address: 0010.0010.0010.0010
+00:00.631	ID:16	[INFO: Main      ] Tentative link-local IPv6 address: fe80::210:10:10:10
+00:00.631	ID:16	[INFO: coap-server] Node 16 addr: fe80::210:10:10:10
+00:00.631	ID:16	[INFO: coap-server] Node 16: data-server role
+00:00.647	ID:67	[INFO: Main      ] Starting Contiki-NG
+00:00.647	ID:67	[INFO: Main      ] - Routing: RPL Lite
+00:00.647	ID:67	[INFO: Main      ] - Net: sicslowpan
+00:00.647	ID:67	[INFO: Main      ] - MAC: CSMA
+00:00.647	ID:67	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.647	ID:67	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.647	ID:67	[INFO: Main      ] Node ID: 67
+00:00.647	ID:67	[INFO: Main      ] Link-layer address: 0043.0043.0043.0043
+00:00.647	ID:67	[INFO: Main      ] Tentative link-local IPv6 address: fe80::243:43:43:43
+00:00.647	ID:67	[INFO: coap-server] Node 67 addr: fe80::243:43:43:43
+00:00.647	ID:67	[INFO: coap-server] Node 67: data-server role
+00:00.658	ID:9	[INFO: Main      ] Starting Contiki-NG
+00:00.658	ID:9	[INFO: Main      ] - Routing: RPL Lite
+00:00.658	ID:9	[INFO: Main      ] - Net: sicslowpan
+00:00.658	ID:9	[INFO: Main      ] - MAC: CSMA
+00:00.658	ID:9	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.658	ID:9	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.658	ID:9	[INFO: Main      ] Node ID: 9
+00:00.658	ID:9	[INFO: Main      ] Link-layer address: 0009.0009.0009.0009
+00:00.658	ID:9	[INFO: Main      ] Tentative link-local IPv6 address: fe80::209:9:9:9
+00:00.658	ID:9	[INFO: coap-server] Node 9 addr: fe80::209:9:9:9
+00:00.658	ID:9	[INFO: coap-server] Node 9: data-server role
+00:00.658	ID:59	[INFO: Main      ] Starting Contiki-NG
+00:00.658	ID:59	[INFO: Main      ] - Routing: RPL Lite
+00:00.658	ID:59	[INFO: Main      ] - Net: sicslowpan
+00:00.658	ID:59	[INFO: Main      ] - MAC: CSMA
+00:00.658	ID:59	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.658	ID:59	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.658	ID:59	[INFO: Main      ] Node ID: 59
+00:00.658	ID:59	[INFO: Main      ] Link-layer address: 003b.003b.003b.003b
+00:00.658	ID:59	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23b:3b:3b:3b
+00:00.658	ID:59	[INFO: coap-server] Node 59 addr: fe80::23b:3b:3b:3b
+00:00.658	ID:59	[INFO: coap-server] Node 59: data-server role
+00:00.662	ID:8	[INFO: Main      ] Starting Contiki-NG
+00:00.662	ID:8	[INFO: Main      ] - Routing: RPL Lite
+00:00.662	ID:8	[INFO: Main      ] - Net: sicslowpan
+00:00.662	ID:8	[INFO: Main      ] - MAC: CSMA
+00:00.662	ID:8	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.662	ID:8	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.662	ID:8	[INFO: Main      ] Node ID: 8
+00:00.662	ID:8	[INFO: Main      ] Link-layer address: 0008.0008.0008.0008
+00:00.662	ID:8	[INFO: Main      ] Tentative link-local IPv6 address: fe80::208:8:8:8
+00:00.662	ID:8	[INFO: coap-server] Node 8 addr: fe80::208:8:8:8
+00:00.662	ID:8	[INFO: coap-server] Node 8: data-server role
+00:00.675	ID:64	[INFO: Main      ] Starting Contiki-NG
+00:00.675	ID:64	[INFO: Main      ] - Routing: RPL Lite
+00:00.675	ID:64	[INFO: Main      ] - Net: sicslowpan
+00:00.675	ID:64	[INFO: Main      ] - MAC: CSMA
+00:00.675	ID:64	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.675	ID:64	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.675	ID:64	[INFO: Main      ] Node ID: 64
+00:00.675	ID:64	[INFO: Main      ] Link-layer address: 0040.0040.0040.0040
+00:00.675	ID:64	[INFO: Main      ] Tentative link-local IPv6 address: fe80::240:40:40:40
+00:00.675	ID:64	[INFO: coap-server] Node 64 addr: fe80::240:40:40:40
+00:00.675	ID:64	[INFO: coap-server] Node 64: data-server role
+00:00.687	ID:19	[INFO: Main      ] Starting Contiki-NG
+00:00.687	ID:19	[INFO: Main      ] - Routing: RPL Lite
+00:00.687	ID:19	[INFO: Main      ] - Net: sicslowpan
+00:00.687	ID:19	[INFO: Main      ] - MAC: CSMA
+00:00.687	ID:19	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.687	ID:19	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.687	ID:19	[INFO: Main      ] Node ID: 19
+00:00.687	ID:19	[INFO: Main      ] Link-layer address: 0013.0013.0013.0013
+00:00.687	ID:19	[INFO: Main      ] Tentative link-local IPv6 address: fe80::213:13:13:13
+00:00.687	ID:19	[INFO: coap-server] Node 19 addr: fe80::213:13:13:13
+00:00.687	ID:19	[INFO: coap-server] Node 19: data-server role
+00:00.691	ID:87	[INFO: Main      ] Starting Contiki-NG
+00:00.691	ID:87	[INFO: Main      ] - Routing: RPL Lite
+00:00.691	ID:87	[INFO: Main      ] - Net: sicslowpan
+00:00.691	ID:87	[INFO: Main      ] - MAC: CSMA
+00:00.691	ID:87	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.691	ID:87	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.691	ID:87	[INFO: Main      ] Node ID: 87
+00:00.691	ID:87	[INFO: Main      ] Link-layer address: 0057.0057.0057.0057
+00:00.691	ID:87	[INFO: Main      ] Tentative link-local IPv6 address: fe80::257:57:57:57
+00:00.691	ID:87	[INFO: client-91-100] Node 87 addr: fe80::257:57:57:57
+00:00.716	ID:90	[INFO: Main      ] Starting Contiki-NG
+00:00.716	ID:90	[INFO: Main      ] - Routing: RPL Lite
+00:00.716	ID:90	[INFO: Main      ] - Net: sicslowpan
+00:00.716	ID:90	[INFO: Main      ] - MAC: CSMA
+00:00.716	ID:90	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.716	ID:90	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.716	ID:90	[INFO: Main      ] Node ID: 90
+00:00.716	ID:90	[INFO: Main      ] Link-layer address: 005a.005a.005a.005a
+00:00.716	ID:90	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25a:5a:5a:5a
+00:00.716	ID:90	[INFO: client-91-100] Node 90 addr: fe80::25a:5a:5a:5a
+00:00.721	ID:76	[INFO: Main      ] Starting Contiki-NG
+00:00.721	ID:76	[INFO: Main      ] - Routing: RPL Lite
+00:00.721	ID:76	[INFO: Main      ] - Net: sicslowpan
+00:00.721	ID:76	[INFO: Main      ] - MAC: CSMA
+00:00.721	ID:76	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.721	ID:76	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.721	ID:76	[INFO: Main      ] Node ID: 76
+00:00.721	ID:76	[INFO: Main      ] Link-layer address: 004c.004c.004c.004c
+00:00.721	ID:76	[INFO: Main      ] Tentative link-local IPv6 address: fe80::24c:4c:4c:4c
+00:00.721	ID:76	[INFO: coap-server] Node 76 addr: fe80::24c:4c:4c:4c
+00:00.721	ID:76	[INFO: coap-server] Node 76: data-server role
+00:00.729	ID:89	[INFO: Main      ] Starting Contiki-NG
+00:00.729	ID:89	[INFO: Main      ] - Routing: RPL Lite
+00:00.729	ID:89	[INFO: Main      ] - Net: sicslowpan
+00:00.729	ID:89	[INFO: Main      ] - MAC: CSMA
+00:00.729	ID:89	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.729	ID:89	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.729	ID:89	[INFO: Main      ] Node ID: 89
+00:00.729	ID:89	[INFO: Main      ] Link-layer address: 0059.0059.0059.0059
+00:00.729	ID:89	[INFO: Main      ] Tentative link-local IPv6 address: fe80::259:59:59:59
+00:00.729	ID:89	[INFO: client-91-100] Node 89 addr: fe80::259:59:59:59
+00:00.745	ID:34	[INFO: Main      ] Starting Contiki-NG
+00:00.745	ID:34	[INFO: Main      ] - Routing: RPL Lite
+00:00.745	ID:34	[INFO: Main      ] - Net: sicslowpan
+00:00.745	ID:34	[INFO: Main      ] - MAC: CSMA
+00:00.745	ID:34	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.745	ID:34	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.745	ID:34	[INFO: Main      ] Node ID: 34
+00:00.745	ID:34	[INFO: Main      ] Link-layer address: 0022.0022.0022.0022
+00:00.745	ID:34	[INFO: Main      ] Tentative link-local IPv6 address: fe80::222:22:22:22
+00:00.745	ID:34	[INFO: coap-server] Node 34 addr: fe80::222:22:22:22
+00:00.745	ID:34	[INFO: coap-server] Node 34: data-server role
+00:00.758	ID:35	[INFO: Main      ] Starting Contiki-NG
+00:00.758	ID:35	[INFO: Main      ] - Routing: RPL Lite
+00:00.758	ID:35	[INFO: Main      ] - Net: sicslowpan
+00:00.758	ID:35	[INFO: Main      ] - MAC: CSMA
+00:00.758	ID:35	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.758	ID:35	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.758	ID:35	[INFO: Main      ] Node ID: 35
+00:00.758	ID:35	[INFO: Main      ] Link-layer address: 0023.0023.0023.0023
+00:00.758	ID:35	[INFO: Main      ] Tentative link-local IPv6 address: fe80::223:23:23:23
+00:00.758	ID:35	[INFO: coap-server] Node 35 addr: fe80::223:23:23:23
+00:00.758	ID:35	[INFO: coap-server] Node 35: data-server role
+00:00.760	ID:18	[INFO: Main      ] Starting Contiki-NG
+00:00.760	ID:18	[INFO: Main      ] - Routing: RPL Lite
+00:00.760	ID:18	[INFO: Main      ] - Net: sicslowpan
+00:00.760	ID:18	[INFO: Main      ] - MAC: CSMA
+00:00.760	ID:18	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.760	ID:18	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.760	ID:18	[INFO: Main      ] Node ID: 18
+00:00.760	ID:18	[INFO: Main      ] Link-layer address: 0012.0012.0012.0012
+00:00.760	ID:18	[INFO: Main      ] Tentative link-local IPv6 address: fe80::212:12:12:12
+00:00.760	ID:18	[INFO: coap-server] Node 18 addr: fe80::212:12:12:12
+00:00.760	ID:18	[INFO: coap-server] Node 18: data-server role
+00:00.768	ID:10	[INFO: Main      ] Starting Contiki-NG
+00:00.768	ID:10	[INFO: Main      ] - Routing: RPL Lite
+00:00.768	ID:10	[INFO: Main      ] - Net: sicslowpan
+00:00.768	ID:10	[INFO: Main      ] - MAC: CSMA
+00:00.768	ID:10	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.768	ID:10	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.768	ID:10	[INFO: Main      ] Node ID: 10
+00:00.768	ID:10	[INFO: Main      ] Link-layer address: 000a.000a.000a.000a
+00:00.768	ID:10	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20a:a:a:a
+00:00.768	ID:10	[INFO: coap-server] Node 10 addr: fe80::20a:a:a:a
+00:00.768	ID:10	[INFO: coap-server] Node 10: data-server role
+00:00.769	ID:70	[INFO: Main      ] Starting Contiki-NG
+00:00.769	ID:70	[INFO: Main      ] - Routing: RPL Lite
+00:00.769	ID:70	[INFO: Main      ] - Net: sicslowpan
+00:00.769	ID:70	[INFO: Main      ] - MAC: CSMA
+00:00.769	ID:70	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.769	ID:70	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.769	ID:70	[INFO: Main      ] Node ID: 70
+00:00.769	ID:70	[INFO: Main      ] Link-layer address: 0046.0046.0046.0046
+00:00.769	ID:70	[INFO: Main      ] Tentative link-local IPv6 address: fe80::246:46:46:46
+00:00.769	ID:70	[INFO: coap-server] Node 70 addr: fe80::246:46:46:46
+00:00.769	ID:70	[INFO: coap-server] Node 70: data-server role
+00:00.783	ID:36	[INFO: Main      ] Starting Contiki-NG
+00:00.783	ID:36	[INFO: Main      ] - Routing: RPL Lite
+00:00.783	ID:36	[INFO: Main      ] - Net: sicslowpan
+00:00.783	ID:36	[INFO: Main      ] - MAC: CSMA
+00:00.783	ID:36	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.783	ID:36	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.783	ID:36	[INFO: Main      ] Node ID: 36
+00:00.783	ID:36	[INFO: Main      ] Link-layer address: 0024.0024.0024.0024
+00:00.783	ID:36	[INFO: Main      ] Tentative link-local IPv6 address: fe80::224:24:24:24
+00:00.783	ID:36	[INFO: coap-server] Node 36 addr: fe80::224:24:24:24
+00:00.783	ID:36	[INFO: coap-server] Node 36: data-server role
+00:00.804	ID:28	[INFO: Main      ] Starting Contiki-NG
+00:00.804	ID:28	[INFO: Main      ] - Routing: RPL Lite
+00:00.804	ID:28	[INFO: Main      ] - Net: sicslowpan
+00:00.804	ID:28	[INFO: Main      ] - MAC: CSMA
+00:00.804	ID:28	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.804	ID:28	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.804	ID:28	[INFO: Main      ] Node ID: 28
+00:00.804	ID:28	[INFO: Main      ] Link-layer address: 001c.001c.001c.001c
+00:00.804	ID:28	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21c:1c:1c:1c
+00:00.804	ID:28	[INFO: coap-server] Node 28 addr: fe80::21c:1c:1c:1c
+00:00.804	ID:28	[INFO: coap-server] Node 28: data-server role
+00:00.826	ID:94	[INFO: Main      ] Starting Contiki-NG
+00:00.826	ID:94	[INFO: Main      ] - Routing: RPL Lite
+00:00.826	ID:94	[INFO: Main      ] - Net: sicslowpan
+00:00.826	ID:94	[INFO: Main      ] - MAC: CSMA
+00:00.826	ID:94	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.826	ID:94	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.826	ID:94	[INFO: Main      ] Node ID: 94
+00:00.826	ID:94	[INFO: Main      ] Link-layer address: 005e.005e.005e.005e
+00:00.826	ID:94	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25e:5e:5e:5e
+00:00.826	ID:94	[INFO: client-91-100] Node 94 addr: fe80::25e:5e:5e:5e
+00:00.832	ID:80	[INFO: Main      ] Starting Contiki-NG
+00:00.832	ID:80	[INFO: Main      ] - Routing: RPL Lite
+00:00.832	ID:80	[INFO: Main      ] - Net: sicslowpan
+00:00.832	ID:80	[INFO: Main      ] - MAC: CSMA
+00:00.832	ID:80	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.832	ID:80	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.832	ID:80	[INFO: Main      ] Node ID: 80
+00:00.832	ID:80	[INFO: Main      ] Link-layer address: 0050.0050.0050.0050
+00:00.832	ID:80	[INFO: Main      ] Tentative link-local IPv6 address: fe80::250:50:50:50
+00:00.832	ID:80	[INFO: coap-server] Node 80 addr: fe80::250:50:50:50
+00:00.832	ID:80	[INFO: coap-server] Node 80: data-server role
+00:00.836	ID:22	[INFO: Main      ] Starting Contiki-NG
+00:00.836	ID:22	[INFO: Main      ] - Routing: RPL Lite
+00:00.836	ID:22	[INFO: Main      ] - Net: sicslowpan
+00:00.836	ID:22	[INFO: Main      ] - MAC: CSMA
+00:00.836	ID:22	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.836	ID:22	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.836	ID:22	[INFO: Main      ] Node ID: 22
+00:00.836	ID:22	[INFO: Main      ] Link-layer address: 0016.0016.0016.0016
+00:00.836	ID:22	[INFO: Main      ] Tentative link-local IPv6 address: fe80::216:16:16:16
+00:00.836	ID:22	[INFO: coap-server] Node 22 addr: fe80::216:16:16:16
+00:00.836	ID:22	[INFO: coap-server] Node 22: data-server role
+00:00.836	ID:82	[INFO: Main      ] Starting Contiki-NG
+00:00.836	ID:82	[INFO: Main      ] - Routing: RPL Lite
+00:00.836	ID:82	[INFO: Main      ] - Net: sicslowpan
+00:00.836	ID:82	[INFO: Main      ] - MAC: CSMA
+00:00.836	ID:82	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.836	ID:82	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.836	ID:82	[INFO: Main      ] Node ID: 82
+00:00.836	ID:82	[INFO: Main      ] Link-layer address: 0052.0052.0052.0052
+00:00.836	ID:82	[INFO: Main      ] Tentative link-local IPv6 address: fe80::252:52:52:52
+00:00.836	ID:82	[INFO: client-91-100] Node 82 addr: fe80::252:52:52:52
+00:00.844	ID:100	[INFO: Main      ] Starting Contiki-NG
+00:00.844	ID:100	[INFO: Main      ] - Routing: RPL Lite
+00:00.844	ID:100	[INFO: Main      ] - Net: sicslowpan
+00:00.844	ID:100	[INFO: Main      ] - MAC: CSMA
+00:00.844	ID:100	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.844	ID:100	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.844	ID:100	[INFO: Main      ] Node ID: 100
+00:00.844	ID:100	[INFO: Main      ] Link-layer address: 0064.0064.0064.0064
+00:00.844	ID:100	[INFO: Main      ] Tentative link-local IPv6 address: fe80::264:64:64:64
+00:00.844	ID:100	[INFO: client-91-100] Node 100 addr: fe80::264:64:64:64
+00:00.851	ID:97	[INFO: Main      ] Starting Contiki-NG
+00:00.851	ID:97	[INFO: Main      ] - Routing: RPL Lite
+00:00.851	ID:97	[INFO: Main      ] - Net: sicslowpan
+00:00.851	ID:97	[INFO: Main      ] - MAC: CSMA
+00:00.851	ID:97	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.851	ID:97	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.851	ID:97	[INFO: Main      ] Node ID: 97
+00:00.851	ID:97	[INFO: Main      ] Link-layer address: 0061.0061.0061.0061
+00:00.851	ID:97	[INFO: Main      ] Tentative link-local IPv6 address: fe80::261:61:61:61
+00:00.851	ID:97	[INFO: client-91-100] Node 97 addr: fe80::261:61:61:61
+00:00.852	ID:93	[INFO: Main      ] Starting Contiki-NG
+00:00.852	ID:93	[INFO: Main      ] - Routing: RPL Lite
+00:00.852	ID:93	[INFO: Main      ] - Net: sicslowpan
+00:00.852	ID:93	[INFO: Main      ] - MAC: CSMA
+00:00.852	ID:93	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.852	ID:93	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.852	ID:93	[INFO: Main      ] Node ID: 93
+00:00.852	ID:93	[INFO: Main      ] Link-layer address: 005d.005d.005d.005d
+00:00.852	ID:93	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25d:5d:5d:5d
+00:00.852	ID:93	[INFO: client-91-100] Node 93 addr: fe80::25d:5d:5d:5d
+00:00.890	ID:88	[INFO: Main      ] Starting Contiki-NG
+00:00.890	ID:88	[INFO: Main      ] - Routing: RPL Lite
+00:00.890	ID:88	[INFO: Main      ] - Net: sicslowpan
+00:00.890	ID:88	[INFO: Main      ] - MAC: CSMA
+00:00.890	ID:88	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.890	ID:88	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.890	ID:88	[INFO: Main      ] Node ID: 88
+00:00.890	ID:88	[INFO: Main      ] Link-layer address: 0058.0058.0058.0058
+00:00.890	ID:88	[INFO: Main      ] Tentative link-local IPv6 address: fe80::258:58:58:58
+00:00.890	ID:88	[INFO: client-91-100] Node 88 addr: fe80::258:58:58:58
+00:00.899	ID:49	[INFO: Main      ] Starting Contiki-NG
+00:00.899	ID:49	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:49	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:49	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:49	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:49	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:49	[INFO: Main      ] Node ID: 49
+00:00.899	ID:49	[INFO: Main      ] Link-layer address: 0031.0031.0031.0031
+00:00.899	ID:49	[INFO: Main      ] Tentative link-local IPv6 address: fe80::231:31:31:31
+00:00.899	ID:49	[INFO: coap-server] Node 49 addr: fe80::231:31:31:31
+00:00.899	ID:49	[INFO: coap-server] Node 49: data-server role
+00:00.899	ID:81	[INFO: Main      ] Starting Contiki-NG
+00:00.899	ID:81	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:81	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:81	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:81	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:81	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:81	[INFO: Main      ] Node ID: 81
+00:00.899	ID:81	[INFO: Main      ] Link-layer address: 0051.0051.0051.0051
+00:00.899	ID:81	[INFO: Main      ] Tentative link-local IPv6 address: fe80::251:51:51:51
+00:00.899	ID:81	[INFO: client-91-100] Node 81 addr: fe80::251:51:51:51
+00:00.907	ID:98	[INFO: Main      ] Starting Contiki-NG
+00:00.907	ID:98	[INFO: Main      ] - Routing: RPL Lite
+00:00.907	ID:98	[INFO: Main      ] - Net: sicslowpan
+00:00.907	ID:98	[INFO: Main      ] - MAC: CSMA
+00:00.907	ID:98	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.907	ID:98	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.907	ID:98	[INFO: Main      ] Node ID: 98
+00:00.907	ID:98	[INFO: Main      ] Link-layer address: 0062.0062.0062.0062
+00:00.907	ID:98	[INFO: Main      ] Tentative link-local IPv6 address: fe80::262:62:62:62
+00:00.907	ID:98	[INFO: client-91-100] Node 98 addr: fe80::262:62:62:62
+00:00.921	ID:21	[INFO: Main      ] Starting Contiki-NG
+00:00.921	ID:21	[INFO: Main      ] - Routing: RPL Lite
+00:00.921	ID:21	[INFO: Main      ] - Net: sicslowpan
+00:00.921	ID:21	[INFO: Main      ] - MAC: CSMA
+00:00.921	ID:21	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.921	ID:21	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.921	ID:21	[INFO: Main      ] Node ID: 21
+00:00.921	ID:21	[INFO: Main      ] Link-layer address: 0015.0015.0015.0015
+00:00.921	ID:21	[INFO: Main      ] Tentative link-local IPv6 address: fe80::215:15:15:15
+00:00.921	ID:21	[INFO: coap-server] Node 21 addr: fe80::215:15:15:15
+00:00.921	ID:21	[INFO: coap-server] Node 21: data-server role
+00:00.923	ID:27	[INFO: Main      ] Starting Contiki-NG
+00:00.923	ID:27	[INFO: Main      ] - Routing: RPL Lite
+00:00.923	ID:27	[INFO: Main      ] - Net: sicslowpan
+00:00.923	ID:27	[INFO: Main      ] - MAC: CSMA
+00:00.923	ID:27	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.923	ID:27	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.923	ID:27	[INFO: Main      ] Node ID: 27
+00:00.923	ID:27	[INFO: Main      ] Link-layer address: 001b.001b.001b.001b
+00:00.923	ID:27	[INFO: Main      ] Tentative link-local IPv6 address: fe80::21b:1b:1b:1b
+00:00.923	ID:27	[INFO: coap-server] Node 27 addr: fe80::21b:1b:1b:1b
+00:00.923	ID:27	[INFO: coap-server] Node 27: data-server role
+00:00.923	ID:50	[INFO: Main      ] Starting Contiki-NG
+00:00.923	ID:50	[INFO: Main      ] - Routing: RPL Lite
+00:00.923	ID:50	[INFO: Main      ] - Net: sicslowpan
+00:00.923	ID:50	[INFO: Main      ] - MAC: CSMA
+00:00.923	ID:50	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.923	ID:50	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.923	ID:50	[INFO: Main      ] Node ID: 50
+00:00.923	ID:50	[INFO: Main      ] Link-layer address: 0032.0032.0032.0032
+00:00.923	ID:50	[INFO: Main      ] Tentative link-local IPv6 address: fe80::232:32:32:32
+00:00.923	ID:50	[INFO: coap-server] Node 50 addr: fe80::232:32:32:32
+00:00.923	ID:50	[INFO: coap-server] Node 50: data-server role
+00:00.926	ID:37	[INFO: Main      ] Starting Contiki-NG
+00:00.926	ID:37	[INFO: Main      ] - Routing: RPL Lite
+00:00.926	ID:37	[INFO: Main      ] - Net: sicslowpan
+00:00.926	ID:37	[INFO: Main      ] - MAC: CSMA
+00:00.926	ID:37	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.926	ID:37	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.926	ID:37	[INFO: Main      ] Node ID: 37
+00:00.926	ID:37	[INFO: Main      ] Link-layer address: 0025.0025.0025.0025
+00:00.926	ID:37	[INFO: Main      ] Tentative link-local IPv6 address: fe80::225:25:25:25
+00:00.926	ID:37	[INFO: coap-server] Node 37 addr: fe80::225:25:25:25
+00:00.926	ID:37	[INFO: coap-server] Node 37: data-server role
+00:00.947	ID:45	[INFO: Main      ] Starting Contiki-NG
+00:00.947	ID:45	[INFO: Main      ] - Routing: RPL Lite
+00:00.947	ID:45	[INFO: Main      ] - Net: sicslowpan
+00:00.947	ID:45	[INFO: Main      ] - MAC: CSMA
+00:00.947	ID:45	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.947	ID:45	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.947	ID:45	[INFO: Main      ] Node ID: 45
+00:00.947	ID:45	[INFO: Main      ] Link-layer address: 002d.002d.002d.002d
+00:00.947	ID:45	[INFO: Main      ] Tentative link-local IPv6 address: fe80::22d:2d:2d:2d
+00:00.947	ID:45	[INFO: coap-server] Node 45 addr: fe80::22d:2d:2d:2d
+00:00.947	ID:45	[INFO: coap-server] Node 45: data-server role
+00:00.951	ID:58	[INFO: Main      ] Starting Contiki-NG
+00:00.951	ID:58	[INFO: Main      ] - Routing: RPL Lite
+00:00.951	ID:58	[INFO: Main      ] - Net: sicslowpan
+00:00.951	ID:58	[INFO: Main      ] - MAC: CSMA
+00:00.951	ID:58	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.951	ID:58	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.951	ID:58	[INFO: Main      ] Node ID: 58
+00:00.951	ID:58	[INFO: Main      ] Link-layer address: 003a.003a.003a.003a
+00:00.951	ID:58	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23a:3a:3a:3a
+00:00.951	ID:58	[INFO: coap-server] Node 58 addr: fe80::23a:3a:3a:3a
+00:00.951	ID:58	[INFO: coap-server] Node 58: data-server role
+00:00.960	ID:99	[INFO: Main      ] Starting Contiki-NG
+00:00.960	ID:99	[INFO: Main      ] - Routing: RPL Lite
+00:00.960	ID:99	[INFO: Main      ] - Net: sicslowpan
+00:00.960	ID:99	[INFO: Main      ] - MAC: CSMA
+00:00.960	ID:99	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.960	ID:99	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.960	ID:99	[INFO: Main      ] Node ID: 99
+00:00.960	ID:99	[INFO: Main      ] Link-layer address: 0063.0063.0063.0063
+00:00.960	ID:99	[INFO: Main      ] Tentative link-local IPv6 address: fe80::263:63:63:63
+00:00.960	ID:99	[INFO: client-91-100] Node 99 addr: fe80::263:63:63:63
+00:00.978	ID:25	[INFO: Main      ] Starting Contiki-NG
+00:00.978	ID:25	[INFO: Main      ] - Routing: RPL Lite
+00:00.978	ID:25	[INFO: Main      ] - Net: sicslowpan
+00:00.978	ID:25	[INFO: Main      ] - MAC: CSMA
+00:00.978	ID:25	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.978	ID:25	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.978	ID:25	[INFO: Main      ] Node ID: 25
+00:00.978	ID:25	[INFO: Main      ] Link-layer address: 0019.0019.0019.0019
+00:00.978	ID:25	[INFO: Main      ] Tentative link-local IPv6 address: fe80::219:19:19:19
+00:00.978	ID:25	[INFO: coap-server] Node 25 addr: fe80::219:19:19:19
+00:00.978	ID:25	[INFO: coap-server] Node 25: data-server role
+00:00.984	ID:23	[INFO: Main      ] Starting Contiki-NG
+00:00.984	ID:23	[INFO: Main      ] - Routing: RPL Lite
+00:00.984	ID:23	[INFO: Main      ] - Net: sicslowpan
+00:00.984	ID:23	[INFO: Main      ] - MAC: CSMA
+00:00.984	ID:23	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.984	ID:23	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.984	ID:23	[INFO: Main      ] Node ID: 23
+00:00.984	ID:23	[INFO: Main      ] Link-layer address: 0017.0017.0017.0017
+00:00.984	ID:23	[INFO: Main      ] Tentative link-local IPv6 address: fe80::217:17:17:17
+00:00.984	ID:23	[INFO: coap-server] Node 23 addr: fe80::217:17:17:17
+00:00.984	ID:23	[INFO: coap-server] Node 23: data-server role
+00:00.987	ID:62	[INFO: Main      ] Starting Contiki-NG
+00:00.987	ID:62	[INFO: Main      ] - Routing: RPL Lite
+00:00.987	ID:62	[INFO: Main      ] - Net: sicslowpan
+00:00.987	ID:62	[INFO: Main      ] - MAC: CSMA
+00:00.987	ID:62	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.987	ID:62	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.987	ID:62	[INFO: Main      ] Node ID: 62
+00:00.987	ID:62	[INFO: Main      ] Link-layer address: 003e.003e.003e.003e
+00:00.987	ID:62	[INFO: Main      ] Tentative link-local IPv6 address: fe80::23e:3e:3e:3e
+00:00.987	ID:62	[INFO: coap-server] Node 62 addr: fe80::23e:3e:3e:3e
+00:00.987	ID:62	[INFO: coap-server] Node 62: data-server role
+00:00.997	ID:15	[INFO: Main      ] Starting Contiki-NG
+00:00.997	ID:15	[INFO: Main      ] - Routing: RPL Lite
+00:00.997	ID:15	[INFO: Main      ] - Net: sicslowpan
+00:00.997	ID:15	[INFO: Main      ] - MAC: CSMA
+00:00.997	ID:15	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.997	ID:15	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.997	ID:15	[INFO: Main      ] Node ID: 15
+00:00.997	ID:15	[INFO: Main      ] Link-layer address: 000f.000f.000f.000f
+00:00.997	ID:15	[INFO: Main      ] Tentative link-local IPv6 address: fe80::20f:f:f:f
+00:00.997	ID:15	[INFO: coap-server] Node 15 addr: fe80::20f:f:f:f
+00:00.997	ID:15	[INFO: coap-server] Node 15: data-server role
+00:00.999	ID:92	[INFO: Main      ] Starting Contiki-NG
+00:00.999	ID:92	[INFO: Main      ] - Routing: RPL Lite
+00:00.999	ID:92	[INFO: Main      ] - Net: sicslowpan
+00:00.999	ID:92	[INFO: Main      ] - MAC: CSMA
+00:00.999	ID:92	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.999	ID:92	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.999	ID:92	[INFO: Main      ] Node ID: 92
+00:00.999	ID:92	[INFO: Main      ] Link-layer address: 005c.005c.005c.005c
+00:00.999	ID:92	[INFO: Main      ] Tentative link-local IPv6 address: fe80::25c:5c:5c:5c
+00:00.999	ID:92	[INFO: client-91-100] Node 92 addr: fe80::25c:5c:5c:5c
+00:05.015	ID:84	
+00:05.051	ID:91	
+00:05.058	ID:83	
+00:05.297	ID:86	
+00:05.310	ID:96	
+00:05.387	ID:95	
+00:05.463	ID:85	
+00:05.691	ID:87	
+00:05.716	ID:90	
+00:05.729	ID:89	
+00:05.826	ID:94	
+00:05.836	ID:82	
+00:05.844	ID:100	
+00:05.851	ID:97	
+00:05.852	ID:93	
+00:05.890	ID:88	
+00:05.899	ID:81	
+00:05.907	ID:98	
+00:05.960	ID:99	
+00:05.999	ID:92	
+00:15.897	ID:2	[INFO: coap-server] [AS2] reg
+00:15.897	ID:2	
+00:15.993	ID:88	[88] sending reg ﾆﾒ AS-3
+00:15.993	ID:88	[88] reg: challenge payload received
+00:15.993	ID:88	[88] reg decoded: c_d=1 m_d=68 SEL=0
+00:15.993	ID:88	[88] R_d=0
+00:16.019	ID:2	[AS2] reg: client=88 c_d=1 SEL=0 m_d=68[INFO: coap-server] [AS2] reg1
+00:16.019	ID:2	
+00:16.054	ID:88	[88] sending reg1 ﾆﾒ AS-3
+00:16.054	ID:88	[88] reg1: Registered
+00:16.054	ID:88	 The CPU time and energy at the end of registration 0 for client 88 are 15.164112 and 0.936984
+00:16.079	ID:2	[AS2] reg1: client=88 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+00:16.079	ID:2	
+00:16.079	ID:2	attempt no. : 0
+00:16.079	ID:2	[AS2] auth: client 88 PASSED
+00:16.080	ID:2	[AS2] auth: token queued for GW (client=88)[INFO: coap-server] [AS2] forwarding token to GW (head=0 tail=1)
+00:16.141	ID:2	[INFO: coap-server] [AS2] reg
+00:16.141	ID:2	
+00:16.148	ID:88	[88] sending auth ﾆﾒ AS-3
+00:16.148	ID:88	[88] auth: Ack=2 ts2=16 R_d_prime=0
+00:16.148	ID:88	 The CPU time and energy at the end of authentication 1 for client 88 are 0.094272 and 0.005800
+00:16.148	ID:88	 The CPU time and energy at the end of session key sharing 1 for client 88 are 0.000000 and 0.000000
+00:16.148	ID:88	[88] keyupdate: alpha=0
+00:16.159	ID:1	
+00:16.159	ID:1	[GW] auth_token received
+00:16.210	ID:1	[GW] K_GW-D stored for client 88 (AS2 ts=16)
+00:16.210	ID:1	[GW] keyupdate: client=88 alpha=0
+00:16.229	ID:2	[AS2] reg: client=89 c_d=1 SEL=0 m_d=138
+00:16.236	ID:89	[89] sending reg ﾆﾒ AS-3
+00:16.236	ID:89	[89] reg: challenge payload received
+00:16.236	ID:89	[89] reg decoded: c_d=1 m_d=138 SEL=0
+00:16.236	ID:89	[89] R_d=0
+00:16.276	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg1
+00:16.276	ID:2	
+00:16.385	ID:89	[89] sending reg1 ﾆﾒ AS-3
+00:16.385	ID:89	[89] reg1: Registered
+00:16.385	ID:89	 The CPU time and energy at the end of registration 0 for client 89 are 15.656408 and 0.967403
+00:16.446	ID:2	[AS2] reg1: client=89 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+00:16.446	ID:2	
+00:16.446	ID:2	attempt no. : 0
+00:16.446	ID:2	[AS2] auth: client 89 PASSED
+00:16.447	ID:2	[AS2] auth: token queued for GW (client=89)[INFO: coap-server] [AS2] forwarding token to GW (head=1 tail=2)
+00:16.475	ID:2	[INFO: coap-server] [AS2] reg
+00:16.475	ID:2	
+00:16.524	ID:1	[GW] keyupdate: client=88 beta=3
+00:16.524	ID:1	[GW] auth_token received
+00:16.532	ID:89	[89] sending auth ﾆﾒ AS-3
+00:16.532	ID:89	[89] auth: Ack=2 ts2=16 R_d_prime=0
+00:16.532	ID:89	 The CPU time and energy at the end of authentication 1 for client 89 are 0.147504 and 0.009067
+00:16.532	ID:89	 The CPU time and energy at the end of session key sharing 1 for client 89 are 0.000000 and 0.000000
+00:16.532	ID:89	[89] keyupdate: alpha=0
+00:16.556	ID:2	[AS2] reg: client=84 c_d=1 SEL=1 m_d=147
+00:16.680	ID:84	[84] sending reg ﾆﾒ AS-3
+00:16.680	ID:84	[84] reg: challenge payload received
+00:16.680	ID:84	[84] reg decoded: c_d=1 m_d=147 SEL=1
+00:16.680	ID:84	[84] R_d=0
+00:16.708	ID:1	[GW] K_GW-D stored for client 89 (AS2 ts=16)
+00:16.708	ID:1	[GW] keyupdate: client=89 alpha=0
+00:16.968	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg
+00:16.968	ID:2	
+00:17.246	ID:2	[AS2] reg: client=81 c_d=0 SEL=0 m_d=74[INFO: coap-server] [AS2] reg
+00:17.246	ID:2	
+00:17.439	ID:81	[81] sending reg ﾆﾒ AS-3
+00:17.439	ID:81	[81] reg: challenge payload received
+00:17.439	ID:81	[81] reg decoded: c_d=0 m_d=74 SEL=0
+00:17.439	ID:81	[81] R_d=0
+00:17.497	ID:2	[AS2] reg: client=90 c_d=0 SEL=1 m_d=254[INFO: coap-server] [AS2] reg1
+00:17.497	ID:2	
+00:17.514	ID:90	[90] sending reg ﾆﾒ AS-3
+00:17.514	ID:90	[90] reg: challenge payload received
+00:17.514	ID:90	[90] reg decoded: c_d=0 m_d=254 SEL=1
+00:17.514	ID:90	[90] R_d=1
+00:17.533	ID:81	[81] sending reg1 ﾆﾒ AS-3
+00:17.533	ID:81	[81] reg1: Registered
+00:17.533	ID:81	 The CPU time and energy at the end of registration 0 for client 81 are 16.634112 and 1.027767
+00:17.640	ID:2	[AS2] reg1: client=81 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+00:17.640	ID:2	
+00:17.640	ID:2	attempt no. : 0
+00:17.640	ID:2	[AS2] auth: client 81 PASSED
+00:17.641	ID:2	[AS2] auth: token queued for GW (client=81)[INFO: coap-server] [AS2] forwarding token to GW (head=2 tail=3)
+00:17.679	ID:2	[INFO: coap-server] [AS2] reg1
+00:17.679	ID:2	
+00:17.730	ID:1	[GW] keyupdate: client=89 beta=3
+00:17.730	ID:1	[GW] auth_token received
+00:17.737	ID:81	[81] sending auth ﾆﾒ AS-3
+00:17.737	ID:81	[81] auth: Ack=2 ts2=17 R_d_prime=0
+00:17.737	ID:81	 The CPU time and energy at the end of authentication 1 for client 81 are 0.204800 and 0.012637
+00:17.737	ID:81	 The CPU time and energy at the end of session key sharing 1 for client 81 are 0.000000 and 0.000000
+00:17.737	ID:81	[81] keyupdate: alpha=0
+00:17.743	ID:2	[AS2] reg1: client=90 R_as_d=1 R_d=1 phi=0 SEL=1
+00:17.759	ID:1	[GW] K_GW-D stored for client 81 (AS2 ts=17)
+00:17.759	ID:1	[GW] keyupdate: client=81 alpha=0
+00:17.816	ID:81	[81] sending keyupdate ﾆﾒ GW
+00:17.816	ID:81	[81] keyupdate: beta=3 new_K[0]=6
+00:17.920	ID:81	[81] sending data ﾆﾒ GW
+00:17.920	ID:81	[81] data: no ACK
+00:17.936	ID:90	[90] sending reg1 ﾆﾒ AS-3
+00:17.936	ID:90	[90] reg1: Registered
+00:17.936	ID:90	 The CPU time and energy at the end of registration 0 for client 90 are 17.220368 and 1.063989
+00:18.054	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] auth
+00:18.054	ID:2	
+00:18.054	ID:2	attempt no. : 0
+00:18.054	ID:2	[AS2] auth: client 90 PASSED
+00:18.055	ID:2	[AS2] auth: token queued for GW (client=90)[INFO: coap-server] [AS2] forwarding token to GW (head=3 tail=4)
+00:18.136	ID:1	[GW] keyupdate: client=81 beta=3
+00:18.136	ID:1	[GW] auth_token received
+00:18.410	ID:90	[90] sending auth ﾆﾒ AS-3
+00:18.410	ID:90	[90] auth: Ack=2 ts2=17 R_d_prime=1
+00:18.410	ID:90	 The CPU time and energy at the end of authentication 1 for client 90 are 0.473800 and 0.029255
+00:18.410	ID:90	 The CPU time and energy at the end of session key sharing 1 for client 90 are 0.000000 and 0.000000
+00:18.410	ID:90	[90] keyupdate: alpha=0
+00:18.463	ID:1	[GW] K_GW-D stored for client 90 (AS2 ts=17)
+00:18.463	ID:1	[GW] keyupdate: client=90 alpha=0
+00:18.518	ID:90	[90] sending keyupdate ﾆﾒ GW
+00:18.518	ID:90	[90] keyupdate: beta=3 new_K[0]=6
+00:18.645	ID:90	[90] sending data ﾆﾒ GW
+00:18.645	ID:90	[90] data: no ACK
+00:18.895	ID:2	[INFO: coap-server] [AS2] reg
+00:18.895	ID:2	
+00:18.946	ID:85	[85] sending reg ﾆﾒ AS-3
+00:18.946	ID:85	[85] reg: challenge payload received
+00:18.946	ID:85	[85] reg decoded: c_d=1 m_d=126 SEL=1
+00:18.946	ID:85	[85] R_d=1
+00:18.990	ID:2	[AS2] reg: client=85 c_d=1 SEL=1 m_d=126[INFO: coap-server] [AS2] reg1
+00:18.990	ID:2	
+00:19.060	ID:85	[85] sending reg1 ﾆﾒ AS-3
+00:19.060	ID:85	[85] reg1: Registered
+00:19.060	ID:85	 The CPU time and energy at the end of registration 0 for client 85 are 18.597112 and 1.149059
+00:19.116	ID:2	[AS2] reg1: client=85 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS2] auth
+00:19.116	ID:2	
+00:19.116	ID:2	attempt no. : 0
+00:19.116	ID:2	[AS2] auth: client 85 PASSED
+00:19.155	ID:85	[85] sending auth ﾆﾒ AS-3
+00:19.155	ID:85	[85] auth: Ack=2 ts2=19 R_d_prime=1
+00:19.155	ID:85	 The CPU time and energy at the end of authentication 1 for client 85 are 0.095800 and 0.005895
+00:19.155	ID:85	 The CPU time and energy at the end of session key sharing 1 for client 85 are 0.000000 and 0.000000
+00:19.155	ID:85	[85] keyupdate: alpha=0
+00:19.184	ID:1	[GW] keyupdate: client=90 beta=3
+00:19.190	ID:85	[85] sending keyupdate ﾆﾒ GW
+00:19.190	ID:85	[85] keyupdate: no/bad response
+00:19.374	ID:85	[85] sending data ﾆﾒ GW
+00:19.374	ID:85	[85] data: no ACK
+00:20.127	ID:1	[GW] keyupdate: client 85 not authenticated
+00:20.127	ID:1	[GW] keyupdate: client=88 alpha=129
+00:20.172	ID:88	[88] sending keyupdate ﾆﾒ GW
+00:20.172	ID:88	[88] keyupdate: beta=78 new_K[0]=6
+00:20.224	ID:88	[88] sending data ﾆﾒ GW
+00:20.224	ID:88	[88] data: no ACK
+00:20.623	ID:2	[AS2] auth: token queued for GW (client=85)[INFO: coap-server] [AS2] reg1
+00:20.623	ID:2	
+00:20.693	ID:84	[84] sending reg1 ﾆﾒ AS-3
+00:20.693	ID:84	[84] reg1: Registered
+00:20.693	ID:84	 The CPU time and energy at the end of registration 0 for client 84 are 20.678008 and 1.277653
+00:20.843	ID:2	[AS2] reg1: client=84 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS2] auth
+00:20.843	ID:2	
+00:20.843	ID:2	attempt no. : 0
+00:20.843	ID:2	[AS2] auth: client 84 PASSED
+00:20.888	ID:1	[GW] keyupdate: client=88 beta=3
+00:20.888	ID:1	[GW] keyupdate: client=89 alpha=239
+00:20.934	ID:84	[84] sending auth ﾆﾒ AS-3
+00:20.934	ID:84	[84] auth: Ack=2 ts2=20 R_d_prime=0
+00:20.934	ID:84	 The CPU time and energy at the end of authentication 1 for client 84 are 0.241904 and 0.014920
+00:20.934	ID:84	 The CPU time and energy at the end of session key sharing 1 for client 84 are 0.000000 and 0.000000
+00:20.934	ID:84	[84] keyupdate: alpha=0
+00:20.987	ID:1	[GW] keyupdate: client=89 beta=3
+00:21.050	ID:89	[89] sending keyupdate ﾆﾒ GW
+00:21.050	ID:89	[89] keyupdate: beta=5 new_K[0]=0
+00:21.097	ID:89	[89] sending data ﾆﾒ GW
+00:21.097	ID:89	[89] data: no ACK
+00:21.996	ID:1	[GW] keyupdate: client 84 not authenticated
+00:21.996	ID:1	[GW] auth_token received
+00:22.019	ID:2	[AS2] auth: token queued for GW (client=84)
+00:22.019	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] forwarding token to GW (head=4 tail=6)
+00:22.027	ID:1	[GW] K_GW-D stored for client 90 (AS2 ts=17)
+00:22.027	ID:1	[GW] auth_token received
+00:22.071	ID:2	
+00:22.071	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] forwarding token to GW (head=5 tail=6)
+00:22.296	ID:1	[GW] K_GW-D stored for client 85 (AS2 ts=19)
+00:22.296	ID:1	[GW] auth_token received
+00:22.310	ID:2	
+00:24.142	ID:1	[GW] K_GW-D stored for client 84 (AS2 ts=20)
+00:24.142	ID:1	[GW] keyupdate: client=84 alpha=0
+00:24.153	ID:84	[84] sending keyupdate ﾆﾒ GW
+00:24.153	ID:84	[84] keyupdate: beta=3 new_K[0]=6
+00:24.338	ID:84	[84] sending data ﾆﾒ GW
+00:24.338	ID:84	[84] data: no ACK
+00:26.775	ID:3	[INFO: coap-server] [AS3] reg
+00:26.775	ID:3	
+00:26.834	ID:96	[96] sending reg ﾆﾒ AS-3
+00:26.834	ID:96	[96] reg: challenge payload received
+00:26.834	ID:96	[96] reg decoded: c_d=1 m_d=120 SEL=1
+00:26.834	ID:96	[96] R_d=0
+00:26.946	ID:3	[AS3] reg: client=96 c_d=1 SEL=1 m_d=120[INFO: coap-server] [AS3] reg1
+00:26.946	ID:3	
+00:27.011	ID:96	[96] sending reg1 ﾆﾒ AS-3
+00:27.011	ID:96	[96] reg1: Registered
+00:27.011	ID:96	 The CPU time and energy at the end of registration 0 for client 96 are 26.701368 and 1.649873
+00:27.130	ID:3	[AS3] reg1: client=96 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS3] auth
+00:27.130	ID:3	
+00:27.130	ID:3	attempt no. : 0
+00:27.130	ID:3	[AS3] auth: client 96 PASSED
+00:27.131	ID:3	[AS3] auth: token queued for GW (client=96)[INFO: coap-server] [AS3] forwarding token to GW (head=0 tail=1)
+00:27.173	ID:1	[GW] keyupdate: client=84 beta=3
+00:27.173	ID:1	[GW] auth_token received
+00:27.190	ID:96	[96] sending auth ﾆﾒ AS-3
+00:27.190	ID:96	[96] auth: Ack=3 ts2=26 R_d_prime=0
+00:27.190	ID:96	 The CPU time and energy at the end of authentication 1 for client 96 are 0.178968 and 0.010992
+00:27.190	ID:96	 The CPU time and energy at the end of session key sharing 1 for client 96 are 0.000000 and 0.000000
+00:27.190	ID:96	[96] keyupdate: alpha=0
+00:27.246	ID:1	[GW] K_GW-D stored for client 96 (AS3 ts=26)
+00:27.246	ID:1	[GW] keyupdate: client=96 alpha=0
+00:27.263	ID:96	[96] sending keyupdate ﾆﾒ GW
+00:27.263	ID:96	[96] keyupdate: beta=3 new_K[0]=6
+00:27.336	ID:3	
+00:27.427	ID:96	[96] sending data ﾆﾒ GW
+00:27.427	ID:96	[96] data: no ACK
+00:30.251	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg
+00:30.251	ID:2	
+00:30.302	ID:82	[82] sending reg ﾆﾒ AS-3
+00:30.302	ID:82	[82] reg: challenge payload received
+00:30.302	ID:82	[82] reg decoded: c_d=1 m_d=142 SEL=0
+00:30.302	ID:82	[82] R_d=1
+00:30.358	ID:2	[AS2] reg: client=82 c_d=1 SEL=0 m_d=142[INFO: coap-server] [AS2] reg1
+00:30.358	ID:2	
+00:30.418	ID:82	[82] sending reg1 ﾆﾒ AS-3
+00:30.418	ID:82	[82] reg1: Registered
+00:30.418	ID:82	 The CPU time and energy at the end of registration 0 for client 82 are 29.582112 and 1.827869
+00:30.534	ID:2	[AS2] reg1: client=82 R_as_d=0 R_d=1 phi=1 SEL=0[INFO: coap-server] [AS2] auth
+00:30.534	ID:2	
+00:30.534	ID:2	attempt no. : 0
+00:30.534	ID:2	[AS2] auth: client 82 PASSED
+00:30.535	ID:2	[AS2] auth: token queued for GW (client=82)[INFO: coap-server] [AS2] forwarding token to GW (head=6 tail=7)
+00:30.587	ID:82	[82] sending auth ﾆﾒ AS-3
+00:30.587	ID:82	[82] auth: Ack=2 ts2=30 R_d_prime=1
+00:30.587	ID:82	 The CPU time and energy at the end of authentication 1 for client 82 are 0.169800 and 0.010446
+00:30.587	ID:82	 The CPU time and energy at the end of session key sharing 1 for client 82 are 0.000000 and 0.000000
+00:30.587	ID:82	[82] keyupdate: alpha=0
+00:30.596	ID:1	[GW] keyupdate: client=96 beta=3
+00:30.596	ID:1	[GW] auth_token received
+00:30.600	ID:1	[GW] K_GW-D stored for client 82 (AS2 ts=30)
+00:30.600	ID:1	[GW] keyupdate: client=82 alpha=0
+00:30.622	ID:2	
+00:30.635	ID:82	[82] sending keyupdate ﾆﾒ GW
+00:30.635	ID:82	[82] keyupdate: beta=3 new_K[0]=6
+00:30.768	ID:82	[82] sending data ﾆﾒ GW
+00:30.768	ID:82	[82] data: no ACK
+00:31.785	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg
+00:31.785	ID:3	
+00:31.821	ID:3	[AS3] reg: client=97 c_d=0 SEL=1 m_d=183[INFO: coap-server] [AS3] reg
+00:31.821	ID:3	
+00:31.870	ID:97	[97] sending reg ﾆﾒ AS-3
+00:31.870	ID:97	[97] reg: challenge payload received
+00:31.870	ID:97	[97] reg decoded: c_d=0 m_d=183 SEL=1
+00:31.870	ID:97	[97] R_d=1
+00:31.878	ID:98	[98] sending reg ﾆﾒ AS-3
+00:31.878	ID:98	[98] reg: challenge payload received
+00:31.878	ID:98	[98] reg decoded: c_d=0 m_d=164 SEL=0
+00:31.878	ID:98	[98] R_d=0
+00:31.953	ID:3	[AS3] reg: client=98 c_d=0 SEL=0 m_d=164[INFO: coap-server] [AS3] reg1
+00:31.953	ID:3	
+00:31.964	ID:3	[AS3] reg1: client=97 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS3] reg1
+00:31.964	ID:3	
+00:32.045	ID:98	[98] sending reg1 ﾆﾒ AS-3
+00:32.045	ID:98	[98] reg1: Registered
+00:32.045	ID:98	 The CPU time and energy at the end of registration 0 for client 98 are 31.138112 and 1.924037
+00:32.057	ID:97	[97] sending reg1 ﾆﾒ AS-3
+00:32.057	ID:97	[97] reg1: Registered
+00:32.057	ID:97	 The CPU time and energy at the end of registration 0 for client 97 are 31.206112 and 1.928140
+00:32.074	ID:3	[AS3] reg1: client=98 R_as_d=1 R_d=0 phi=1 SEL=0[INFO: coap-server] [AS3] auth
+00:32.074	ID:3	
+00:32.074	ID:3	attempt no. : 0
+00:32.074	ID:3	[AS3] auth: client 97 PASSED
+00:32.075	ID:3	[AS3] auth: token queued for GW (client=97)[INFO: coap-server] [AS3] forwarding token to GW (head=1 tail=2)
+00:32.122	ID:1	[GW] keyupdate: client=82 beta=3
+00:32.122	ID:1	[GW] auth_token received
+00:32.136	ID:97	[97] sending auth ﾆﾒ AS-3
+00:32.136	ID:97	[97] auth: Ack=3 ts2=31 R_d_prime=1
+00:32.136	ID:97	 The CPU time and energy at the end of authentication 1 for client 97 are 0.079800 and 0.004906
+00:32.136	ID:97	 The CPU time and energy at the end of session key sharing 1 for client 97 are 0.000000 and 0.000000
+00:32.136	ID:97	[97] keyupdate: alpha=0
+00:32.144	ID:1	[GW] K_GW-D stored for client 97 (AS3 ts=31)
+00:32.144	ID:1	[GW] keyupdate: client=97 alpha=0
+00:32.177	ID:97	[97] sending keyupdate ﾆﾒ GW
+00:32.177	ID:97	[97] keyupdate: beta=3 new_K[0]=6
+00:32.203	ID:3	[INFO: coap-server] [AS3] auth
+00:32.203	ID:3	
+00:32.203	ID:3	attempt no. : 0
+00:32.203	ID:3	[AS3] auth: client 98 PASSED
+00:32.277	ID:3	[AS3] auth: token queued for GW (client=98)
+00:32.277	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] forwarding token to GW (head=2 tail=3)
+00:32.313	ID:97	[97] sending data ﾆﾒ GW
+00:32.313	ID:97	[97] data: no ACK
+00:32.448	ID:1	[GW] keyupdate: client=97 beta=3
+00:32.448	ID:1	[GW] auth_token received
+00:32.472	ID:3	
+00:32.481	ID:98	[98] sending auth ﾆﾒ AS-3
+00:32.481	ID:98	[98] auth: Ack=3 ts2=31 R_d_prime=0
+00:32.481	ID:98	 The CPU time and energy at the end of authentication 1 for client 98 are 0.436800 and 0.026947
+00:32.481	ID:98	 The CPU time and energy at the end of session key sharing 1 for client 98 are 0.000000 and 0.000000
+00:32.481	ID:98	[98] keyupdate: alpha=0
+00:32.502	ID:1	[GW] K_GW-D stored for client 98 (AS3 ts=31)
+00:32.502	ID:1	[GW] keyupdate: client=98 alpha=0
+00:32.536	ID:98	[98] sending keyupdate ﾆﾒ GW
+00:32.536	ID:98	[98] keyupdate: beta=3 new_K[0]=6
+00:32.577	ID:98	[98] sending data ﾆﾒ GW
+00:32.577	ID:98	[98] data: no ACK
+00:34.057	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg
+00:34.057	ID:3	
+00:34.142	ID:95	[95] sending reg ﾆﾒ AS-3
+00:34.142	ID:95	[95] reg: challenge payload received
+00:34.142	ID:95	[95] reg decoded: c_d=1 m_d=155 SEL=1
+00:34.142	ID:95	[95] R_d=1
+00:34.194	ID:3	[AS3] reg: client=95 c_d=1 SEL=1 m_d=155[INFO: coap-server] [AS3] reg1
+00:34.194	ID:3	
+00:34.285	ID:95	[95] sending reg1 ﾆﾒ AS-3
+00:34.285	ID:95	[95] reg1: Registered
+00:34.285	ID:95	 The CPU time and energy at the end of registration 0 for client 95 are 33.898368 and 2.094600
+00:34.328	ID:3	[AS3] reg1: client=95 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS3] auth
+00:34.328	ID:3	
+00:34.328	ID:3	attempt no. : 0
+00:34.328	ID:3	[AS3] auth: client 95 PASSED
+00:34.329	ID:3	[AS3] auth: token queued for GW (client=95)[INFO: coap-server] [AS3] forwarding token to GW (head=3 tail=4)
+00:34.396	ID:1	[GW] keyupdate: client=98 beta=3
+00:34.396	ID:1	[GW] auth_token received
+00:34.404	ID:3	[INFO: coap-server] [AS3] reg
+00:34.404	ID:3	
+00:34.409	ID:3	[AS3] reg: client=100 c_d=0 SEL=0 m_d=22
+00:34.502	ID:95	[95] sending auth ﾆﾒ AS-3
+00:34.502	ID:95	[95] auth: Ack=3 ts2=33 R_d_prime=1
+00:34.502	ID:95	 The CPU time and energy at the end of authentication 1 for client 95 are 0.216800 and 0.013372
+00:34.502	ID:95	 The CPU time and energy at the end of session key sharing 1 for client 95 are 0.000000 and 0.000000
+00:34.502	ID:95	[95] keyupdate: alpha=0
+00:34.544	ID:1	[GW] K_GW-D stored for client 95 (AS3 ts=33)
+00:34.544	ID:1	[GW] keyupdate: client=95 alpha=0
+00:34.598	ID:95	[95] sending keyupdate ﾆﾒ GW
+00:34.598	ID:95	[95] keyupdate: beta=3 new_K[0]=6
+00:34.676	ID:95	[95] sending data ﾆﾒ GW
+00:34.676	ID:95	[95] data: no ACK
+00:34.879	ID:100	[100] sending reg ﾆﾒ AS-3
+00:34.879	ID:100	[100] reg: challenge payload received
+00:34.879	ID:100	[100] reg decoded: c_d=0 m_d=22 SEL=0
+00:34.879	ID:100	[100] R_d=1
+00:35.026	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg1
+00:35.026	ID:3	
+00:35.149	ID:100	[100] sending reg1 ﾆﾒ AS-3
+00:35.149	ID:100	[100] reg1: Registered
+00:35.149	ID:100	 The CPU time and energy at the end of registration 0 for client 100 are 34.305368 and 2.119870
+00:35.222	ID:3	[AS3] reg1: client=100 R_as_d=1 R_d=1 phi=0 SEL=0[INFO: coap-server] [AS3] auth
+00:35.222	ID:3	
+00:35.222	ID:3	attempt no. : 0
+00:35.222	ID:3	[AS3] auth: client 100 PASSED
+00:35.223	ID:3	[AS3] auth: token queued for GW (client=100)[INFO: coap-server] [AS3] forwarding token to GW (head=4 tail=5)
+00:35.272	ID:1	[GW] keyupdate: client=95 beta=3
+00:35.272	ID:1	[GW] auth_token received
+00:35.290	ID:3	
+00:35.365	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg
+00:35.365	ID:3	
+00:35.405	ID:100	[100] sending auth ﾆﾒ AS-3
+00:35.405	ID:100	[100] auth: Ack=3 ts2=34 R_d_prime=1
+00:35.405	ID:100	 The CPU time and energy at the end of authentication 1 for client 100 are 0.255800 and 0.015783
+00:35.405	ID:100	 The CPU time and energy at the end of session key sharing 1 for client 100 are 0.000000 and 0.000000
+00:35.405	ID:100	[100] keyupdate: alpha=0
+00:35.461	ID:1	[GW] K_GW-D stored for client 100 (AS3 ts=34)
+00:35.461	ID:1	[GW] keyupdate: client=100 alpha=0
+00:35.525	ID:92	[92] sending reg ﾆﾒ AS-3
+00:35.525	ID:92	[92] reg: challenge payload received
+00:35.525	ID:92	[92] reg decoded: c_d=1 m_d=54 SEL=1
+00:35.525	ID:92	[92] R_d=0
+00:35.596	ID:100	[100] sending keyupdate ﾆﾒ GW
+00:35.596	ID:100	[100] keyupdate: beta=3 new_K[0]=6
+00:35.642	ID:100	[100] sending data ﾆﾒ GW
+00:35.642	ID:100	[100] data: no ACK
+00:35.707	ID:3	[AS3] reg: client=92 c_d=1 SEL=1 m_d=54[INFO: coap-server] [AS3] reg
+00:35.707	ID:3	
+00:35.819	ID:3	[AS3] reg: client=99 c_d=0 SEL=1 m_d=183[INFO: coap-server] [AS3] reg1
+00:35.819	ID:3	
+00:35.823	ID:99	[99] sending reg ﾆﾒ AS-3
+00:35.823	ID:99	[99] reg: challenge payload received
+00:35.823	ID:99	[99] reg decoded: c_d=0 m_d=183 SEL=1
+00:35.823	ID:99	[99] R_d=1
+00:35.903	ID:3	[AS3] reg1: client=92 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS3] reg1
+00:35.903	ID:3	
+00:35.936	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg
+00:35.936	ID:2	
+00:35.939	ID:92	[92] sending reg1 ﾆﾒ AS-3
+00:35.939	ID:92	[92] reg1: Registered
+00:35.939	ID:92	 The CPU time and energy at the end of registration 0 for client 92 are 34.940960 and 2.159115
+00:35.988	ID:99	[99] sending reg1 ﾆﾒ AS-3
+00:35.988	ID:99	[99] reg1: Registered
+00:35.988	ID:99	 The CPU time and energy at the end of registration 0 for client 99 are 35.028368 and 2.164556
+00:36.036	ID:87	[87] sending reg ﾆﾒ AS-3
+00:36.036	ID:87	[87] reg: challenge payload received
+00:36.036	ID:87	[87] reg decoded: c_d=0 m_d=75 SEL=0
+00:36.036	ID:87	[87] R_d=0
+00:36.130	ID:3	[AS3] reg1: client=99 R_as_d=1 R_d=1 phi=0 SEL=1[INFO: coap-server] [AS3] auth
+00:36.130	ID:3	
+00:36.130	ID:3	attempt no. : 0
+00:36.130	ID:3	[AS3] auth: client 92 PASSED
+00:36.131	ID:3	[AS3] auth: token queued for GW (client=92)[INFO: coap-server] [AS3] forwarding token to GW (head=5 tail=6)
+00:36.160	ID:1	[GW] keyupdate: client=100 beta=3
+00:36.160	ID:1	[GW] auth_token received
+00:36.174	ID:2	[AS2] reg: client=87 c_d=0 SEL=0 m_d=75[INFO: coap-server] [AS2] reg1
+00:36.174	ID:2	
+00:36.237	ID:3	[INFO: coap-server] [AS3] auth
+00:36.237	ID:3	
+00:36.237	ID:3	attempt no. : 0
+00:36.237	ID:3	[AS3] auth: client 99 PASSED
+00:36.264	ID:3	[AS3] auth: token queued for GW (client=99)
+00:36.264	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] forwarding token to GW (head=6 tail=7)
+00:36.282	ID:1	[GW] K_GW-D stored for client 92 (AS3 ts=35)
+00:36.282	ID:1	[GW] auth_token received
+00:36.292	ID:87	[87] sending reg1 ﾆﾒ AS-3
+00:36.292	ID:87	[87] reg1: Registered
+00:36.292	ID:87	 The CPU time and energy at the end of registration 0 for client 87 are 35.601368 and 2.199944
+00:36.304	ID:99	[99] sending auth ﾆﾒ AS-3
+00:36.304	ID:99	[99] auth: Ack=3 ts2=35 R_d_prime=1
+00:36.304	ID:99	 The CPU time and energy at the end of authentication 1 for client 99 are 0.315800 and 0.019494
+00:36.304	ID:99	 The CPU time and energy at the end of session key sharing 1 for client 99 are 0.000000 and 0.000000
+00:36.304	ID:99	[99] keyupdate: alpha=0
+00:36.329	ID:1	[GW] K_GW-D stored for client 99 (AS3 ts=35)
+00:36.329	ID:1	[GW] keyupdate: client=99 alpha=0
+00:36.365	ID:3	
+00:36.419	ID:99	[99] sending keyupdate ﾆﾒ GW
+00:36.419	ID:99	[99] keyupdate: beta=3 new_K[0]=6
+00:36.477	ID:2	[AS2] reg1: client=87 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+00:36.477	ID:2	
+00:36.477	ID:2	attempt no. : 0
+00:36.477	ID:2	[AS2] auth: client 87 PASSED
+00:36.477	ID:2	[AS2] auth: token queued for GW (client=87)[INFO: coap-server] [AS2] forwarding token to GW (head=7 tail=8)
+00:36.561	ID:87	[87] sending auth ﾆﾒ AS-3
+00:36.561	ID:87	[87] auth: Ack=2 ts2=36 R_d_prime=0
+00:36.561	ID:87	 The CPU time and energy at the end of authentication 1 for client 87 are 0.268800 and 0.016586
+00:36.561	ID:87	 The CPU time and energy at the end of session key sharing 1 for client 87 are 0.000000 and 0.000000
+00:36.561	ID:87	[87] keyupdate: alpha=0
+00:36.614	ID:1	[GW] keyupdate: client=99 beta=3
+00:36.614	ID:1	[GW] auth_token received
+00:36.672	ID:1	[GW] K_GW-D stored for client 87 (AS2 ts=36)
+00:36.672	ID:1	[GW] keyupdate: client=87 alpha=0
+00:36.699	ID:2	
+00:36.738	ID:87	[87] sending keyupdate ﾆﾒ GW
+00:36.738	ID:87	[87] keyupdate: beta=3 new_K[0]=6
+00:36.832	ID:87	[87] sending data ﾆﾒ GW
+00:36.832	ID:87	[87] data: no ACK
+00:39.567	ID:99	[99] sending data ﾆﾒ GW
+00:39.567	ID:99	[99] data: no ACK
+00:39.764	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] auth
+00:39.764	ID:3	
+00:39.764	ID:3	attempt no. : 0
+00:39.764	ID:3	[AS3] auth: recovery attempt 1 (forced flip) R_as_d=0
+00:39.764	ID:3	attempt no. : 1
+00:39.764	ID:3	attempt no. : 2
+00:39.764	ID:3	attempt no. : 3
+00:39.798	ID:92	[92] sending auth ﾆﾒ AS-3
+00:39.798	ID:92	[92] auth: bad/no response (expected 35 bytes)
+00:39.798	ID:92	 The CPU time and energy at the end of authentication 1 for client 92 are 3.858344 and 0.238371
+00:55.623	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg
+00:55.623	ID:2	
+00:55.738	ID:86	[86] sending reg ﾆﾒ AS-3
+00:55.738	ID:86	[86] reg: challenge payload received
+00:55.738	ID:86	[86] reg decoded: c_d=0 m_d=224 SEL=1
+00:55.738	ID:86	[86] R_d=0
+00:55.858	ID:2	[AS2] reg: client=86 c_d=0 SEL=1 m_d=224[INFO: coap-server] [AS2] reg1
+00:55.858	ID:2	
+00:55.968	ID:86	[86] sending reg1 ﾆﾒ AS-3
+00:55.968	ID:86	[86] reg1: Registered
+00:55.968	ID:86	 The CPU time and energy at the end of registration 0 for client 86 are 55.671624 and 3.440162
+00:56.061	ID:3	[AS3] auth: client 92 FAILED (recovery exhausted)[INFO: coap-server] [AS3] reg
+00:56.061	ID:3	
+00:56.205	ID:91	[91] sending reg ﾆﾒ AS-3
+00:56.205	ID:91	[91] reg: challenge payload received
+00:56.205	ID:91	[91] reg decoded: c_d=1 m_d=138 SEL=0
+00:56.205	ID:91	[91] R_d=0
+00:56.298	ID:3	[AS3] reg: client=91 c_d=1 SEL=0 m_d=138[INFO: coap-server] [AS3] reg1
+00:56.298	ID:3	
+00:56.360	ID:91	[91] sending reg1 ﾆﾒ AS-3
+00:56.360	ID:91	[91] reg1: Registered
+00:56.360	ID:91	 The CPU time and energy at the end of registration 0 for client 91 are 56.309368 and 3.479607
+00:56.365	ID:2	[AS2] reg1: client=86 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS2] auth
+00:56.365	ID:2	
+00:56.365	ID:2	attempt no. : 0
+00:56.365	ID:2	[AS2] auth: client 86 PASSED
+00:56.366	ID:2	[AS2] auth: token queued for GW (client=86)[INFO: coap-server] [AS2] forwarding token to GW (head=8 tail=9)
+00:56.420	ID:3	[AS3] reg1: client=91 R_as_d=1 R_d=0 phi=1 SEL=0[INFO: coap-server] [AS3] auth
+00:56.420	ID:3	
+00:56.420	ID:3	attempt no. : 0
+00:56.420	ID:3	[AS3] auth: client 91 PASSED
+00:56.421	ID:3	[AS3] auth: token queued for GW (client=91)[INFO: coap-server] [AS3] forwarding token to GW (head=7 tail=8)
+00:56.465	ID:1	[GW] keyupdate: client=87 beta=3
+00:56.465	ID:1	[GW] auth_token received
+00:56.502	ID:2	
+00:56.554	ID:86	[86] sending auth ﾆﾒ AS-3
+00:56.554	ID:86	[86] auth: Ack=2 ts2=56 R_d_prime=0
+00:56.554	ID:86	 The CPU time and energy at the end of authentication 1 for client 86 are 0.585800 and 0.036177
+00:56.554	ID:86	 The CPU time and energy at the end of session key sharing 1 for client 86 are 0.000000 and 0.000000
+00:56.554	ID:86	[86] keyupdate: alpha=0
+00:56.559	ID:1	[GW] K_GW-D stored for client 86 (AS2 ts=56)
+00:56.559	ID:1	[GW] auth_token received
+00:56.581	ID:91	[91] sending auth ﾆﾒ AS-3
+00:56.581	ID:91	[91] auth: Ack=3 ts2=55 R_d_prime=0
+00:56.581	ID:91	 The CPU time and energy at the end of authentication 1 for client 91 are 0.220800 and 0.013620
+00:56.581	ID:91	 The CPU time and energy at the end of session key sharing 1 for client 91 are 0.000000 and 0.000000
+00:56.581	ID:91	[91] keyupdate: alpha=0
+00:56.600	ID:3	
+00:56.607	ID:1	[GW] K_GW-D stored for client 91 (AS3 ts=55)
+00:56.607	ID:1	[GW] keyupdate: client=86 alpha=0
+00:56.647	ID:1	[GW] keyupdate: client=86 beta=3
+00:56.647	ID:1	[GW] keyupdate: client=91 alpha=0
+00:56.701	ID:86	[86] sending keyupdate ﾆﾒ GW
+00:56.701	ID:86	[86] keyupdate: beta=3 new_K[0]=6
+00:56.722	ID:91	[91] sending keyupdate ﾆﾒ GW
+00:56.722	ID:91	[91] keyupdate: beta=3 new_K[0]=6
+00:56.901	ID:86	[86] sending data ﾆﾒ GW
+00:56.901	ID:86	[86] data: no ACK
+00:56.909	ID:91	[91] sending data ﾆﾒ GW
+00:56.909	ID:91	[91] data: no ACK
+00:58.152	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg
+00:58.152	ID:3	
+00:58.245	ID:94	[94] sending reg ﾆﾒ AS-3
+00:58.245	ID:94	[94] reg: challenge payload received
+00:58.245	ID:94	[94] reg decoded: c_d=0 m_d=19 SEL=1
+00:58.245	ID:94	[94] R_d=0
+00:58.323	ID:3	[AS3] reg: client=94 c_d=0 SEL=1 m_d=19[INFO: coap-server] [AS3] reg1
+00:58.323	ID:3	
+00:58.390	ID:94	[94] sending reg1 ﾆﾒ AS-3
+00:58.390	ID:94	[94] reg1: Registered
+00:58.390	ID:94	 The CPU time and energy at the end of registration 0 for client 94 are 57.564368 and 3.556893
+00:58.442	ID:3	[AS3] reg1: client=94 R_as_d=1 R_d=0 phi=1 SEL=1[INFO: coap-server] [AS3] auth
+00:58.442	ID:3	
+00:58.442	ID:3	attempt no. : 0
+00:58.442	ID:3	[AS3] auth: client 94 PASSED
+00:58.443	ID:3	[AS3] auth: token queued for GW (client=94)[INFO: coap-server] [AS3] forwarding token to GW (head=8 tail=9)
+00:58.503	ID:1	[GW] keyupdate: client=91 beta=3
+00:58.503	ID:1	[GW] auth_token received
+00:58.527	ID:3	
+00:58.538	ID:94	[94] sending auth ﾆﾒ AS-3
+00:58.538	ID:94	[94] auth: Ack=3 ts2=57 R_d_prime=0
+00:58.538	ID:94	 The CPU time and energy at the end of authentication 1 for client 94 are 0.147800 and 0.009108
+00:58.538	ID:94	 The CPU time and energy at the end of session key sharing 1 for client 94 are 0.000000 and 0.000000
+00:58.538	ID:94	[94] keyupdate: alpha=0
+00:58.577	ID:1	[GW] K_GW-D stored for client 94 (AS3 ts=57)
+00:58.577	ID:1	[GW] keyupdate: client=94 alpha=0
+00:58.638	ID:94	[94] sending keyupdate ﾆﾒ GW
+00:58.638	ID:94	[94] keyupdate: beta=3 new_K[0]=6
+00:58.766	ID:94	[94] sending data ﾆﾒ GW
+00:58.766	ID:94	[94] data: no ACK
+00:59.217	ID:3	[AS3] GW ACK: Received[INFO: coap-server] [AS3] reg
+00:59.217	ID:3	
+00:59.321	ID:93	[93] sending reg ﾆﾒ AS-3
+00:59.321	ID:93	[93] reg: challenge payload received
+00:59.321	ID:93	[93] reg decoded: c_d=1 m_d=60 SEL=0
+00:59.321	ID:93	[93] R_d=1
+00:59.461	ID:3	[AS3] reg: client=93 c_d=1 SEL=0 m_d=60[INFO: coap-server] [AS3] reg1
+00:59.461	ID:3	
+00:59.570	ID:93	[93] sending reg1 ﾆﾒ AS-3
+00:59.570	ID:93	[93] reg1: Registered
+00:59.570	ID:93	 The CPU time and energy at the end of registration 0 for client 93 are 58.718248 and 3.628568
+00:59.683	ID:3	[AS3] reg1: client=93 R_as_d=1 R_d=1 phi=0 SEL=0[INFO: coap-server] [AS3] auth
+00:59.683	ID:3	
+00:59.683	ID:3	attempt no. : 0
+00:59.683	ID:3	[AS3] auth: client 93 PASSED
+00:59.684	ID:3	[AS3] auth: token queued for GW (client=93)[INFO: coap-server] [AS3] forwarding token to GW (head=9 tail=10)
+00:59.745	ID:1	[GW] keyupdate: client=94 beta=3
+00:59.745	ID:1	[GW] auth_token received
+00:59.779	ID:3	
+00:59.803	ID:93	[93] sending auth ﾆﾒ AS-3
+00:59.803	ID:93	[93] auth: Ack=3 ts2=59 R_d_prime=1
+00:59.803	ID:93	 The CPU time and energy at the end of authentication 1 for client 93 are 0.233176 and 0.014384
+00:59.803	ID:93	 The CPU time and energy at the end of session key sharing 1 for client 93 are 0.000000 and 0.000000
+00:59.803	ID:93	[93] keyupdate: alpha=0
+00:59.886	ID:1	[GW] K_GW-D stored for client 93 (AS3 ts=59)
+00:59.886	ID:1	[GW] keyupdate: client=93 alpha=0
+00:59.956	ID:93	[93] sending keyupdate ﾆﾒ GW
+00:59.956	ID:93	[93] keyupdate: beta=3 new_K[0]=6
+01:00.041	ID:93	[93] sending data ﾆﾒ GW
+01:00.041	ID:93	[93] data: no ACK
+01:10.779	ID:2	[AS2] GW ACK: Received[INFO: coap-server] [AS2] reg
+01:10.779	ID:2	
+01:10.844	ID:83	[83] sending reg ﾆﾒ AS-3
+01:10.844	ID:83	[83] reg: challenge payload received
+01:10.844	ID:83	[83] reg decoded: c_d=0 m_d=138 SEL=0
+01:10.844	ID:83	[83] R_d=0
+01:11.023	ID:2	[AS2] reg: client=83 c_d=0 SEL=0 m_d=138[INFO: coap-server] [AS2] reg1
+01:11.023	ID:2	
+01:11.133	ID:83	[83] sending reg1 ﾆﾒ AS-3
+01:11.133	ID:83	[83] reg1: Registered
+01:11.133	ID:83	 The CPU time and energy at the end of registration 0 for client 83 are 71.075368 and 4.392212
+01:11.209	ID:2	[AS2] reg1: client=83 R_as_d=0 R_d=0 phi=0 SEL=0[INFO: coap-server] [AS2] auth
+01:11.209	ID:2	
+01:11.209	ID:2	attempt no. : 0
+01:11.209	ID:2	[AS2] auth: client 83 PASSED
+01:11.210	ID:2	[AS2] auth: token queued for GW (client=83)[INFO: coap-server] [AS2] forwarding token to GW (head=9 tail=10)
+01:11.250	ID:1	[GW] keyupdate: client=93 beta=3
+01:11.250	ID:1	[GW] auth_token received
+01:11.272	ID:2	
+01:11.321	ID:83	[83] sending auth ﾆﾒ AS-3
+01:11.321	ID:83	[83] auth: Ack=2 ts2=71 R_d_prime=0
+01:11.321	ID:83	 The CPU time and energy at the end of authentication 1 for client 83 are 0.187800 and 0.011580
+01:11.321	ID:83	 The CPU time and energy at the end of session key sharing 1 for client 83 are 0.000000 and 0.000000
+01:11.321	ID:83	[83] keyupdate: alpha=0
+01:11.375	ID:1	[GW] K_GW-D stored for client 83 (AS2 ts=71)
+01:11.375	ID:1	[GW] keyupdate: client=83 alpha=0
+01:11.396	ID:83	[83] sending keyupdate ﾆﾒ GW
+01:11.396	ID:83	[83] keyupdate: beta=3 new_K[0]=6
+01:11.546	ID:83	[83] sending data ﾆﾒ GW
+01:11.546	ID:83	[83] data: no ACK

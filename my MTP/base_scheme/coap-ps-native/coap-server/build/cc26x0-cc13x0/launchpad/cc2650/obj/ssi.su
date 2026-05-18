@@ -1,0 +1,7 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:225:13:NOROM_SSIConfigSetExpClk	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:319:16:NOROM_SSIDataPutNonBlocking	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:298:13:NOROM_SSIDataPut	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:342:13:NOROM_SSIDataGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:366:16:NOROM_SSIDataGetNonBlocking	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:449:13:NOROM_SSIIntRegister	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ssi.h:467:13:NOROM_SSIIntUnregister	8	static

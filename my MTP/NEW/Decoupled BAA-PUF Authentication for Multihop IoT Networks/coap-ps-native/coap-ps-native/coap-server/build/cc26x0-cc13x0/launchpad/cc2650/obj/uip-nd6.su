@@ -1,0 +1,2 @@
+../../../os/net/ipv6/uip-nd6.c:173:1:ns_input	56	static
+../../../os/net/ipv6/uip-nd6.c:1086:1:uip_nd6_init	0	static

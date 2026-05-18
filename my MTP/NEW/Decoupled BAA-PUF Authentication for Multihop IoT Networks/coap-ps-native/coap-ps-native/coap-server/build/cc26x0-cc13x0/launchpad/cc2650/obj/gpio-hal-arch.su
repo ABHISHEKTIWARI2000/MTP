@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/gpio-hal-arch.c:50:1:gpio_hal_arch_no_port_pin_cfg_set	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/gpio-hal-arch.c:107:1:gpio_hal_arch_no_port_pin_cfg_get	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/gpio-hal-arch.c:156:1:gpio_hal_arch_no_port_read_pins	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/gpio-hal-arch.c:170:1:gpio_hal_arch_no_port_read_pin	0	static

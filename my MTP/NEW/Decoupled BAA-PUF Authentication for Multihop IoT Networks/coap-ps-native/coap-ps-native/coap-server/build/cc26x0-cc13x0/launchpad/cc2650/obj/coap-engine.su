@@ -1,0 +1,9 @@
+../../../os/net/app-layer/coap/coap-engine.c:512:1:process_callback	16	static
+../../../os/net/app-layer/coap/coap-engine.c:79:1:coap_add_handler	0	static
+../../../os/net/app-layer/coap/coap-engine.c:85:1:coap_remove_handler	0	static
+../../../os/net/app-layer/coap/coap-engine.c:91:1:coap_call_handlers	40	static
+../../../os/net/app-layer/coap/coap-engine.c:146:1:coap_receive	88	static
+../../../os/net/app-layer/coap/coap-engine.c:413:1:coap_activate_resource	8	static
+../../../os/net/app-layer/coap/coap-engine.c:384:1:coap_engine_init	8	static
+../../../os/net/app-layer/coap/coap-engine.c:438:1:coap_get_first_resource	0	static
+../../../os/net/app-layer/coap/coap-engine.c:444:1:coap_get_next_resource	0	static

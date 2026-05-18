@@ -1,0 +1,14 @@
+../../../os/dev/nullradio.c:10:1:init	0	static
+../../../os/dev/nullradio.c:16:1:prepare	0	static
+../../../os/dev/nullradio.c:22:1:transmit	0	static
+../../../os/dev/nullradio.c:28:1:send	0	static
+../../../os/dev/nullradio.c:40:1:channel_clear	0	static
+../../../os/dev/nullradio.c:70:1:get_value	0	static
+../../../os/dev/nullradio.c:86:1:set_value	0	static
+../../../os/dev/nullradio.c:92:1:get_object	0	static
+../../../os/dev/nullradio.c:98:1:set_object	0	static
+../../../os/dev/nullradio.c:34:1:radio_read	0	static
+../../../os/dev/nullradio.c:46:1:receiving_packet	0	static
+../../../os/dev/nullradio.c:52:1:pending_packet	0	static
+../../../os/dev/nullradio.c:58:1:on	0	static
+../../../os/dev/nullradio.c:64:1:off	0	static

@@ -1,0 +1,2 @@
+../../../os/lib/aes-128.c:97:1:set_key	32	static
+../../../os/lib/aes-128.c:119:1:encrypt	56	static

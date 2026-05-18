@@ -1,0 +1,5 @@
+../../../arch/platform/cooja/dev/pir-sensor.c:43:1:value	16	static
+../../../arch/platform/cooja/dev/pir-sensor.c:49:1:configure	16	static
+../../../arch/platform/cooja/dev/pir-sensor.c:63:1:status	16	static
+../../../arch/platform/cooja/dev/pir-sensor.c:74:1:doInterfaceActionsBeforeTick	16	static
+../../../arch/platform/cooja/dev/pir-sensor.c:85:1:add_pre_tick_action	16	static

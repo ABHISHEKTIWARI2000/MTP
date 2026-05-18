@@ -1,0 +1,8 @@
+../../../arch/platform/cooja/dev/rs232.c:49:6:rs232_init	16	static
+../../../arch/platform/cooja/dev/rs232.c:51:6:rs232_set_speed	16	static
+../../../arch/platform/cooja/dev/rs232.c:54:1:rs232_set_input	16	static
+../../../arch/platform/cooja/dev/rs232.c:59:6:rs232_send	32	static
+../../../arch/platform/cooja/dev/rs232.c:64:1:rs232_print	32	static
+../../../arch/platform/cooja/dev/rs232.c:70:1:slip_arch_writeb	32	static
+../../../arch/platform/cooja/dev/rs232.c:76:1:doInterfaceActionsBeforeTick	32	static
+../../../arch/platform/cooja/dev/rs232.c:107:1:add_pre_tick_action	16	static

@@ -1,0 +1,15 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:70:13:AES_ECB_EncryptData	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:84:13:AES_ECB_DecryptData	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:106:15:AES_CCM_EncryptData	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:131:15:AES_CCM_DecryptData	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:149:16:AES_CTR_EncryptData	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:166:16:AES_CTR_DecryptData	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:242:14:ECC_initialize	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:258:16:ECC_generateKey	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:274:16:ECC_ECDSA_sign	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:290:16:ECC_ECDSA_verify	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:306:16:ECC_ECDH_computeSharedSecret	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:340:16:SHA256_runFullAlgorithm	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:355:16:SHA256_initialize	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:370:16:SHA256_execute	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/rom_crypto.h:383:16:SHA256_output	0	static

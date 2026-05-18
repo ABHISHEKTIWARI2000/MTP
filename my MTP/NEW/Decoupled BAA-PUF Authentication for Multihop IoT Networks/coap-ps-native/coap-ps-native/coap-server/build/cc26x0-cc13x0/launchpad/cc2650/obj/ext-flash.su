@@ -1,0 +1,8 @@
+../../../arch/dev/storage/ext-flash/ext-flash.c:205:1:verify_part	16	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:157:1:wait_ready	24	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:325:1:ext_flash_open	16	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:355:1:ext_flash_close	16	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:374:1:ext_flash_read	32	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:415:1:ext_flash_write	48	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:475:1:ext_flash_erase	32	static
+../../../arch/dev/storage/ext-flash/ext-flash.c:527:1:ext_flash_init	8	static

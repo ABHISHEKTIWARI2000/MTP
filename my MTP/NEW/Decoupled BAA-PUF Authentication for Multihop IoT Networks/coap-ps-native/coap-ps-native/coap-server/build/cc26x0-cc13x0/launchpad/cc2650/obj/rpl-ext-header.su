@@ -1,0 +1,6 @@
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:450:1:update_hbh_header	0	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:58:1:rpl_ext_header_srh_get_next_hop	16	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:155:1:rpl_ext_header_srh_update	96	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:387:1:rpl_ext_header_hbh_update	24	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:545:1:rpl_ext_header_remove	32	static
+../../../os/net/routing/rpl-lite/rpl-ext-header.c:517:1:rpl_ext_header_update	72	static

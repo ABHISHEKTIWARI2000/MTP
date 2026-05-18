@@ -1,0 +1,9 @@
+../../../os/net/app-layer/coap/coap-timer.h:105:1:coap_timer_set_callback	16	static
+../../../os/net/app-layer/coap/coap-timer.h:118:1:coap_timer_get_user_data	16	static
+../../../os/net/app-layer/coap/coap-timer.h:130:1:coap_timer_set_user_data	16	static
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../os/net/app-layer/coap/coap-transactions.c:63:1:coap_retransmit_transaction	48	static
+../../../os/net/app-layer/coap/coap-transactions.c:80:1:coap_new_transaction	48	static
+../../../os/net/app-layer/coap/coap-transactions.c:98:1:coap_send_transaction	48	static
+../../../os/net/app-layer/coap/coap-transactions.c:147:1:coap_clear_transaction	32	static
+../../../os/net/app-layer/coap/coap-transactions.c:159:1:coap_get_transaction_by_mid	40	static

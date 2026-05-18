@@ -1,0 +1,7 @@
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:83:1:lpm_shutdown	40	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:379:1:lpm_sleep	8	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:525:1:lpm_drop	24	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:545:1:lpm_register_module	0	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:551:1:lpm_unregister_module	0	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:557:1:lpm_init	4	static
+../../../arch/cpu/cc26x0-cc13x0/./lpm.c:566:1:lpm_pin_set_default_state	8	static

@@ -1,0 +1,9 @@
+../../../arch/platform/cooja/dev/beep.c:38:1:beep_alarm	16	static
+../../../arch/platform/cooja/dev/beep.c:44:1:beep_beep	16	static
+../../../arch/platform/cooja/dev/beep.c:50:1:beep	16	static
+../../../arch/platform/cooja/dev/beep.c:56:1:beep_down	16	static
+../../../arch/platform/cooja/dev/beep.c:62:1:beep_on	16	static
+../../../arch/platform/cooja/dev/beep.c:68:1:beep_off	16	static
+../../../arch/platform/cooja/dev/beep.c:74:1:beep_spinup	16	static
+../../../arch/platform/cooja/dev/beep.c:80:1:beep_quick	16	static
+../../../arch/platform/cooja/dev/beep.c:85:6:beep_long	16	static

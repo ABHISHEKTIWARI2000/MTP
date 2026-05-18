@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_rtc.h:837:17:NOROM_AONRTCCurrentCompareValueGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_rtc.h:851:17:NOROM_AONRTCCurrent64BitValueGet	0	static

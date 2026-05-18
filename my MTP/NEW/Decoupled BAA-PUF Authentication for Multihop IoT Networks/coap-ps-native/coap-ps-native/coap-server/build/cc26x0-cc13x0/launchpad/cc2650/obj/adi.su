@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/../driverlib/rom.h:153:13:SafeHapiVoid	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/../driverlib/rom.h:154:13:SafeHapiAuxAdiSelect	24	static
