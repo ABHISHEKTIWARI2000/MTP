@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/trng.h:137:13:NOROM_TRNGConfigure	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/trng.h:190:17:NOROM_TRNGNumberGet	0	static

@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/spi-arch.c:71:1:spi_arch_has_lock	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/spi-arch.c:81:1:spi_arch_is_bus_locked	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/spi-arch.c:106:1:spi_arch_lock_and_open	48	static
+../../../arch/cpu/cc26x0-cc13x0/dev/spi-arch.c:152:1:spi_arch_close_and_unlock	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/spi-arch.c:181:1:spi_arch_transfer	56	static

@@ -1,0 +1,9 @@
+../../../os/lib/list.c:57:1:list_tail	0	static
+../../../os/lib/list.c:71:1:list_add	4	static
+../../../os/lib/list.c:90:1:list_push	8	static
+../../../os/lib/list.c:100:1:list_chop	0	static
+../../../os/lib/list.c:122:1:list_pop	0	static
+../../../os/lib/list.c:134:1:list_remove	4	static
+../../../os/lib/list.c:160:1:list_length	0	static
+../../../os/lib/list.c:173:1:list_insert	8	static
+../../../os/lib/list.c:185:1:list_contains	0	static

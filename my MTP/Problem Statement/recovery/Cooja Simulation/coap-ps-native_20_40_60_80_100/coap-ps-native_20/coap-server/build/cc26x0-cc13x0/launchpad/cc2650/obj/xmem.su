@@ -1,0 +1,4 @@
+../../../arch/platform/cc26x0-cc13x0/common/xmem.c:59:1:xmem_init	0	static
+../../../arch/platform/cc26x0-cc13x0/common/xmem.c:64:1:xmem_pread	16	static
+../../../arch/platform/cc26x0-cc13x0/common/xmem.c:94:1:xmem_pwrite	152	static
+../../../arch/platform/cc26x0-cc13x0/common/xmem.c:128:1:xmem_erase	16	static

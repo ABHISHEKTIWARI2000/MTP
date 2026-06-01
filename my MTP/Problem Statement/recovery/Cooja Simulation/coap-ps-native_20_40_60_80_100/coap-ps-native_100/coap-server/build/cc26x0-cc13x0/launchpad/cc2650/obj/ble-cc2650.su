@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:70:1:init	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:91:1:on	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:97:1:off	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:104:1:get_value	24	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:137:1:set_value	32	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:247:1:set_object	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:77:1:send	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-cc2650.c:233:1:get_object	8	static

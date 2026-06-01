@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/sys_ctrl.h:158:13:NOROM_SysCtrlPowerEverything	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/sys_ctrl.h:257:13:NOROM_SysCtrlSetRechargeBeforePowerDown	48	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/sys_ctrl.h:279:13:NOROM_SysCtrlAdjustRechargeAfterPowerDown	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/sys_ctrl.h:297:13:NOROM_SysCtrl_DCDC_VoltageConditionalControl	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/sys_ctrl.h:322:17:NOROM_SysCtrlResetSourceGet	0	static

@@ -1,0 +1,5 @@
+../../../os/net/ipv6/uiplib.c:166:1:uiplib_ipaddr_snprint.part.0	64	static
+../../../os/net/ipv6/uiplib.c:60:1:uiplib_ip6addrconv	16	static
+../../../os/net/ipv6/uiplib.c:124:1:uiplib_ip4addrconv	16	static
+../../../os/net/ipv6/uiplib.c:158:1:uiplib_ipaddr_print	48	static
+../../../os/net/ipv6/uiplib.c:166:1:uiplib_ipaddr_snprint	4	static

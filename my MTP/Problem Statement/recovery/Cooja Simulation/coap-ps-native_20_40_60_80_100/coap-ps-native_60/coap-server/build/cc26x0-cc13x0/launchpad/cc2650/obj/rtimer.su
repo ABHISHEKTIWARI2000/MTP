@@ -1,0 +1,2 @@
+../../../os/sys/rtimer.c:57:1:rtimer_set	16	static
+../../../os/sys/rtimer.c:78:1:rtimer_run_next	4	static

@@ -1,0 +1,2 @@
+../../../os/lib/csprng.c:58:1:csprng_feed	0	static
+../../../os/lib/csprng.c:81:1:csprng_rand	40	static

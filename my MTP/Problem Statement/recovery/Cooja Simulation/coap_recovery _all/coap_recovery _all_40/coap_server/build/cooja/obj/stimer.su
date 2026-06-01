@@ -1,0 +1,4 @@
+../../../os/sys/stimer.c:70:1:stimer_reset	32	static
+../../../os/sys/stimer.c:92:1:stimer_restart	32	static
+../../../os/sys/stimer.c:109:1:stimer_expired	32	static
+../../../os/sys/stimer.c:125:1:stimer_elapsed	32	static

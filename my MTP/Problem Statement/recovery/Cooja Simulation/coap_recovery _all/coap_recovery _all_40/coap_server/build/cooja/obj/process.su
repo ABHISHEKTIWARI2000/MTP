@@ -1,0 +1,14 @@
+../../../os/sys/process.c:111:1:process_alloc_event	16	static
+../../../os/sys/process.c:121:1:process_start	48	static
+../../../os/sys/process.c:146:1:exit_process	64	static
+../../../os/sys/process.c:199:1:call_process	64	static
+../../../os/sys/process.c:222:1:process_exit	32	static
+../../../os/sys/process.c:228:1:process_init	16	static
+../../../os/sys/process.c:238:1:do_poll	32	static
+../../../os/sys/process.c:257:1:do_event	48	static
+../../../os/sys/process.c:305:1:process_run	16	static
+../../../os/sys/process.c:319:1:process_nevents	16	static
+../../../os/sys/process.c:325:1:process_post	16	static
+../../../os/sys/process.c:357:1:process_post_synch	64	static
+../../../os/sys/process.c:366:1:process_poll	16	static
+../../../os/sys/process.c:377:1:process_is_running	16	static

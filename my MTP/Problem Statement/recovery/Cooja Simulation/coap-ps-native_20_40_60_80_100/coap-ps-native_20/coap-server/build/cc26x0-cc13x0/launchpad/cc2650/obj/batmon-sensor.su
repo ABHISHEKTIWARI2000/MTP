@@ -1,0 +1,3 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/batmon-sensor.c:96:1:configure	4	static
+../../../arch/cpu/cc26x0-cc13x0/dev/batmon-sensor.c:124:1:status	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/batmon-sensor.c:67:1:value	0	static

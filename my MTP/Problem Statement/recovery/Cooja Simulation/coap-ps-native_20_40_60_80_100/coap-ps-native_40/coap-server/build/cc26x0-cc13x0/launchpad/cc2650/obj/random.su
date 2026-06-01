@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/./random.c:48:1:random_rand	8	static
+../../../arch/cpu/cc26x0-cc13x0/./random.c:58:1:random_init	0	static

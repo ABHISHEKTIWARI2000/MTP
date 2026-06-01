@@ -1,0 +1,3 @@
+../../../os/lib/aes.c:219:6:AES_init_ctx	28	static
+../../../os/lib/aes.c:471:6:AES_ECB_encrypt	64	static
+../../../os/lib/aes.c:477:6:AES_ECB_decrypt	56	static

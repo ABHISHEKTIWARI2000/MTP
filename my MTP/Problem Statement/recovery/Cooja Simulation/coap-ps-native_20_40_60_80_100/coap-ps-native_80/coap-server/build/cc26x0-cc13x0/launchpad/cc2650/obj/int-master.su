@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/./int-master.c:55:1:int_master_enable	0	static
+../../../arch/cpu/cc26x0-cc13x0/./int-master.c:61:1:int_master_read_and_disable	8	static
+../../../arch/cpu/cc26x0-cc13x0/./int-master.c:67:1:int_master_status_set	0	static
+../../../arch/cpu/cc26x0-cc13x0/./int-master.c:73:1:int_master_is_enabled	8	static

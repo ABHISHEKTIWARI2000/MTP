@@ -1,0 +1,17 @@
+../../../os/net/ipv6/uip-ds6-route.c:166:1:uip_ds6_route_init	8	static
+../../../os/net/ipv6/uip-ds6-route.c:184:1:uip_ds6_route_count_nexthop_neighbors	0	static
+../../../os/net/ipv6/uip-ds6-route.c:212:1:uip_ds6_route_nexthop	0	static
+../../../os/net/ipv6/uip-ds6-route.c:226:1:uip_ds6_route_head	0	static
+../../../os/net/ipv6/uip-ds6-route.c:236:1:uip_ds6_route_next	0	static
+../../../os/net/ipv6/uip-ds6-route.c:248:1:uip_ds6_route_is_nexthop	0	static
+../../../os/net/ipv6/uip-ds6-route.c:265:1:uip_ds6_route_num_routes	0	static
+../../../os/net/ipv6/uip-ds6-route.c:275:1:uip_ds6_route_lookup	0	static
+../../../os/net/ipv6/uip-ds6-route.c:333:1:uip_ds6_route_add	0	static
+../../../os/net/ipv6/uip-ds6-route.c:495:1:uip_ds6_route_rm	0	static
+../../../os/net/ipv6/uip-ds6-route.c:592:1:uip_ds6_route_rm_by_nexthop	0	static
+../../../os/net/ipv6/uip-ds6-route.c:607:1:uip_ds6_defrt_head	0	static
+../../../os/net/ipv6/uip-ds6-route.c:613:1:uip_ds6_defrt_add	24	static
+../../../os/net/ipv6/uip-ds6-route.c:667:1:uip_ds6_defrt_rm	8	static
+../../../os/net/ipv6/uip-ds6-route.c:698:1:uip_ds6_defrt_lookup	16	static
+../../../os/net/ipv6/uip-ds6-route.c:715:1:uip_ds6_defrt_choose	16	static
+../../../os/net/ipv6/uip-ds6-route.c:745:1:uip_ds6_defrt_periodic	16	static

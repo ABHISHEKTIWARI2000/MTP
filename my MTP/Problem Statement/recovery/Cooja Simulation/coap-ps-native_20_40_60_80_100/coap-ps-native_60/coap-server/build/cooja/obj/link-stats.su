@@ -1,0 +1,10 @@
+../../../os/sys/ctimer.h:150:1:ctimer_set	48	static
+../../../os/net/link-stats.c:91:1:link_stats_from_lladdr	32	static
+../../../os/net/link-stats.c:98:1:link_stats_get_lladdr	32	static
+../../../os/net/link-stats.c:105:1:link_stats_is_fresh	32	static
+../../../os/net/link-stats.c:120:1:guess_etx_from_rssi	16	static
+../../../os/net/link-stats.c:141:1:link_stats_packet_sent	48	static
+../../../os/net/link-stats.c:233:1:link_stats_input_callback	48	static
+../../../os/net/link-stats.c:301:1:periodic	48	static
+../../../os/net/link-stats.c:317:1:link_stats_reset	32	static
+../../../os/net/link-stats.c:329:1:link_stats_init	16	static

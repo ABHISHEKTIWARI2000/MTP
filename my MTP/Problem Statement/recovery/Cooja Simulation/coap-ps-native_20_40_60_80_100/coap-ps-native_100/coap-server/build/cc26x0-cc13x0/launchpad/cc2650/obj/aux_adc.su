@@ -1,0 +1,13 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:181:13:NOROM_AUXADCDisable	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:214:13:NOROM_AUXADCEnableAsync	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:263:13:NOROM_AUXADCEnableSync	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:280:13:NOROM_AUXADCDisableInputScaling	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:291:13:NOROM_AUXADCFlushFifo	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:343:17:NOROM_AUXADCReadFifo	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:357:17:NOROM_AUXADCPopFifo	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:404:16:NOROM_AUXADCGetAdjustmentGain	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:425:16:NOROM_AUXADCGetAdjustmentOffset	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:446:16:NOROM_AUXADCValueToMicrovolts	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:467:16:NOROM_AUXADCMicrovoltsToValue	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:487:16:NOROM_AUXADCAdjustValueForGainAndOffset	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_adc.h:509:16:NOROM_AUXADCUnadjustValueForGainAndOffset	0	static

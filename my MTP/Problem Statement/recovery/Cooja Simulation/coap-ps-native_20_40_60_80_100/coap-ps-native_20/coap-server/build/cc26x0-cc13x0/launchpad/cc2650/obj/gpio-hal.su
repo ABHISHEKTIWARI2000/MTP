@@ -1,0 +1,3 @@
+../../../os/dev/gpio-hal.c:55:1:gpio_hal_register_handler	0	static
+../../../os/dev/gpio-hal.c:79:1:gpio_hal_event_handler	16	static
+../../../os/dev/gpio-hal.c:95:1:gpio_hal_init	0	static

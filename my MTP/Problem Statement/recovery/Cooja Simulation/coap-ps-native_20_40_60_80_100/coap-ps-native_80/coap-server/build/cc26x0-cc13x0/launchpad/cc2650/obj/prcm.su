@@ -1,0 +1,14 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:267:13:NOROM_PRCMInfClockConfigureSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:291:17:NOROM_PRCMInfClockConfigureGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:495:13:NOROM_PRCMAudioClockConfigSet	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:523:13:NOROM_PRCMAudioClockConfigSetOverride	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:718:13:NOROM_PRCMPowerDomainOn	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:743:13:NOROM_PRCMPowerDomainOff	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:806:13:NOROM_PRCMPeripheralRunEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:848:13:NOROM_PRCMPeripheralRunDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:888:13:NOROM_PRCMPeripheralSleepEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:929:13:NOROM_PRCMPeripheralSleepDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:969:13:NOROM_PRCMPeripheralDeepSleepEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:1012:13:NOROM_PRCMPeripheralDeepSleepDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:1033:17:NOROM_PRCMPowerDomainStatus	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/prcm.h:1096:13:NOROM_PRCMDeepSleep	0	static

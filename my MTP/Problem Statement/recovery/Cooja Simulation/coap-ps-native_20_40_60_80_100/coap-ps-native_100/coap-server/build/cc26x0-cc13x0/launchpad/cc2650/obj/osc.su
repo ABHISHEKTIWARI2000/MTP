@@ -1,0 +1,10 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:249:13:NOROM_OSCClockSourceSet	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:272:17:NOROM_OSCClockSourceGet	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:388:17:NOROM_OSCHF_GetStartupTime	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:401:13:NOROM_OSCHF_TurnOnXosc	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:417:13:NOROM_OSCHF_AttemptToSwitchToXosc	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:430:13:NOROM_OSCHF_SwitchToRcOscTurnOffXosc	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:498:16:NOROM_OSC_HPOSCRelativeFrequencyOffsetGet	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:526:16:NOROM_OSC_HPOSCRelativeFrequencyOffsetToRFCoreFormatConvert	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:450:17:NOROM_OSCHF_DebugGetCrystalAmplitude	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/osc.h:467:17:NOROM_OSCHF_DebugGetExpectedAverageCrystalAmplitude	0	static

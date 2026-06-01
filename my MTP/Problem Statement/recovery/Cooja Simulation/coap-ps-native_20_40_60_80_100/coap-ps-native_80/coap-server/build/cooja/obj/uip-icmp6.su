@@ -1,0 +1,12 @@
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../os/lib/list.h:294:1:list_item_next	16	static
+../../../os/net/ipv6/uip-icmp6.c:67:1:input_handler_lookup	40	static
+../../../os/net/ipv6/uip-icmp6.c:85:1:uip_icmp6_input	48	static
+../../../os/net/ipv6/uip-icmp6.c:102:1:uip_icmp6_register_input_handler	32	static
+../../../os/net/ipv6/uip-icmp6.c:108:1:echo_request_input	16	static
+../../../os/net/ipv6/uip-icmp6.c:155:1:uip_icmp6_error_output	64	static
+../../../os/net/ipv6/uip-icmp6.c:230:1:uip_icmp6_send	48	static
+../../../os/net/ipv6/uip-icmp6.c:266:1:echo_reply_input	64	static
+../../../os/net/ipv6/uip-icmp6.c:302:1:uip_icmp6_echo_reply_callback_add	32	static
+../../../os/net/ipv6/uip-icmp6.c:312:1:uip_icmp6_echo_reply_callback_rm	32	static
+../../../os/net/ipv6/uip-icmp6.c:323:1:uip_icmp6_init	16	static

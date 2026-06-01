@@ -1,0 +1,10 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:363:13:NOROM_UARTFIFOLevelGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:401:13:NOROM_UARTConfigSetExpClk	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:426:13:NOROM_UARTConfigGetExpClk	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:473:13:NOROM_UARTDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:600:16:NOROM_UARTCharGetNonBlocking	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:616:16:NOROM_UARTCharGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:635:13:NOROM_UARTCharPutNonBlocking	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:651:13:NOROM_UARTCharPut	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:735:13:NOROM_UARTIntRegister	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/uart.h:754:13:NOROM_UARTIntUnregister	8	static

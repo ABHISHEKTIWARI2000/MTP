@@ -1,0 +1,4 @@
+../../../os/net/ipv6/uip-nameserver.c:99:1:uip_nameserver_update	4	static
+../../../os/net/ipv6/uip-nameserver.c:173:1:uip_nameserver_get	0	static
+../../../os/net/ipv6/uip-nameserver.c:200:1:uip_nameserver_next_expiration	0	static
+../../../os/net/ipv6/uip-nameserver.c:225:1:uip_nameserver_count	0	static

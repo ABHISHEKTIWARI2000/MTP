@@ -1,0 +1,13 @@
+../../../os/dev/spi.c:46:1:spi_acquire	0	static
+../../../os/dev/spi.c:57:1:spi_release	0	static
+../../../os/dev/spi.c:68:1:spi_select	8	static
+../../../os/dev/spi.c:80:1:spi_deselect	0	static
+../../../os/dev/spi.c:88:1:spi_has_bus	0	static
+../../../os/dev/spi.c:98:1:spi_write_byte	24	static
+../../../os/dev/spi.c:112:1:spi_write	24	static
+../../../os/dev/spi.c:126:1:spi_read_byte	24	static
+../../../os/dev/spi.c:140:1:spi_read	24	static
+../../../os/dev/spi.c:154:1:spi_read_skip	24	static
+../../../os/dev/spi.c:168:1:spi_transfer	32	static
+../../../os/dev/spi.c:192:1:spi_read_register	40	static
+../../../os/dev/spi.c:215:1:spi_strobe	32	static

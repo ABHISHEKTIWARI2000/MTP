@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-rtc.c:71:1:soc_rtc_init	32	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-rtc.c:111:1:soc_rtc_get_next_trigger	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-rtc.c:125:1:soc_rtc_schedule_one_shot	4	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-rtc.c:137:1:soc_rtc_last_isr_time	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-rtc.c:144:1:AONRTCIntHandler	8	static

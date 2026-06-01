@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:56:1:power_domain_on	8	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:64:1:clock_init	16	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:125:1:clock_time	8	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:133:1:clock_update	8	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:143:1:clock_seconds	0	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:149:1:clock_wait	24	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:158:1:clock_delay_usec	16	static
+../../../arch/cpu/cc26x0-cc13x0/./clock.c:194:1:clock_delay	0	static

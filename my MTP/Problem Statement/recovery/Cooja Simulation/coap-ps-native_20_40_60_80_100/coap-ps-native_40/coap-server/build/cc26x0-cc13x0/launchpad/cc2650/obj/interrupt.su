@@ -1,0 +1,12 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.c:111:1:IntDefaultHandler	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:192:13:NOROM_IntRegister	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:210:13:NOROM_IntUnregister	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:228:13:NOROM_IntPriorityGroupingSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:240:17:NOROM_IntPriorityGroupingGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:274:13:NOROM_IntPrioritySet	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:296:16:NOROM_IntPriorityGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:311:13:NOROM_IntEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:326:13:NOROM_IntDisable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:345:13:NOROM_IntPendSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:366:13:NOROM_IntPendGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/interrupt.h:382:13:NOROM_IntPendClear	0	static

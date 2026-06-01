@@ -1,0 +1,8 @@
+../../../os/dev/button-hal.c:256:1:process_thread_button_hal_process	32	static
+../../../os/dev/button-hal.c:78:1:duration_exceeded_callback	16	static
+../../../os/dev/button-hal.c:136:1:press_release_handler	0	static
+../../../os/dev/button-hal.c:89:1:debounce_handler	24	static
+../../../os/dev/button-hal.c:176:1:button_hal_get_by_id	0	static
+../../../os/dev/button-hal.c:190:1:button_hal_get_by_index	0	static
+../../../os/dev/button-hal.c:200:1:button_hal_get_state	8	static
+../../../os/dev/button-hal.c:213:1:button_hal_init	32	static

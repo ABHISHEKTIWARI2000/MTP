@@ -1,0 +1,2 @@
+../../../arch/platform/cooja/dev/buttons.c:56:1:doInterfaceActionsBeforeTick	16	static
+../../../arch/platform/cooja/dev/buttons.c:87:1:add_pre_tick_action	16	static

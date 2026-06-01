@@ -1,0 +1,5 @@
+../../../os/dev/slip.c:241:1:process_thread_slip_process	40	static
+../../../os/dev/slip.c:80:1:slip_set_input_callback	0	static
+../../../os/dev/slip.c:92:1:slip_write	16	static
+../../../os/dev/slip.c:86:1:slip_send	0	static
+../../../os/dev/slip.c:264:1:slip_input_byte	8	static

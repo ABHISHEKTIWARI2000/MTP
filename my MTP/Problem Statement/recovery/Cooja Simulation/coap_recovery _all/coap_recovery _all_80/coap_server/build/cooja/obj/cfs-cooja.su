@@ -1,0 +1,9 @@
+../../../arch/platform/cooja/cfs/cfs-cooja.c:58:1:cfs_open	16	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:79:1:cfs_close	16	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:85:1:cfs_read	32	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:102:1:cfs_write	32	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:126:1:cfs_seek	16	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:147:1:cfs_remove	32	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:154:1:cfs_opendir	16	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:160:1:cfs_readdir	16	static
+../../../arch/platform/cooja/cfs/cfs-cooja.c:166:1:cfs_closedir	16	static

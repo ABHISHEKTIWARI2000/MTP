@@ -1,0 +1,5 @@
+../../../os/lib/ringbufindex.c:50:1:ringbufindex_init	0	static
+../../../os/lib/ringbufindex.c:58:1:ringbufindex_put	0	static
+../../../os/lib/ringbufindex.c:78:1:ringbufindex_peek_put	0	static
+../../../os/lib/ringbufindex.c:90:1:ringbufindex_get	0	static
+../../../os/lib/ringbufindex.c:115:1:ringbufindex_peek_get	0	static

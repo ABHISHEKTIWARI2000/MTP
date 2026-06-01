@@ -1,0 +1,4 @@
+../../../os/sys/energest.h:125:1:energest_type_time	16	static
+../../../os/sys/compower.c:54:1:compower_init	16	static
+../../../os/sys/compower.c:60:1:compower_accumulate	48	static
+../../../os/sys/compower.c:77:1:compower_clear	16	static

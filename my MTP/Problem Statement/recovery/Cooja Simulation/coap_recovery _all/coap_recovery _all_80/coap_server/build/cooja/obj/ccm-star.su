@@ -1,0 +1,6 @@
+../../../os/lib/ccm-star.c:57:1:set_iv	48	static
+../../../os/lib/ccm-star.c:70:1:ctr_step	96	static
+../../../os/lib/ccm-star.c:86:1:mic	112	static
+../../../os/lib/ccm-star.c:135:1:ctr	64	static
+../../../os/lib/ccm-star.c:145:1:set_key	32	static
+../../../os/lib/ccm-star.c:151:1:aead	80	dynamic,bounded

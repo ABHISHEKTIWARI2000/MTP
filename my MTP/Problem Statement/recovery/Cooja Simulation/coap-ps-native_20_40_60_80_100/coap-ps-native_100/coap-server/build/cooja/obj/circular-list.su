@@ -1,0 +1,7 @@
+../../../os/lib/circular-list.c:53:1:circular_list_init	16	static
+../../../os/lib/circular-list.c:59:1:circular_list_head	16	static
+../../../os/lib/circular-list.c:65:1:circular_list_tail	16	static
+../../../os/lib/circular-list.c:79:1:circular_list_remove	16	static
+../../../os/lib/circular-list.c:107:1:circular_list_add	48	static
+../../../os/lib/circular-list.c:135:1:circular_list_length	48	static
+../../../os/lib/circular-list.c:152:1:circular_list_is_empty	16	static

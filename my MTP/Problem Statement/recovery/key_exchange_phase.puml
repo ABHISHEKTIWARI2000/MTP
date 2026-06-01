@@ -1,0 +1,63 @@
+@startuml
+title Session Key Exchange Phase
+
+
+skinparam sequence {
+    ArrowColor #333333
+    ActorBorderColor #040404
+    ParticipantBorderColor #000000
+    ParticipantBackgroundColor #ffffff
+    NoteBackgroundColor #ffffff
+    NoteBorderColor #060606
+    BoxBorderColor #090909
+}
+skinparam noteBackgroundColor #ffffff
+skinparam noteFontColor #000000
+skinparam participantPadding 49
+skinparam ActorBorderColor #000000
+
+
+participant "Gateway" as GW
+participant "Authentication Server" as AS
+participant "Device" as D
+
+note over GW
+  Read from storage: 
+  {ID<sub>AS</sub>, K<sub>GW-AS</sub>}
+end note
+
+note over AS
+  Read from storage: K<sub>GW-AS</sub>
+end note
+
+note over AS
+  Generate random: n1, timestamp: ts<sub>2</sub>
+  m<sub>new</sub> = H(n1)
+  m<sup>H</sup> = m<sub>new</sub> ⊕ H(Y<sub>D</sub><sup>H</sup> || m<sub>D</sub> || R<sub>D</sub>' || ID<sub>AS</sub> || ID<sub>D</sub> || ts<sub>2</sub>)
+  Generate current timestamp: ts<sub>auth</sub>
+  K<sub>GW-D</sub> = H(R<sub>D</sub>' || m<sub>new</sub>)
+  auth_token<sub>D</sub> = SE(K<sub>GW-AS</sub>, ID<sub>D</sub> || ID<sub>AS</sub> || K<sub>GW-D</sub> ||
+  ts<sub>auth</sub>)
+  Update session-based random: m<sub>D</sub> = m<sub>new</sub> (in ID<sub>D</sub>)
+end note
+
+AS -> GW : ID<sub>D</sub>, ID<sub>AS</sub>, auth_token<sub>D</sub>
+AS -> D  : (Ack, m<sup>H</sup>, ts<sub>2</sub>)
+
+note over GW
+  ID<sub>D</sub> || ID<sub>AS</sub> || K<sub>GW-D</sub> || ts<sub>auth</sub> =
+  SD(K<sub>GW-AS</sub>, auth_token<sub>D</sub>)
+  Check freshness of ts<sub>auth</sub>
+  Store {ID<sub>D</sub>, ID<sub>AS</sub>, K<sub>GW-D</sub>, ts<sub>auth</sub>}
+end note
+
+note over D
+  Check freshness of ts<sub>2</sub>
+  Update session-based random:
+  m<sub>D</sub> = m<sup>H</sup> ⊕ H(Y<sub>D</sub><sup>H</sup> || m<sub>D</sub> || R<sub>D</sub> || 
+  ID<sub>AS</sub> || ID<sub>D</sub> || ts<sub>2</sub>)
+  K<sub>GW-D</sub> = H(R<sub>D</sub> || m<sub>D</sub>)
+  Store K<sub>GW-D</sub>
+end note
+
+@enduml

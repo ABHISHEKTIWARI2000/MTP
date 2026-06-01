@@ -1,0 +1,3 @@
+../../../os/sys/critical.h:65:1:critical_enter	32	static
+../../../os/sys/critical.h:81:1:critical_exit	32	static
+../../../os/sys/atomic.c:42:1:atomic_generic_cas_uint8	48	static

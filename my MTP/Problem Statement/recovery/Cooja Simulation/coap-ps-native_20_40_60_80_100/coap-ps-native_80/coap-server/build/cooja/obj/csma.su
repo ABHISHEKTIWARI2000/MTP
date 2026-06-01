@@ -1,0 +1,7 @@
+../../../os/net/mac/csma/csma.c:54:1:init_sec	16	static
+../../../os/net/mac/csma/csma.c:66:1:send_packet	32	static
+../../../os/net/mac/csma/csma.c:75:1:input_packet	32	static
+../../../os/net/mac/csma/csma.c:124:1:on	16	static
+../../../os/net/mac/csma/csma.c:130:1:off	16	static
+../../../os/net/mac/csma/csma.c:136:1:init	32	static
+../../../os/net/mac/csma/csma.c:174:1:max_payload	48	static

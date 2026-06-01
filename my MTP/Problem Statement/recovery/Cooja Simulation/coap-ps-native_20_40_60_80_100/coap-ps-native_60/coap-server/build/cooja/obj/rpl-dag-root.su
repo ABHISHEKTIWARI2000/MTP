@@ -1,0 +1,5 @@
+../../../os/net/routing/rpl-lite/rpl-dag-root.c:54:1:rpl_dag_root_print_links	160	static
+../../../os/net/routing/rpl-lite/rpl-dag-root.c:76:1:set_global_address	48	static
+../../../os/net/routing/rpl-lite/rpl-dag-root.c:113:1:rpl_dag_root_set_prefix	32	static
+../../../os/net/routing/rpl-lite/rpl-dag-root.c:124:1:rpl_dag_root_start	48	static
+../../../os/net/routing/rpl-lite/rpl-dag-root.c:158:1:rpl_dag_root_is_root	16	static

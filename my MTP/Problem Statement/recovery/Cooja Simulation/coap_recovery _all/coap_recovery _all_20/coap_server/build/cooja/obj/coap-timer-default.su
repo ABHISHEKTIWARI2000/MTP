@@ -1,0 +1,5 @@
+../../../os/net/app-layer/coap/coap-timer-default.c:64:1:update_timer	32	static
+../../../os/net/app-layer/coap/coap-timer-default.c:86:1:process_thread_coap_timer_process	64	static
+../../../os/net/app-layer/coap/coap-timer-default.c:106:1:uptime	32	static
+../../../os/net/app-layer/coap/coap-timer-default.c:122:1:init	16	static
+../../../os/net/app-layer/coap/coap-timer-default.c:128:1:update	16	static

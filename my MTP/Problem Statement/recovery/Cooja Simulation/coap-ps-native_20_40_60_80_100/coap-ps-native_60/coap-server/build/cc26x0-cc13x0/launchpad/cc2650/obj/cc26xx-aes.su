@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-aes.c:50:1:cc26xx_aes_set_key	4	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-aes.c:56:1:encrypt_decrypt	48	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-aes.c:111:1:cc26xx_aes_encrypt	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-aes.c:117:1:cc26xx_aes_decrypt	0	static

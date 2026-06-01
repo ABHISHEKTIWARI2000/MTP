@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:76:1:power_and_clock	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:247:1:enable	32	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:186:1:lpm_drop_handler	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:265:1:cc26xx_uart_init	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:295:1:cc26xx_uart_write_byte	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:310:1:cc26xx_uart_set_input	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:344:1:cc26xx_uart_busy	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/cc26xx-uart.c:360:1:UART0IntHandler	16	static

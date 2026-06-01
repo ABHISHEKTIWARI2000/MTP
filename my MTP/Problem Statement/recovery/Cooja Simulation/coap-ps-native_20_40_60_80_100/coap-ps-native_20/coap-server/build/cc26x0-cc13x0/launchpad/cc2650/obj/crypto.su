@@ -1,0 +1,13 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:230:17:NOROM_CRYPTOAesLoadKey	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:266:17:NOROM_CRYPTOAesCbc	32	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:286:17:NOROM_CRYPTOAesCbcStatus	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:318:17:NOROM_CRYPTOAesEcb	32	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:337:17:NOROM_CRYPTOAesEcbStatus	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:422:17:NOROM_CRYPTOCcmAuthEncrypt	56	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:447:17:NOROM_CRYPTOCcmAuthEncryptStatus	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:463:17:NOROM_CRYPTOCcmAuthEncryptResultGet	32	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:501:17:NOROM_CRYPTOCcmInvAuthDecrypt	56	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:521:17:NOROM_CRYPTOCcmInvAuthDecryptStatus	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:536:17:NOROM_CRYPTOCcmInvAuthDecryptResultGet	40	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:579:13:NOROM_CRYPTODmaEnable	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/crypto.h:594:13:NOROM_CRYPTODmaDisable	0	static

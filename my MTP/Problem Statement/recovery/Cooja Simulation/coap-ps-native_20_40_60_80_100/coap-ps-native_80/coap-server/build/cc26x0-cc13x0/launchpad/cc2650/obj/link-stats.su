@@ -1,0 +1,8 @@
+../../../os/net/link-stats.c:301:1:periodic	8	static
+../../../os/net/link-stats.c:91:1:link_stats_from_lladdr	0	static
+../../../os/net/link-stats.c:98:1:link_stats_get_lladdr	0	static
+../../../os/net/link-stats.c:105:1:link_stats_is_fresh	8	static
+../../../os/net/link-stats.c:141:1:link_stats_packet_sent	16	static
+../../../os/net/link-stats.c:233:1:link_stats_input_callback	16	static
+../../../os/net/link-stats.c:317:1:link_stats_reset	16	static
+../../../os/net/link-stats.c:329:1:link_stats_init	16	static

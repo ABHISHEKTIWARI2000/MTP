@@ -1,0 +1,2 @@
+../../../arch/platform/cooja/dev/ip.c:45:1:doInterfaceActionsBeforeTick	16	static
+../../../arch/platform/cooja/dev/ip.c:50:1:add_pre_tick_action	16	static

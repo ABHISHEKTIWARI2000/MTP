@@ -1,0 +1,13 @@
+../../../os/sys/ctimer.h:150:1:ctimer_set	48	static
+../../../os/sys/ctimer.h:189:1:ctimer_start_time	32	static
+../../../os/lib/trickle-timer.c:82:1:wide_rand	32	static
+../../../os/lib/trickle-timer.c:98:1:max_imax	16	static
+../../../os/lib/trickle-timer.c:158:1:get_t	32	static
+../../../os/lib/trickle-timer.c:169:1:schedule_for_end	48	static
+../../../os/lib/trickle-timer.c:192:1:double_interval	64	static
+../../../os/lib/trickle-timer.c:259:1:fire	32	static
+../../../os/lib/trickle-timer.c:286:1:new_interval	32	static
+../../../os/lib/trickle-timer.c:306:1:trickle_timer_consistency	16	static
+../../../os/lib/trickle-timer.c:318:1:trickle_timer_inconsistency	32	static
+../../../os/lib/trickle-timer.c:334:1:trickle_timer_config	40	static
+../../../os/lib/trickle-timer.c:383:1:trickle_timer_set	64	static

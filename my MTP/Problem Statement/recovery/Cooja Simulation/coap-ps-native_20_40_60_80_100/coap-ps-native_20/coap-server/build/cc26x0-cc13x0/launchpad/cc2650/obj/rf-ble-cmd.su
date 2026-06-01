@@ -1,0 +1,12 @@
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:132:1:rf_ble_cmd_send	16	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:146:1:rf_ble_cmd_wait	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:158:1:rf_ble_cmd_setup_ble_mode	40	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:196:1:rf_ble_cmd_create_adv_cmd	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:223:1:rf_ble_cmd_create_adv_params	12	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:255:1:rf_ble_cmd_create_initiator_cmd	4	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:291:1:rf_ble_cmd_create_initiator_params	8	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:337:1:rf_ble_cmd_create_slave_cmd	4	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:376:1:rf_ble_cmd_create_slave_params	20	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:430:1:rf_ble_cmd_create_master_cmd	4	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:468:1:rf_ble_cmd_create_master_params	16	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/ble-hal/rf-ble-cmd.c:515:1:rf_ble_cmd_add_data_queue_entry	24	static

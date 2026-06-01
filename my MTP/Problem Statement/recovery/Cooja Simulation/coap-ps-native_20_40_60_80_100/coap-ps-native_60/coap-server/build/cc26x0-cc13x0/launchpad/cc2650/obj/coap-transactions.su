@@ -1,0 +1,5 @@
+../../../os/net/app-layer/coap/coap-transactions.c:80:1:coap_new_transaction	16	static
+../../../os/net/app-layer/coap/coap-transactions.c:98:1:coap_send_transaction	24	static
+../../../os/net/app-layer/coap/coap-transactions.c:63:1:coap_retransmit_transaction	0	static
+../../../os/net/app-layer/coap/coap-transactions.c:147:1:coap_clear_transaction	8	static
+../../../os/net/app-layer/coap/coap-transactions.c:159:1:coap_get_transaction_by_mid	0	static

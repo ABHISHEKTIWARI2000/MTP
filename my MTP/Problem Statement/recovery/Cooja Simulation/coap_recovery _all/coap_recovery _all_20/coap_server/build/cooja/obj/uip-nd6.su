@@ -1,0 +1,4 @@
+../../../os/net/ipv6/uip-nd6.c:126:1:extract_lladdr_from_llao_aligned	16	static
+../../../os/net/ipv6/uip-nd6.c:139:1:create_llao	32	static
+../../../os/net/ipv6/uip-nd6.c:173:1:ns_input	48	static
+../../../os/net/ipv6/uip-nd6.c:1086:1:uip_nd6_init	16	static

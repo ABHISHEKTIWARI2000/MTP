@@ -1,0 +1,8 @@
+../../../os/sys/ctimer.h:150:1:ctimer_set	48	static
+../../../os/net/ipv6/uip-packetqueue.c:14:1:packet_timedout	48	static
+../../../os/net/ipv6/uip-packetqueue.c:24:1:uip_packetqueue_new	16	static
+../../../os/net/ipv6/uip-packetqueue.c:31:1:uip_packetqueue_alloc	32	static
+../../../os/net/ipv6/uip-packetqueue.c:50:1:uip_packetqueue_free	32	static
+../../../os/net/ipv6/uip-packetqueue.c:61:1:uip_packetqueue_buf	16	static
+../../../os/net/ipv6/uip-packetqueue.c:67:1:uip_packetqueue_buflen	16	static
+../../../os/net/ipv6/uip-packetqueue.c:73:1:uip_packetqueue_set_buflen	16	static

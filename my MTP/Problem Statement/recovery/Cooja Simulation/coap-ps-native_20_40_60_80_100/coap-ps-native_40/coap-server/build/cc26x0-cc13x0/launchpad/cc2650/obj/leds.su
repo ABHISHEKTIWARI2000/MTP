@@ -1,0 +1,9 @@
+../../../os/dev/leds.c:125:1:leds_single_on	0	static
+../../../os/dev/leds.c:141:1:leds_single_off	0	static
+../../../os/dev/leds.c:157:1:leds_single_toggle	0	static
+../../../os/dev/leds.c:168:1:leds_on	0	static
+../../../os/dev/leds.c:186:1:leds_off	0	static
+../../../os/dev/leds.c:113:1:leds_init	16	static
+../../../os/dev/leds.c:204:1:leds_toggle	0	static
+../../../os/dev/leds.c:217:1:leds_set	8	static
+../../../os/dev/leds.c:224:1:leds_get	16	static

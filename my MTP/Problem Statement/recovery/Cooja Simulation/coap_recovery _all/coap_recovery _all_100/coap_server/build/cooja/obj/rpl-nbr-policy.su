@@ -1,0 +1,2 @@
+../../../os/net/routing/rpl-lite/rpl-nbr-policy.c:48:1:get_rank	48	static
+../../../os/net/routing/rpl-lite/rpl-nbr-policy.c:59:1:rpl_nbr_gc_get_worst	48	static

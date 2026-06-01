@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ddi.h:458:13:NOROM_DDI32RegWrite	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ddi.h:479:13:NOROM_DDI16BitWrite	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ddi.h:502:13:NOROM_DDI16BitfieldWrite	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ddi.h:520:17:NOROM_DDI16BitRead	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/ddi.h:541:17:NOROM_DDI16BitfieldRead	24	static

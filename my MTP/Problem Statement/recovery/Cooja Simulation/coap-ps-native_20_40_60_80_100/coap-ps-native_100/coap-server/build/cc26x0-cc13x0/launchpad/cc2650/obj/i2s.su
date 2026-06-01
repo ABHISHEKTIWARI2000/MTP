@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:271:13:NOROM_I2SEnable	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:344:13:NOROM_I2SAudioFormatConfigure	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:388:13:NOROM_I2SChannelConfigure	12	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:451:13:NOROM_I2SBufferConfig	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:506:13:NOROM_I2SPointerSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:478:13:NOROM_I2SPointerUpdate	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:808:13:NOROM_I2SSampleStampConfigure	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/i2s.h:821:17:NOROM_I2SSampleStampGet	0	static

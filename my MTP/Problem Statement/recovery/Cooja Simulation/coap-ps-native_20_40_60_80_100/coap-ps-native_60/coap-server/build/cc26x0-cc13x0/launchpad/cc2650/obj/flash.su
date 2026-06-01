@@ -1,0 +1,11 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:331:13:NOROM_FlashPowerModeSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:348:17:NOROM_FlashPowerModeGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:369:13:NOROM_FlashProtectionSet	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:385:17:NOROM_FlashProtectionGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:406:17:NOROM_FlashProtectionSave	24	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:688:17:NOROM_FlashSectorErase	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:722:17:NOROM_FlashProgram	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:741:13:NOROM_FlashEfuseReadRow	4	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/flash.h:759:13:NOROM_FlashDisableSectorsForWrite	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/../driverlib/rom.h:113:17:MemBusWrkAroundHapiProgramFlash	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/../driverlib/rom.h:117:17:MemBusWrkAroundHapiEraseSector	8	static

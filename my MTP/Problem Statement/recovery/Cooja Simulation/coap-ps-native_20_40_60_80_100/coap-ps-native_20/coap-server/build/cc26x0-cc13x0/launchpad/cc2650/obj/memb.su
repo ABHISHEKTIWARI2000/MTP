@@ -1,0 +1,5 @@
+../../../os/lib/memb.c:52:1:memb_init	8	static
+../../../os/lib/memb.c:59:1:memb_alloc	8	static
+../../../os/lib/memb.c:78:1:memb_free	4	static
+../../../os/lib/memb.c:101:1:memb_inmemb	0	static
+../../../os/lib/memb.c:108:1:memb_numfree	0	static

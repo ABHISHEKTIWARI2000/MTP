@@ -1,0 +1,4 @@
+../../../os/lib/ringbuf.h:90:1:ringbuf_init	16	static
+../../../os/dev/serial-line.c:64:1:serial_line_input_byte	32	static
+../../../os/dev/serial-line.c:87:1:process_thread_serial_line_process	64	static
+../../../os/dev/serial-line.c:132:1:serial_line_init	16	static

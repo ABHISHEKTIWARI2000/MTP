@@ -1,0 +1,12 @@
+../../../os/sys/ctimer.h:150:1:ctimer_set	48	static
+../../../os/sys/critical.h:65:1:critical_enter	32	static
+../../../os/sys/critical.h:81:1:critical_exit	32	static
+../../../os/dev/button-hal.c:78:1:duration_exceeded_callback	48	static
+../../../os/dev/button-hal.c:89:1:debounce_handler	48	static
+../../../os/dev/button-hal.c:136:1:press_release_handler	32	static
+../../../os/dev/button-hal.c:150:1:get_handler_by_port	16	static
+../../../os/dev/button-hal.c:176:1:button_hal_get_by_id	16	static
+../../../os/dev/button-hal.c:190:1:button_hal_get_by_index	16	static
+../../../os/dev/button-hal.c:200:1:button_hal_get_state	48	static
+../../../os/dev/button-hal.c:213:1:button_hal_init	48	static
+../../../os/dev/button-hal.c:256:1:process_thread_button_hal_process	80	static

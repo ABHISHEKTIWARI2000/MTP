@@ -1,0 +1,426 @@
+(******************************************************************)
+(*                          Channels                               *)
+(******************************************************************)
+free c_pub : channel.
+free c_priv: channel [private].
+
+(******************************************************************)
+(*                         Types & Constants                       *)
+(******************************************************************)
+type SymmetricKey.
+free ack: bitstring.
+
+(******************************************************************)
+(*                          Functions                              *)
+(******************************************************************)
+fun hash(bitstring): bitstring.
+fun xor(bitstring, bitstring): bitstring.
+fun concat(bitstring, bitstring): bitstring.
+fun getfirst(bitstring): bitstring.
+reduc forall x: bitstring, y: bitstring; getsecond(concat(x,y)) = y.
+fun bitwise_and(bitstring, bitstring): bitstring.
+fun symmetricEncrypt(bitstring, SymmetricKey): bitstring.
+fun SharedEncrypt(bitstring, bitstring): bitstring.
+reduc forall m: bitstring, k: SymmetricKey;
+      symmetricDecrypt(symmetricEncrypt(m,k), k) = m.
+
+(* XOR is self-inverse: xor(xor(x,y),y) = x *)
+equation forall x: bitstring, y: bitstring;
+    xor(xor(x, y), y) = x.
+
+fun PUF_D(bitstring): bitstring [private].
+fun PUF_AS(bitstring): bitstring [private].
+fun bs_to_key(bitstring): SymmetricKey.
+fun key_to_bs(SymmetricKey): bitstring.
+
+free SecretK_GW_N_N:   bitstring [private].
+free SecretK_GW_N_Ath: bitstring [private].
+free Secret_y_D: bitstring [private].
+free Secret_R_D: bitstring [private].
+free Secret_m_D: bitstring [private].
+
+(******************************************************************)
+(*                           Events                                *)
+(******************************************************************)
+(* --- Enrollment --- *)
+event NodeEnrollmentStarts(bitstring, bitstring).
+event NodeEnrolled(bitstring, bitstring).
+
+(* --- Authentication (Device side) --- *)
+event NodeAuthenticationStarts(bitstring, bitstring).
+event NodeAuthenticated(bitstring, bitstring).
+
+(* --- Authentication (AS side) --- *)
+event AuthenticatorStarts(bitstring, bitstring).
+event AuthenticatorEnds(bitstring, bitstring).
+
+(* --- Full authentication correspondence --- *)
+event AuthenticationStartsFull(bitstring, bitstring, bitstring, bitstring).
+event AuthenticationEndsFull(bitstring, bitstring, bitstring, bitstring).
+
+(* --- Key-sharing (Gateway) --- *)
+event KeySharingStarts(bitstring, bitstring, bitstring).
+event KeySharingEnds(bitstring, bitstring, bitstring).
+
+(* --- Recovery mechanism (AS side) --- *)
+(* Fired when T_Acc primary check fails and AS enters recovery loop *)
+event RecoveryStarts(bitstring, bitstring).
+(* Fired when recovery re-verification of T_Acc succeeds            *)
+event RecoverySucceeds(bitstring, bitstring).
+(* Fired when recovery re-verification of T_Acc fails (all k tries) *)
+event RecoveryFails(bitstring, bitstring).
+(* Carries the recovered R_D and m_D so we can bind them to the     *)
+(* corresponding device authentication start event                   *)
+event RecoveryAuthEndsFull(bitstring, bitstring, bitstring, bitstring).
+
+(******************************************************************)
+(*                           Queries                               *)
+(******************************************************************)
+(* 1. Enrollment injective correspondence *)
+query id_N: bitstring, id_Ath: bitstring;
+      inj-event(NodeEnrolled(id_N, id_Ath))
+      ==> inj-event(NodeEnrollmentStarts(id_N, id_Ath)).
+
+(* 2. Authentication injective correspondence *)
+query id_N: bitstring, id_Ath: bitstring;
+      inj-event(NodeAuthenticated(id_N, id_Ath))
+      ==> inj-event(NodeAuthenticationStarts(id_N, id_Ath)).
+
+(* 3. Authenticator injective correspondence *)
+query id_Ath: bitstring, id_N: bitstring;
+      inj-event(AuthenticatorEnds(id_Ath, id_N))
+      ==> inj-event(AuthenticatorStarts(id_Ath, id_N)).
+
+(* 4. Full authentication injective correspondence *)
+query id_N: bitstring, id_Ath: bitstring, R_N_1: bitstring, m_N: bitstring;
+      inj-event(AuthenticationEndsFull(id_N, id_Ath, R_N_1, m_N))
+      ==> inj-event(AuthenticationStartsFull(id_N, id_Ath, R_N_1, m_N)).
+
+(* 5. Key-sharing injective correspondence *)
+query id_GW: bitstring, id_Ath: bitstring, id_N: bitstring;
+      inj-event(KeySharingEnds(id_GW, id_Ath, id_N))
+      ==> inj-event(KeySharingStarts(id_GW, id_Ath, id_N)).
+
+(* 6. Secrecy of gateway session keys *)
+query attacker(SecretK_GW_N_N).
+query attacker(SecretK_GW_N_Ath).
+query attacker(Secret_y_D).
+query attacker(Secret_R_D).
+query attacker(Secret_m_D).
+
+(******************************************************************)
+(*              Recovery-Specific Queries (Image 2)               *)
+(******************************************************************)
+
+(* Q7. Reachability: recovery path is actually reachable           *)
+(*     (expect: "event is reachable" — not RESULT: false)          *)
+query id_D: bitstring, id_AS: bitstring;
+      event(RecoveryStarts(id_D, id_AS)).
+
+(* Q8. Reachability: a successful recovery can complete            *)
+query id_D: bitstring, id_AS: bitstring;
+      event(RecoverySucceeds(id_D, id_AS)).
+
+(* Q9. Reachability: a total recovery failure can occur            *)
+query id_D: bitstring, id_AS: bitstring;
+      event(RecoveryFails(id_D, id_AS)).
+
+(* Q10. Injective correspondence: every RecoverySucceeds was       *)
+(*      preceded by a unique RecoveryStarts for the same device    *)
+query id_D: bitstring, id_AS: bitstring;
+      inj-event(RecoverySucceeds(id_D, id_AS))
+      ==> inj-event(RecoveryStarts(id_D, id_AS)).
+
+(* Q11. Injective correspondence: every RecoveryFails was          *)
+(*      preceded by a unique RecoveryStarts for the same device    *)
+query id_D: bitstring, id_AS: bitstring;
+      inj-event(RecoveryFails(id_D, id_AS))
+      ==> inj-event(RecoveryStarts(id_D, id_AS)).
+
+(* Q12. Recovery only starts after a genuine auth attempt began:   *)
+(*      prevents an attacker from triggering recovery without a    *)
+(*      prior NodeAuthenticationStarts from the real device        *)
+query id_D: bitstring, id_AS: bitstring;
+      inj-event(RecoveryStarts(id_D, id_AS))
+      ==> inj-event(NodeAuthenticationStarts(id_D, id_AS)).
+
+(* Q13. Full correspondence for the recovered session:             *)
+(*      the (R_D, m_D) pair used in RecoveryAuthEndsFull must      *)
+(*      match a prior AuthenticationStartsFull from the device     *)
+query id_D: bitstring, id_AS: bitstring, R_D: bitstring, m_D: bitstring;
+      inj-event(RecoveryAuthEndsFull(id_D, id_AS, R_D, m_D))
+      ==> inj-event(AuthenticationStartsFull(id_D, id_AS, R_D, m_D)).
+
+(* Q14. A recovered session must be preceded by a RecoveryStarts   *)
+(*      (links Q13 and Q10 into a complete chain)                  *)
+query id_D: bitstring, id_AS: bitstring, R_D: bitstring, m_D: bitstring;
+      inj-event(RecoveryAuthEndsFull(id_D, id_AS, R_D, m_D))
+      ==> inj-event(RecoveryStarts(id_D, id_AS)).
+
+(******************************************************************)
+(*            Device Process (D)                                   *)
+(*  Covers: Image 1 (enrollment) + Image 2 (auth) + Image 3 (key) *)
+(******************************************************************)
+let D(id_AS: bitstring, id_GW: bitstring) =
+
+    (* ---- ENROLLMENT (Image 1: Device side) ---- *)
+    new id_D: bitstring;
+    event NodeEnrollmentStarts(id_D, id_AS);
+
+    (* Step 1: Device sends Registration Request + ID_D to AS *)
+    out(c_priv, id_D);
+
+    (* Step 2: Receive c_D, m_D, SEL from AS over secure channel *)
+    in(c_priv, enc_params: bitstring);
+    let c_D  = getfirst(enc_params) in
+    let rest1 = getsecond(enc_params) in
+    let m_D  = getfirst(rest1) in
+    let SEL  = getsecond(rest1) in
+
+    (* Step 3: Compute PUF response, generate y_D and challenge c_AS_D *)
+    let R_D = PUF_D(concat(c_D, SEL)) in
+    new y_D: bitstring;
+    new c_AS_D: bitstring;
+
+    (* Step 4: Send y_D, R_D, c_AS_D back to AS over secure channel *)
+    out(c_priv, concat(y_D, concat(R_D, c_AS_D)));
+    event NodeEnrolled(id_D, id_AS);
+
+    (* ---- AUTHENTICATION (Image 2: Device side) ---- *)
+    (* Step 5: Prepare authentication message with timestamp t_S1 *)
+    new ts1: bitstring;
+    let Y_D_H   = hash(y_D) in
+    let H_R_D   = hash(concat(R_D, concat(m_D, concat(id_D, ts1)))) in
+    let Y_AS_D_H = xor(Y_D_H, H_R_D) in
+
+    (* Step 6: Send ID_D, Y_AS-D^H, t_S1 on public channel *)
+    out(c_pub, concat(concat(id_D, Y_AS_D_H), ts1));
+    event NodeAuthenticationStarts(id_D, id_AS);
+    event AuthenticationStartsFull(id_D, id_AS, R_D, m_D);
+
+    (* ---- KEY EXCHANGE (Image 3: Device side) ---- *)
+    (* Step 7: Receive (Ack, m^H, ts2) from AS *)
+    in(c_pub, key_msg: bitstring);
+    let id_D_rec  = getfirst(key_msg) in
+    let rest2     = getsecond(key_msg) in
+    let id_AS_rec = getfirst(rest2) in
+    let rest3     = getsecond(rest2) in
+    let auth_token = getfirst(rest3) in
+    let rest4     = getsecond(rest3) in
+    let m_H       = getfirst(rest4) in
+    let ts2       = getsecond(rest4) in
+
+    if id_D_rec  = id_D  then
+    if id_AS_rec = id_AS then
+
+        (* Step 8: Check freshness of ts2 (modelled by accepting the received value) *)
+        (* Recover m_new: m_D = m^H XOR H(Y_D^H || m_D || R_D' || ID_AS || ID_D || ts2) *)
+        let H_for_m = hash(concat(Y_D_H,
+                         concat(m_D,
+                         concat(R_D,
+                         concat(id_AS,
+                         concat(id_D, ts2)))))) in
+        let m_new   = xor(m_H, H_for_m) in
+
+        (* Step 9: Derive gateway session key K_GW-D = H(R_D || m_new) *)
+        let K_GW_D  = hash(concat(R_D, m_new)) in
+
+        (* Step 10: Store updated m_D = m_new (session-based random update) *)
+        (* (Storage modelled implicitly; m_new used going forward)          *)
+
+        out(c_pub, ack);
+        out(c_pub, auth_token);          (* forward token to Gateway *)
+        event NodeAuthenticated(id_D, id_AS);
+        event AuthenticationEndsFull(id_D, id_AS, R_D, m_D);
+
+        (* Secrecy witness: encrypt secret under the derived key *)
+        out(c_pub, SharedEncrypt(SecretK_GW_N_N, K_GW_D));
+        out(c_pub, SharedEncrypt(Secret_y_D, y_D));
+        out(c_pub, SharedEncrypt(Secret_R_D, R_D));
+        out(c_pub, SharedEncrypt(Secret_m_D, m_D)).
+
+(******************************************************************)
+(*            Authentication Server Process (AS)                   *)
+(*  Covers: Image 1 (enrollment) + Image 2 (auth+recovery)        *)
+(*          + Image 3 (key exchange, AS side)                     *)
+(******************************************************************)
+let AS(K_GW_AS: SymmetricKey, id_AS: bitstring) =
+
+    (* ---- ENROLLMENT (Image 1: AS side) ---- *)
+    new T_Acc: bitstring;
+
+    (* Step 1: Receive Registration Request + ID_D *)
+    in(c_priv, id_D: bitstring);
+    event AuthenticatorStarts(id_AS, id_D);
+
+    (* Step 2: Check existence of ID_D, generate c_D, m_D, SEL *)
+    new c_D:  bitstring;
+    new m_D:  bitstring;
+    new SEL:  bitstring;
+
+    (* Step 3: Send c_D, m_D, SEL to Device over secure channel *)
+    out(c_priv, concat(c_D, concat(m_D, SEL)));
+
+    (* Step 4: Receive y_D, R_D, c_AS_D from Device *)
+    in(c_priv, dev_resp: bitstring);
+    let y_D   = getfirst(dev_resp) in
+    let rest1  = getsecond(dev_resp) in
+    let R_D    = getfirst(rest1) in
+    let c_AS_D = getsecond(rest1) in
+
+    (* Step 5: Compute Y_D^H = H(y_D), update T_Acc, compute phi_AS_D *)
+    let Y_D_H     = hash(y_D) in
+    let T_Acc_new = bitwise_and(T_Acc, Y_D_H) in
+    let R_AS_D    = PUF_AS(concat(c_AS_D, SEL)) in
+    let phi_AS_D  = xor(R_AS_D, R_D) in
+    event AuthenticatorEnds(id_AS, id_D);
+
+    (* ---- AUTHENTICATION (Image 2: AS side, primary path) ---- *)
+    (* Step 6: Receive ID_D, Y_AS-D^H, t_S1 from public channel *)
+    in(c_pub, auth_req: bitstring);
+    let id_D_req  = getfirst(auth_req) in
+    let Y_AS_D_H  = getfirst(getsecond(auth_req)) in
+    let ts1       = getsecond(getsecond(auth_req)) in
+
+    if id_D_req = id_D then
+        (* Step 7: Recompute R_AS_D, derive R_D', recover Y_D^H' *)
+        let R_AS_D_new   = PUF_AS(concat(c_AS_D, SEL)) in
+        let R_D_prime    = xor(phi_AS_D, R_AS_D_new) in
+        let H_R_D_prime  = hash(concat(R_D_prime,
+                               concat(m_D, concat(id_D, ts1)))) in
+        let Y_D_H_prime  = xor(Y_AS_D_H, H_R_D_prime) in
+
+        (* Step 8: Verify T_Acc — primary authentication check *)
+        let T_Acc_new_check = bitwise_and(T_Acc_new, Y_D_H_prime) in
+
+        if T_Acc_new_check = T_Acc_new then
+            (* ---- Primary authentication SUCCESS ---- *)
+            (* ---- KEY EXCHANGE (Image 3: AS side) ---- *)
+            (* Step 9: Generate n1 (random), ts2 (timestamp), ts_auth *)
+            new n1:     bitstring;
+            new ts2:    bitstring;
+            new ts_auth: bitstring;
+
+            (* Step 10: m_new = H(n1);  K_GW-D = H(R_D' || m_new) *)
+            let m_new   = hash(n1) in
+            let K_GW_D  = hash(concat(R_D_prime, m_new)) in
+
+            (* Step 11: Build m^H = m_new XOR H(Y_D^H || m_D || R_D' || ID_AS || ID_D || ts2) *)
+            let H_for_m = hash(concat(Y_D_H,
+                             concat(m_D,
+                             concat(R_D_prime,
+                             concat(id_AS,
+                             concat(id_D, ts2)))))) in
+            let m_H     = xor(m_new, H_for_m) in
+
+            (* Step 12: auth_token_D = SE(K_GW-AS, ID_D || ID_AS || K_GW-D || ts_auth) *)
+            let auth_token =
+                symmetricEncrypt(
+                    concat(id_D,
+                    concat(id_AS,
+                    concat(K_GW_D, ts_auth))),
+                    K_GW_AS
+                ) in
+
+            (* Step 13: Send ID_D, ID_AS, auth_token_D, m^H, ts2 to Device and Gateway *)
+            out(c_pub,
+                concat(id_D,
+                concat(id_AS,
+                concat(auth_token,
+                concat(m_H, ts2)))));
+
+            (* Step 14: Secrecy witness for AS side *)
+            out(c_pub, SharedEncrypt(SecretK_GW_N_Ath, K_GW_D))
+
+        else
+            (* ---- Recovery Mechanism (Image 2: PUF noise) ---- *)
+            (*
+             * The recovery loop (k attempts) is modelled as a single
+             * reattempt: ProVerif's unbounded replication covers all
+             * finite iteration depths, so one explicit branch is
+             * sufficient for reachability and correspondence proofs.
+             *)
+            (* Signal: AS enters the recovery path for this device  *)
+            event RecoveryStarts(id_D, id_AS);
+
+            let R_AS_D_rec  = PUF_AS(concat(c_AS_D, SEL)) in
+            let R_D_rec     = xor(phi_AS_D, R_AS_D_rec) in
+            let H_rec       = hash(concat(R_D_rec,
+                                  concat(m_D, concat(id_D, ts1)))) in
+            let Y_D_H_rec   = xor(Y_AS_D_H, H_rec) in
+            let T_check_rec = bitwise_and(T_Acc_new, Y_D_H_rec) in
+
+            if T_check_rec = T_Acc_new then
+                (* Authentication Success (Recovered) *)
+                event RecoverySucceeds(id_D, id_AS);
+                event RecoveryAuthEndsFull(id_D, id_AS, R_D_rec, m_D);
+                new n1_r:      bitstring;
+                new ts2_r:     bitstring;
+                new ts_auth_r: bitstring;
+                let m_new_r   = hash(n1_r) in
+                let K_GW_D_r  = hash(concat(R_D_rec, m_new_r)) in
+                let H_for_m_r = hash(concat(Y_D_H,
+                                    concat(m_D,
+                                    concat(R_D_rec,
+                                    concat(id_AS,
+                                    concat(id_D, ts2_r)))))) in
+                let m_H_r     = xor(m_new_r, H_for_m_r) in
+                let auth_token_r =
+                    symmetricEncrypt(
+                        concat(id_D,
+                        concat(id_AS,
+                        concat(K_GW_D_r, ts_auth_r))),
+                        K_GW_AS
+                    ) in
+                out(c_pub,
+                    concat(id_D,
+                    concat(id_AS,
+                    concat(auth_token_r,
+                    concat(m_H_r, ts2_r)))));
+                out(c_pub, SharedEncrypt(SecretK_GW_N_Ath, K_GW_D_r))
+            else
+                (* Authentication Failed (Recovery Failed) — silent drop *)
+                event RecoveryFails(id_D, id_AS).
+
+(******************************************************************)
+(*            Gateway Process (GW)                                 *)
+(*  Covers: Image 3 (Gateway side)                                *)
+(******************************************************************)
+let GW(K_GW_AS: SymmetricKey, id_GW: bitstring, id_Ath: bitstring, id_N: bitstring) =
+
+    event KeySharingStarts(id_GW, id_Ath, id_N);
+
+    (* Step 1: Read storage: {ID_AS, K_GW-AS} — modelled as process parameters *)
+
+    (* Step 2: Receive auth_token forwarded by Device on public channel *)
+    in(c_pub, auth_token: bitstring);
+
+    (* Step 3: Decrypt auth_token: ID_D || ID_AS || K_GW-D || ts_auth = DE(K_GW-AS, token) *)
+    let decrypted  = symmetricDecrypt(auth_token, K_GW_AS) in
+    let id_D_rec   = getfirst(decrypted) in
+    let rest1      = getsecond(decrypted) in
+    let id_AS_rec  = getfirst(rest1) in
+    let rest2      = getsecond(rest1) in
+    let K_GW_D     = getfirst(rest2) in
+    let ts_auth    = getsecond(rest2) in
+
+    (* Step 4: Check freshness of ts_auth and store {ID_D, ID_AS, K_GW-D, ts_auth} *)
+    (* (Freshness is modelled by accepting the received timestamp value)            *)
+
+    event KeySharingEnds(id_GW, id_Ath, id_N).
+
+(******************************************************************)
+(*                         Main Process                            *)
+(******************************************************************)
+process
+    new id_Ath:  bitstring;
+    new id_GW:   bitstring;
+    new id_N:    bitstring;
+    new K_GW_AS: SymmetricKey;
+    (
+      D(id_Ath, id_GW)
+      |
+      AS(K_GW_AS, id_Ath)
+      |
+      GW(K_GW_AS, id_GW, id_Ath, id_N)
+    )

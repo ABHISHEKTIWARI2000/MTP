@@ -1,0 +1,13 @@
+../../../os/net/queuebuf.c:274:1:queuebuf_load_to_ram	16	static
+../../../os/net/queuebuf.c:281:1:queuebuf_init	16	static
+../../../os/net/queuebuf.c:298:1:queuebuf_numfree	16	static
+../../../os/net/queuebuf.c:308:1:queuebuf_new_from_packetbuf	32	static
+../../../os/net/queuebuf.c:371:1:queuebuf_update_attr_from_packetbuf	48	static
+../../../os/net/queuebuf.c:383:1:queuebuf_update_from_packetbuf	48	static
+../../../os/net/queuebuf.c:396:1:queuebuf_free	32	static
+../../../os/net/queuebuf.c:420:1:queuebuf_to_packetbuf	48	static
+../../../os/net/queuebuf.c:430:1:queuebuf_dataptr	48	static
+../../../os/net/queuebuf.c:440:1:queuebuf_datalen	40	static
+../../../os/net/queuebuf.c:447:1:queuebuf_addr	48	static
+../../../os/net/queuebuf.c:454:1:queuebuf_attr	48	static
+../../../os/net/queuebuf.c:461:1:queuebuf_debug_print	16	static

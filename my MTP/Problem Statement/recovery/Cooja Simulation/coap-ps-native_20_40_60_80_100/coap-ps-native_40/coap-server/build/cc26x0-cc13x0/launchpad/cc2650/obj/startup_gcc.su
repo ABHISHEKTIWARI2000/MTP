@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/startup_files/startup_gcc.c:257:1:NmiSRHandler	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/startup_files/startup_gcc.c:275:1:FaultISRHandler	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/startup_files/startup_gcc.c:293:1:IntDefaultHandler	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/startup_files/startup_gcc.c:207:1:ResetISR	8	static

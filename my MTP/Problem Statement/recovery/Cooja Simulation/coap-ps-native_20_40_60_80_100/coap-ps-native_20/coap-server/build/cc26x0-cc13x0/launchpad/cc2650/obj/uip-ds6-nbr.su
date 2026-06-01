@@ -1,0 +1,14 @@
+../../../os/net/ipv6/uip-ds6-nbr.c:307:1:uip_ds6_nbr_rm	8	static
+../../../os/net/ipv6/uip-ds6-nbr.c:119:1:uip_ds6_neighbors_init	8	static
+../../../os/net/ipv6/uip-ds6-nbr.c:132:1:uip_ds6_nbr_add	16	static
+../../../os/net/ipv6/uip-ds6-nbr.c:347:1:uip_ds6_nbr_update_ll	64	static
+../../../os/net/ipv6/uip-ds6-nbr.c:415:1:uip_ds6_nbr_get_ipaddr	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:422:1:uip_ds6_nbr_get_ll	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:436:1:uip_ds6_nbr_num	16	static
+../../../os/net/ipv6/uip-ds6-nbr.c:459:1:uip_ds6_nbr_head	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:474:1:uip_ds6_nbr_next	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:497:1:uip_ds6_nbr_lookup	16	static
+../../../os/net/ipv6/uip-ds6-nbr.c:512:1:uip_ds6_nbr_ll_lookup	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:535:1:uip_ds6_nbr_ipaddr_from_lladdr	0	static
+../../../os/net/ipv6/uip-ds6-nbr.c:543:1:uip_ds6_nbr_lladdr_from_ipaddr	8	static
+../../../os/net/ipv6/uip-ds6-nbr.c:564:1:uip_ds6_link_callback	0	static

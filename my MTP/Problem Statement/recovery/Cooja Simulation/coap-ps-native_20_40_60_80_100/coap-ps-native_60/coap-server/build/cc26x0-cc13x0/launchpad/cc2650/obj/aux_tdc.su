@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_tdc.h:381:13:NOROM_AUXTDCConfigSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_tdc.h:506:17:NOROM_AUXTDCMeasurementDone	0	static

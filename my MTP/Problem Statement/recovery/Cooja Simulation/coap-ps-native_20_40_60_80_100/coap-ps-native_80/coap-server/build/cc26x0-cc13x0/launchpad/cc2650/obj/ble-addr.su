@@ -1,0 +1,3 @@
+../../../arch/cpu/cc26x0-cc13x0/./ble-addr.c:47:1:ble_addr_cpy_to	0	static
+../../../arch/cpu/cc26x0-cc13x0/./ble-addr.c:58:1:ble_addr_to_eui64	4	static
+../../../arch/cpu/cc26x0-cc13x0/./ble-addr.c:73:1:ble_eui64_addr_cpy_to	16	static

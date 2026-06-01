@@ -1,0 +1,8 @@
+../../../os/sys/ctimer.c:58:1:process_thread_ctimer_process	24	static
+../../../os/sys/ctimer.c:86:1:ctimer_init	0	static
+../../../os/sys/ctimer.c:93:1:ctimer_set_with_process	16	static
+../../../os/sys/ctimer.c:112:1:ctimer_reset	16	static
+../../../os/sys/ctimer.c:124:1:ctimer_reset_with_new_interval	16	static
+../../../os/sys/ctimer.c:138:1:ctimer_restart	16	static
+../../../os/sys/ctimer.c:150:1:ctimer_stop	8	static
+../../../os/sys/ctimer.c:162:1:ctimer_expired	8	static

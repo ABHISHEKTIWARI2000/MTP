@@ -1,0 +1,8 @@
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:193:1:rf_ble_get_tx_power	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:205:1:rf_ble_set_tx_power	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:219:1:rf_ble_beacond_config	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:240:1:rf_ble_beacond_start	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:262:1:rf_ble_is_active	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:268:1:rf_ble_beacond_stop	0	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:308:1:rf_ble_beacon_single	72	static
+../../../arch/cpu/cc26x0-cc13x0/rf-core/rf-ble.c:412:1:process_thread_rf_ble_beacon_process	24	static

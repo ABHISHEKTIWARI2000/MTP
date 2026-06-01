@@ -1,0 +1,14 @@
+../../../os/lib/sha-256.c:255:1:init	4	static
+../../../os/lib/sha-256.c:337:1:restore_checkpoint	0	static
+../../../os/lib/sha-256.c:331:1:create_checkpoint	0	static
+../../../os/lib/sha-256.c:164:1:transform	424	static
+../../../os/lib/sha-256.c:274:1:update	24	static
+../../../os/lib/sha-256.c:317:1:finalize	16	static
+../../../os/lib/sha-256.c:343:1:sha_256_hash	16	static
+../../../os/lib/sha-256.c:352:1:sha_256_hmac_init	128	static
+../../../os/lib/sha-256.c:377:1:sha_256_hmac_update	0	static
+../../../os/lib/sha-256.c:383:1:sha_256_hmac_finish	16	static
+../../../os/lib/sha-256.c:394:1:sha_256_hmac	24	static
+../../../os/lib/sha-256.c:404:1:sha_256_hkdf_extract	24	static
+../../../os/lib/sha-256.c:412:1:sha_256_hkdf_expand	88	static
+../../../os/lib/sha-256.c:440:1:sha_256_hkdf	64	static

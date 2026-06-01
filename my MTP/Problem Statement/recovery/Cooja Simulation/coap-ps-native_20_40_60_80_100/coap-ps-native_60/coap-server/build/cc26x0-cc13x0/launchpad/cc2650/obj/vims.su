@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/vims.h:150:13:NOROM_VIMSConfigure	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/vims.h:207:13:NOROM_VIMSModeSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/vims.h:226:17:NOROM_VIMSModeGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/vims.h:280:13:NOROM_VIMSModeSafeSet	4	static

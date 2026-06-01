@@ -1,0 +1,4 @@
+../../../os/sys/critical.h:65:1:critical_enter	32	static
+../../../os/sys/critical.h:81:1:critical_exit	32	static
+../../../os/sys/mutex.c:45:1:mutex_generic_try_lock	48	static
+../../../os/sys/mutex.c:61:1:mutex_generic_unlock	48	static

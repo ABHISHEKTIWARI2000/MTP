@@ -1,0 +1,4 @@
+../../../arch/platform/cooja/sys/cooja_mt.c:66:1:cooja_mt_init	128	static
+../../../arch/platform/cooja/sys/cooja_mt.c:100:1:cooja_mt_start	48	static
+../../../arch/platform/cooja/sys/cooja_mt.c:116:1:cooja_mt_exec	32	static
+../../../arch/platform/cooja/sys/cooja_mt.c:132:1:cooja_mt_yield	16	static

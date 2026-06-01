@@ -1,0 +1,4 @@
+../../../os/net/mac/csma/csma-output.c:324:1:tx_done	40	static
+../../../os/net/mac/csma/csma-output.c:258:1:transmit_from_queue	56	static
+../../../os/net/mac/csma/csma-output.c:442:1:csma_output_packet	32	static
+../../../os/net/mac/csma/csma-output.c:522:1:csma_output_init	8	static

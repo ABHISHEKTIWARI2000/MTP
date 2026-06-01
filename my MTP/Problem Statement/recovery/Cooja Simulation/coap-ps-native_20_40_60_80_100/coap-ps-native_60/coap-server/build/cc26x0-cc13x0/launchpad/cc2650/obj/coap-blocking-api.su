@@ -1,0 +1,2 @@
+../../../os/net/app-layer/coap/coap-blocking-api.c:61:1:coap_blocking_request_callback	0	static
+../../../os/net/app-layer/coap/coap-blocking-api.c:69:1:coap_blocking_request	32	static

@@ -1,0 +1,13 @@
+../../../os/net/mac/framer/frame802154.c:93:1:addr_len	16	static
+../../../os/net/mac/framer/frame802154.c:124:1:frame802154_get_pan_id	16	static
+../../../os/net/mac/framer/frame802154.c:131:1:frame802154_set_pan_id	16	static
+../../../os/net/mac/framer/frame802154.c:139:1:frame802154_has_panid	16	static
+../../../os/net/mac/framer/frame802154.c:206:1:frame802154_check_dest_panid	64	static
+../../../os/net/mac/framer/frame802154.c:225:1:frame802154_is_broadcast_addr	16	static
+../../../os/net/mac/framer/frame802154.c:238:1:frame802154_extract_linkaddr	64	static
+../../../os/net/mac/framer/frame802154.c:289:1:field_len	48	static
+../../../os/net/mac/framer/frame802154.c:353:1:frame802154_hdrlen	48	static
+../../../os/net/mac/framer/frame802154.c:361:1:frame802154_create_fcf	16	static
+../../../os/net/mac/framer/frame802154.c:387:1:frame802154_create	64	static
+../../../os/net/mac/framer/frame802154.c:463:1:frame802154_parse_fcf	64	static
+../../../os/net/mac/framer/frame802154.c:494:1:frame802154_parse	96	static

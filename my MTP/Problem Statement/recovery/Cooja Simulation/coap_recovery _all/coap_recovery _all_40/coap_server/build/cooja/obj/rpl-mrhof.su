@@ -1,0 +1,10 @@
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:108:1:reset	16	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:114:1:nbr_link_metric	48	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:121:1:link_metric_to_rank	16	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:132:1:nbr_path_cost	64	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:162:1:rank_via_nbr	48	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:179:1:nbr_has_usable_link	48	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:187:1:nbr_is_acceptable_parent	48	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:195:1:within_hysteresis	48	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:210:1:best_parent	64	static
+../../../os/net/routing/rpl-lite/rpl-mrhof.c:240:1:update_metric_container	16	static

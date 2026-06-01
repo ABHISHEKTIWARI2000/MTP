@@ -1,0 +1,5 @@
+../../../os/sys/energest.h:125:1:energest_type_time	16	static
+../../../os/sys/energest.h:137:1:energest_on	32	static
+../../../os/sys/energest.c:51:1:energest_init	32	static
+../../../os/sys/energest.c:62:1:energest_flush	32	static
+../../../os/sys/energest.c:77:1:energest_get_total_time	24	static

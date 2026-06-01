@@ -1,0 +1,10 @@
+../../../os/lib/dbl-circ-list.c:54:1:dbl_circ_list_init	0	static
+../../../os/lib/dbl-circ-list.c:60:1:dbl_circ_list_head	0	static
+../../../os/lib/dbl-circ-list.c:66:1:dbl_circ_list_tail	0	static
+../../../os/lib/dbl-circ-list.c:80:1:dbl_circ_list_remove	0	static
+../../../os/lib/dbl-circ-list.c:111:1:dbl_circ_list_add_head	16	static
+../../../os/lib/dbl-circ-list.c:140:1:dbl_circ_list_add_tail	16	static
+../../../os/lib/dbl-circ-list.c:168:1:dbl_circ_list_add_after	16	static
+../../../os/lib/dbl-circ-list.c:184:1:dbl_circ_list_add_before	16	static
+../../../os/lib/dbl-circ-list.c:205:1:dbl_circ_list_length	0	static
+../../../os/lib/dbl-circ-list.c:222:1:dbl_circ_list_is_empty	0	static

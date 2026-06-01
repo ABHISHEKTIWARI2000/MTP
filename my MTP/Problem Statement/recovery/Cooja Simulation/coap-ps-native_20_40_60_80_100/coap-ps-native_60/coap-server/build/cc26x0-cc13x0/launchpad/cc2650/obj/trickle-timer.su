@@ -1,0 +1,7 @@
+../../../os/lib/trickle-timer.c:259:1:fire	24	static
+../../../os/lib/trickle-timer.c:192:1:double_interval	32	static
+../../../os/lib/trickle-timer.c:286:1:new_interval	32	static
+../../../os/lib/trickle-timer.c:306:1:trickle_timer_consistency	0	static
+../../../os/lib/trickle-timer.c:318:1:trickle_timer_inconsistency	0	static
+../../../os/lib/trickle-timer.c:334:1:trickle_timer_config	12	static
+../../../os/lib/trickle-timer.c:383:1:trickle_timer_set	16	static

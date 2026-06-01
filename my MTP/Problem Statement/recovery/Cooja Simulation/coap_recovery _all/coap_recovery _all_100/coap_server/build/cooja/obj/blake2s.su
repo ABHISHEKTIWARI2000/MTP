@@ -1,0 +1,5 @@
+../../../os/lib/blake2s.c:42:13:blake2s_compress	352	static
+../../../os/lib/blake2s.c:91:5:blake2s_init	64	static
+../../../os/lib/blake2s.c:120:6:blake2s_update	64	static
+../../../os/lib/blake2s.c:140:6:blake2s_final	48	static
+../../../os/lib/blake2s.c:161:5:blake2s	192	static

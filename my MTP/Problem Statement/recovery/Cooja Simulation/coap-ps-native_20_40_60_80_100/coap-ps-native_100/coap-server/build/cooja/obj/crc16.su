@@ -1,0 +1,2 @@
+../../../os/lib/crc16.c:47:1:crc16_add	16	static
+../../../os/lib/crc16.c:66:1:crc16_data	48	static

@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/contiki-watchdog.c:112:1:watchdog_init	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/contiki-watchdog.c:121:1:watchdog_start	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/contiki-watchdog.c:136:1:watchdog_periodic	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/contiki-watchdog.c:146:1:watchdog_stop	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/contiki-watchdog.c:159:1:watchdog_reboot	8	static

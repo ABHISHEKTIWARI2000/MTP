@@ -1,0 +1,4 @@
+../../../os/net/mac/framer/nullframer.c:51:1:is_broadcast_addr	16	static
+../../../os/net/mac/framer/nullframer.c:64:1:hdr_length	16	static
+../../../os/net/mac/framer/nullframer.c:71:1:create	16	static
+../../../os/net/mac/framer/nullframer.c:78:1:parse	112	static

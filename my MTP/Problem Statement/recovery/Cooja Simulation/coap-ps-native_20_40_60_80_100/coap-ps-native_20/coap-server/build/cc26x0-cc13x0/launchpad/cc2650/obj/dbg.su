@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/./dbg.c:37:1:dbg_putchar	8	static
+../../../arch/cpu/cc26x0-cc13x0/./dbg.c:44:1:dbg_send_bytes	16	static

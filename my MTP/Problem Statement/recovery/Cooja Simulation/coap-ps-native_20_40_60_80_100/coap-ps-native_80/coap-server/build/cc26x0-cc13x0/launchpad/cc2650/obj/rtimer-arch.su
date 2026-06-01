@@ -1,0 +1,3 @@
+../../../arch/cpu/cc26x0-cc13x0/./rtimer-arch.c:54:1:rtimer_arch_init	0	static
+../../../arch/cpu/cc26x0-cc13x0/./rtimer-arch.c:66:1:rtimer_arch_schedule	0	static
+../../../arch/cpu/cc26x0-cc13x0/./rtimer-arch.c:81:1:rtimer_arch_now	0	static

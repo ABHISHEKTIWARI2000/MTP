@@ -1,0 +1,11 @@
+../../../os/net/ipv6/psock.c:71:1:buf_setup	16	static
+../../../os/net/ipv6/psock.c:79:1:buf_bufdata	48	static
+../../../os/net/ipv6/psock.c:107:1:buf_bufto	16	static
+../../../os/net/ipv6/psock.c:131:1:data_is_sent_and_acked	32	static
+../../../os/net/ipv6/psock.c:158:1:psock_send	64	static
+../../../os/net/ipv6/psock.c:191:1:psock_generator_send	64	static
+../../../os/net/ipv6/psock.c:226:1:psock_datalen	16	static
+../../../os/net/ipv6/psock.c:232:1:psock_newdata	16	static
+../../../os/net/ipv6/psock.c:251:1:psock_readto	48	static
+../../../os/net/ipv6/psock.c:278:1:psock_readbuf_len	48	static
+../../../os/net/ipv6/psock.c:308:1:psock_init	40	static

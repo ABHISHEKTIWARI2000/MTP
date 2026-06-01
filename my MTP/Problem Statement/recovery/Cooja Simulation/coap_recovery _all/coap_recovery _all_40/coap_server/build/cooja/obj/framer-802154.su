@@ -1,0 +1,5 @@
+../../../os/net/mac/framer/framer-802154.c:52:1:create_frame	128	static
+../../../os/net/mac/framer/framer-802154.c:99:1:framer_802154_setup_params	48	static
+../../../os/net/mac/framer/framer-802154.c:191:1:hdr_length	16	static
+../../../os/net/mac/framer/framer-802154.c:197:1:create	16	static
+../../../os/net/mac/framer/framer-802154.c:203:1:parse	128	static

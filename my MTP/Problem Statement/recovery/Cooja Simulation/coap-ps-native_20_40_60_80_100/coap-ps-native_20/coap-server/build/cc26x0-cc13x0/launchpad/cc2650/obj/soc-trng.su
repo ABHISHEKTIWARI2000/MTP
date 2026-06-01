@@ -1,0 +1,7 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:102:1:power_up	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:123:1:request	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:257:1:process_thread_soc_trng_process	24	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:143:1:soc_trng_rand_synchronous	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:189:1:soc_trng_rand_asynchronous	56	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:283:1:TRNGIntHandler	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/soc-trng.c:296:1:soc_trng_init	0	static

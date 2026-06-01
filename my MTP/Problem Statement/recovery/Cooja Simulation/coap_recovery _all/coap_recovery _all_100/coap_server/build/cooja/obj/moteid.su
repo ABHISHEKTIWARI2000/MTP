@@ -1,0 +1,2 @@
+../../../arch/platform/cooja/dev/moteid.c:45:1:doInterfaceActionsBeforeTick	80	dynamic,bounded
+../../../arch/platform/cooja/dev/moteid.c:61:1:add_pre_tick_action	16	static

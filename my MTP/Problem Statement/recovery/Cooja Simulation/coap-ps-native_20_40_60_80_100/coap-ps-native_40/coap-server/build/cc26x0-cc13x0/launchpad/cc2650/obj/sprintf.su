@@ -1,0 +1,2 @@
+../../../os/lib/dbg-io/sprintf.c:40:1:buffer_str	16	static
+/usr/include/newlib/stdio.h:244:5:sprintf	28	static

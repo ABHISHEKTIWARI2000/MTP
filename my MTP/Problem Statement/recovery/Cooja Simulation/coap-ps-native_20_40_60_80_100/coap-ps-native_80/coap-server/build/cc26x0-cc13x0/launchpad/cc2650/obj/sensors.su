@@ -1,0 +1,5 @@
+../../../os/lib/sensors.c:100:1:process_thread_sensors_process	24	static
+../../../os/lib/sensors.c:64:1:sensors_first	0	static
+../../../os/lib/sensors.c:70:1:sensors_next	8	static
+../../../os/lib/sensors.c:76:1:sensors_changed	4	static
+../../../os/lib/sensors.c:83:1:sensors_find	32	static

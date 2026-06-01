@@ -1,0 +1,9 @@
+../../../os/lib/list.h:152:1:list_init	16	static
+../../../os/lib/list.h:169:1:list_head	16	static
+../../../os/dev/gpio-hal.c:55:1:gpio_hal_register_handler	32	static
+../../../os/dev/gpio-hal.c:79:1:gpio_hal_event_handler	48	static
+../../../os/dev/gpio-hal.c:95:1:gpio_hal_init	16	static
+../../../os/dev/gpio-hal.c:104:1:gpio_hal_arch_port_toggle_pin	32	static
+../../../os/dev/gpio-hal.c:110:1:gpio_hal_arch_port_toggle_pins	32	static
+../../../os/dev/gpio-hal.c:116:1:gpio_hal_arch_no_port_toggle_pin	32	static
+../../../os/dev/gpio-hal.c:128:1:gpio_hal_arch_no_port_toggle_pins	32	static

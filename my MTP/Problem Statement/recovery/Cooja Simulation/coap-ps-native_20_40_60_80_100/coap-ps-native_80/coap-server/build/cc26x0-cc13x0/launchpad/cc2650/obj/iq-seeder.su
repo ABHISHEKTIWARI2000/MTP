@@ -1,0 +1,2 @@
+../../../os/lib/iq-seeder.c:113:1:seed_16_bytes	88	static
+../../../os/lib/iq-seeder.c:148:1:iq_seeder_seed	40	static

@@ -1,0 +1,6 @@
+../../../os/net/ipv6/ip64-addr.c:61:1:ip64_addr_copy4	0	static
+../../../os/net/ipv6/ip64-addr.c:67:1:ip64_addr_copy6	4	static
+../../../os/net/ipv6/ip64-addr.c:73:1:ip64_addr_4to6	8	static
+../../../os/net/ipv6/ip64-addr.c:96:1:ip64_addr_6to4	16	static
+../../../os/net/ipv6/ip64-addr.c:123:1:ip64_addr_is_ip64	8	static
+../../../os/net/ipv6/ip64-addr.c:129:1:ip64_addr_set_prefix	4	static

@@ -1,0 +1,4 @@
+../../../os/net/app-layer/coap/coap.h:216:1:coap_get_src_endpoint	16	static
+../../../os/net/app-layer/coap/coap-separate.c:68:1:coap_separate_reject	16	static
+../../../os/net/app-layer/coap/coap-separate.c:91:1:coap_separate_accept	336	static
+../../../os/net/app-layer/coap/coap-separate.c:142:1:coap_separate_resume	48	static

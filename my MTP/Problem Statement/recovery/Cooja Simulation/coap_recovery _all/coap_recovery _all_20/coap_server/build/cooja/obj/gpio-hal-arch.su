@@ -1,0 +1,17 @@
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:54:1:gpio_hal_arch_register_pin_callback	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:64:1:set_pin_state	32	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:77:1:gpio_hal_arch_init	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:85:1:gpio_hal_arch_no_port_interrupt_enable	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:98:1:gpio_hal_arch_no_port_interrupt_disable	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:111:1:gpio_hal_arch_no_port_pin_cfg_set	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:123:1:gpio_hal_arch_no_port_pin_cfg_get	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:135:1:gpio_hal_arch_no_port_pin_set_input	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:146:1:gpio_hal_arch_no_port_pin_set_output	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:157:1:gpio_hal_arch_no_port_set_pin	32	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:164:1:gpio_hal_arch_no_port_clear_pin	32	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:171:1:gpio_hal_arch_no_port_read_pin	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:183:1:gpio_hal_arch_no_port_write_pin	32	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:190:1:gpio_hal_arch_no_port_set_pins	48	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:204:1:gpio_hal_arch_no_port_clear_pins	48	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:218:1:gpio_hal_arch_no_port_read_pins	16	static
+../../../arch/platform/cooja/dev/gpio-hal-arch.c:232:1:gpio_hal_arch_no_port_write_pins	48	static

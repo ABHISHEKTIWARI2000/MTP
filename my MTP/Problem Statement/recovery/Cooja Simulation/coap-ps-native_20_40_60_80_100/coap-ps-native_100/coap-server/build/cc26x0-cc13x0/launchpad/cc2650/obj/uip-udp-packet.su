@@ -1,0 +1,2 @@
+../../../os/net/ipv6/uip-udp-packet.c:51:1:uip_udp_packet_send	8	static
+../../../os/net/ipv6/uip-udp-packet.c:80:1:uip_udp_packet_sendto	48	static

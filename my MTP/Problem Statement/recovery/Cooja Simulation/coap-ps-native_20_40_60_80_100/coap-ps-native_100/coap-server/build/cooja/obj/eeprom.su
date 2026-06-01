@@ -1,0 +1,2 @@
+../../../arch/platform/cooja/dev/eeprom.c:43:1:eeprom_read	48	static
+../../../arch/platform/cooja/dev/eeprom.c:62:1:eeprom_write	48	static

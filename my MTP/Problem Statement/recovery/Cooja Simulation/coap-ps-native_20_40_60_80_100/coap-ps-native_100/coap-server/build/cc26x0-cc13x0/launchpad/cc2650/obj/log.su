@@ -1,0 +1,10 @@
+../../../os/sys/log.c:93:1:log_6addr	48	static
+../../../os/sys/log.c:101:1:log_6addr_compact_snprint	16	static
+../../../os/sys/log.c:123:1:log_6addr_compact	16	static
+../../../os/sys/log.c:132:1:log_lladdr	24	static
+../../../os/sys/log.c:149:1:log_lladdr_compact	8	static
+../../../os/sys/log.c:167:1:log_bytes	16	static
+../../../os/sys/log.c:180:1:log_string	16	static
+../../../os/sys/log.c:193:1:log_set_level	24	static
+../../../os/sys/log.c:208:1:log_get_level	24	static
+../../../os/sys/log.c:224:1:log_level_to_str	0	static

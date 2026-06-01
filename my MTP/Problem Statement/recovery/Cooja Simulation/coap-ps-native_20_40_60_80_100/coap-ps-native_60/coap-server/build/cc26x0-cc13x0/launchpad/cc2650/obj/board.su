@@ -1,0 +1,2 @@
+../../../arch/platform/cc26x0-cc13x0/launchpad/board.c:50:1:wakeup_handler	8	static
+../../../arch/platform/cc26x0-cc13x0/launchpad/board.c:80:1:board_init	96	static

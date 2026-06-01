@@ -1,0 +1,4 @@
+../../../arch/cpu/cc26x0-cc13x0/dev/aux-ctrl.c:44:1:aux_ctrl_register_consumer	16	static
+../../../arch/cpu/cc26x0-cc13x0/dev/aux-ctrl.c:75:1:aux_ctrl_power_up	0	static
+../../../arch/cpu/cc26x0-cc13x0/dev/aux-ctrl.c:87:1:aux_ctrl_power_down	8	static
+../../../arch/cpu/cc26x0-cc13x0/dev/aux-ctrl.c:61:1:aux_ctrl_unregister_consumer	16	static

@@ -1,0 +1,3 @@
+../../../os/net/netstack.c:48:1:netstack_process_ip_callback	16	static
+../../../os/net/netstack.c:72:1:netstack_ip_packet_processor_add	0	static
+../../../os/net/netstack.c:80:1:uip_ds6_ip_packet_processor_rm	0	static

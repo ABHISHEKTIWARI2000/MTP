@@ -1,0 +1,5 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_timer.h:259:13:NOROM_AUXTimerConfigure	8	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_timer.h:279:13:NOROM_AUXTimerStart	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_timer.h:297:13:NOROM_AUXTimerStop	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_timer.h:403:13:NOROM_AUXTimerPrescaleSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aux_timer.h:436:17:NOROM_AUXTimerPrescaleGet	0	static

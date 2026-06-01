@@ -1,0 +1,2 @@
+../../../os/lib/random.c:39:1:random_init	32	static
+../../../os/lib/random.c:45:1:random_rand	16	static

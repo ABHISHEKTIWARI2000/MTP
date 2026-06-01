@@ -1,0 +1,2 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/setup.c:269:1:TrimAfterColdResetWakeupFromShutDown	16	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/setup.h:95:13:NOROM_SetupTrimDevice	16	static

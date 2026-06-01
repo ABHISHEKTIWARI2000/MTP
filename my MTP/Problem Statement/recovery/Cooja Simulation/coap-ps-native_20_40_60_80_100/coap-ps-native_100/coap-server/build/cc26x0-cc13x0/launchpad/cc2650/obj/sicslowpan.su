@@ -1,0 +1,12 @@
+../../../os/net/ipv6/sicslowpan.c:2130:1:sicslowpan_init	0	static
+../../../os/net/ipv6/sicslowpan.c:471:1:set_packet_attrs	8	static
+../../../os/net/ipv6/sicslowpan.c:585:1:compress_addr_64	8	static
+../../../os/net/ipv6/sicslowpan.c:1533:1:packet_sent	16	static
+../../../os/net/ipv6/sicslowpan.c:309:1:store_fragment	24	static
+../../../os/net/ipv6/sicslowpan.c:611:1:uncompress_addr	32	static
+../../../os/net/ipv6/sicslowpan.c:1583:1:fragment_copy_payload_and_send	16	static
+../../../os/net/ipv6/sicslowpan.c:1626:1:output	64	static
+../../../os/net/ipv6/sicslowpan.c:339:1:add_fragment	40	static
+../../../os/net/ipv6/sicslowpan.c:1853:1:input	96	static
+../../../os/net/ipv6/sicslowpan.c:459:1:netstack_sniffer_add	0	static
+../../../os/net/ipv6/sicslowpan.c:465:1:netstack_sniffer_remove	0	static

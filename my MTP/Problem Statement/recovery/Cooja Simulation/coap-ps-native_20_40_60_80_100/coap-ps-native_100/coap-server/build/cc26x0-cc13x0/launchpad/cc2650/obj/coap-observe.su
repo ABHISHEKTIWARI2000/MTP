@@ -1,0 +1,9 @@
+../../../os/net/app-layer/coap/coap-observe.c:95:1:coap_remove_observer	8	static
+../../../os/net/app-layer/coap/coap-observe.c:105:1:coap_remove_observer_by_client	24	static
+../../../os/net/app-layer/coap/coap-observe.c:124:1:coap_remove_observer_by_token	32	static
+../../../os/net/app-layer/coap/coap-observe.c:144:1:coap_remove_observer_by_uri	32	static
+../../../os/net/app-layer/coap/coap-observe.c:164:1:coap_remove_observer_by_mid	32	static
+../../../os/net/app-layer/coap/coap-observe.c:191:1:coap_notify_observers_sub	424	static
+../../../os/net/app-layer/coap/coap-observe.c:184:1:coap_notify_observers	0	static
+../../../os/net/app-layer/coap/coap-observe.c:310:1:coap_observe_handler	40	static
+../../../os/net/app-layer/coap/coap-observe.c:359:1:coap_has_observers	16	static

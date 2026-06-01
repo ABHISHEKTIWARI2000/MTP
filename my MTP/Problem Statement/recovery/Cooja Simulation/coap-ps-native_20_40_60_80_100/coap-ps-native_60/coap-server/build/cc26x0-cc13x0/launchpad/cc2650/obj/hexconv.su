@@ -1,0 +1,3 @@
+../../../os/lib/hexconv.c:57:1:hexconv_hexlify	12	static
+../../../os/lib/hexconv.c:70:1:hexconv_unhexlify	20	static
+../../../os/lib/hexconv.c:91:1:hexconv_print	16	static

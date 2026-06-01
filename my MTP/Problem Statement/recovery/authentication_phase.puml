@@ -1,0 +1,65 @@
+@startuml
+title Authentication Phase
+skinparam sequence {
+    ArrowColor #333333
+    ActorBorderColor #040404
+    ParticipantBorderColor #000000
+    ParticipantBackgroundColor #ffffff
+    NoteBackgroundColor #ffffff
+    NoteBorderColor #060606
+    BoxBorderColor #090909
+}
+skinparam noteBackgroundColor #ffffff
+skinparam noteFontColor #000000
+skinparam participantPadding 45
+
+participant "Authentication Server" as AS
+participant "Device" as D
+
+note over AS
+  Read from storage:
+  T<sub>Acc</sub>, {ID<sub>D</sub>, φ<sub>AS-D</sub>, c<sub>AS-D</sub>, m<sub>curr</sub>, SEL}
+  
+end note
+
+note over D
+  Read from storage:
+  y<sub>D</sub>, c<sub>D</sub>, m<sub>curr</sub>, SEL
+end note
+note over D
+  R<sub>D</sub> = BAPUF<sub>D</sub>(c<sub>D</sub>, SEL), m<sub>D</sub> = m<sub>curr</sub>
+  Generate timestamp ts<sub>1</sub>
+  Y<sub>D</sub><sup>H</sup> = H(y<sub>D</sub>)
+  Y<sub>AS-D</sub><sup>H</sup> = Y<sub>D</sub><sup>H</sup> ⊕ H(R<sub>D</sub> || m<sub>D</sub> || ID<sub>D</sub> || ts<sub>1</sub>)
+end note
+
+D -> AS : ID<sub>D</sub>, Y<sub>AS-D</sub><sup>H</sup>, ts<sub>1</sub>
+
+note over AS
+  Check ID<sub>D</sub> exists
+  Check freshness of ts<sub>1</sub>
+end note
+
+loop Limited attempts (2 times)
+
+  note over AS
+    m<sub>D</sub> = m<sub>curr</sub>
+    R<sub>AS-D</sub> = BAPUF<sub>AS</sub>(c<sub>AS-D</sub>, SEL)
+    R<sub>D</sub>' = φ<sub>AS-D</sub> ⊕ R<sub>AS-D</sub>
+    Y<sub>D</sub><sup>H'</sup> = Y<sub>AS-D</sub><sup>H</sup> ⊕ H(R<sub>D</sub>' || m<sub>D</sub> || ID<sub>D</sub> || ts<sub>1   </sub>)
+    T<sub>Acc<sup>new</sup></sub> = T<sub>Acc</sub> & Y<sub>D</sub><sup>H'</sup>
+  end note
+
+  alt T<sub>Acc<sup>new</sup></sub> == T<sub>Acc</sub>
+    note over AS
+      Authentication success → Go for Session Key Exchange
+    end note
+  else
+    note over AS
+      Attempt failed, retry
+    end note
+  end
+
+end
+
+@enduml

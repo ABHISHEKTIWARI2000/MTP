@@ -1,0 +1,2 @@
+../../../os/net/linkaddr.c:63:1:linkaddr_copy	0	static
+../../../os/net/linkaddr.c:69:1:linkaddr_cmp	8	static

@@ -1,0 +1,6 @@
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:218:13:NOROM_AONEventMcuWakeUpSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:267:17:NOROM_AONEventMcuWakeUpGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:318:13:NOROM_AONEventAuxWakeUpSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:366:17:NOROM_AONEventAuxWakeUpGet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:421:13:NOROM_AONEventMcuSet	0	static
+../../../arch/cpu/cc26x0-cc13x0/lib/cc26xxware/driverlib/aon_event.h:469:17:NOROM_AONEventMcuGet	0	static

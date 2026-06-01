@@ -1,0 +1,6 @@
+../../../os/net/linkaddr.h:124:20:linkaddr_set_node_addr	32	static
+../../../arch/platform/cooja/./platform.c:85:1:set_lladdr	48	static
+../../../arch/platform/cooja/./platform.c:103:1:platform_init_stage_one	16	static
+../../../arch/platform/cooja/./platform.c:110:1:platform_init_stage_two	16	static
+../../../arch/platform/cooja/./platform.c:117:1:platform_init_stage_three	16	static
+../../../arch/platform/cooja/./platform.c:124:1:platform_main_loop	16	static

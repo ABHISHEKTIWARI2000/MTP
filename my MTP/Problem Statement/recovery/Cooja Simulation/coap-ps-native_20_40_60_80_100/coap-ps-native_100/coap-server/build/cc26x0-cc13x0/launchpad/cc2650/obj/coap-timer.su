@@ -1,0 +1,7 @@
+../../../os/net/app-layer/coap/coap-timer.c:56:1:add_timer	40	static
+../../../os/net/app-layer/coap/coap-timer.c:92:1:coap_timer_stop	8	static
+../../../os/net/app-layer/coap/coap-timer.c:103:1:coap_timer_set	16	static
+../../../os/net/app-layer/coap/coap-timer.c:110:1:coap_timer_reset	4	static
+../../../os/net/app-layer/coap/coap-timer.c:117:1:coap_timer_time_to_next_expiration	8	static
+../../../os/net/app-layer/coap/coap-timer.c:137:1:coap_timer_run	24	static
+../../../os/net/app-layer/coap/coap-timer.c:176:1:coap_timer_init	4	static

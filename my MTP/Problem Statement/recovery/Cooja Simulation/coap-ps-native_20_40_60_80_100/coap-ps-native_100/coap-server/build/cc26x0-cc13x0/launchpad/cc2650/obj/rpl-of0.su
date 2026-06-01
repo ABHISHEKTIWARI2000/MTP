@@ -1,0 +1,8 @@
+../../../os/net/routing/rpl-lite/rpl-of0.c:88:1:reset	0	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:133:1:nbr_has_usable_link	0	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:183:1:update_metric_container	0	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:94:1:nbr_link_metric	8	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:113:1:nbr_path_cost	16	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:139:1:nbr_is_acceptable_parent	8	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:146:1:best_parent	16	static
+../../../os/net/routing/rpl-lite/rpl-of0.c:123:1:rank_via_nbr	24	static

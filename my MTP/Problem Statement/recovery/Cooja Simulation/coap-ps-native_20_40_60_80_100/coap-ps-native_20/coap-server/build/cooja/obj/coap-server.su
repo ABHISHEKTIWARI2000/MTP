@@ -1,0 +1,9 @@
+coap-server.c:109:13:discover_peer_to_authenticate_with	48	static
+coap-server.c:128:9:simulate_puf_response	48	static
+coap-server.c:138:6:generate_helper	16	static
+coap-server.c:144:9:regenerate_response	16	static
+coap-server.c:154:6:server_authtoken_handler	48	static
+coap-server.c:168:13:res_reg_handler	272	static
+coap-server.c:212:13:res_reg1_handler	400	static
+coap-server.c:276:13:res_auth_handler	432	static
+coap-server.c:475:1:process_thread_coap_server	128	static

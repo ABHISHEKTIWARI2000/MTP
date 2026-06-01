@@ -1,0 +1,48 @@
+@startuml
+title Enrollment Phase
+
+skinparam sequence {
+    ArrowColor #333333
+    ActorBorderColor #040404
+    ParticipantBorderColor #000000
+    ParticipantBackgroundColor #ffffff
+    NoteBackgroundColor #ffffff
+    NoteBorderColor #060606
+    BoxBorderColor #090909
+}
+skinparam noteBackgroundColor #ffffff
+skinparam noteFontColor #000000
+skinparam participantPadding 45
+
+
+participant "Authentication Server" as AS
+participant "Device" as D
+
+D -> AS : Registration Request, ID<sub>D</sub>
+
+note over AS
+  Check for existence of ID<sub>D</sub>
+  Generate challenge:c<sub>D</sub>,
+  Generate session-based random: m<sub>D</sub>, SEL
+  m<sub>curr</sub> = m<sub>D</sub>
+end note
+
+AS -> D : c<sub>D</sub>, m<sub>D</sub>, SEL
+
+note over D
+  R<sub>D</sub> = BAPUF<sub>D</sub>(c<sub>D</sub>, SEL), m<sub>curr</sub> = m<sub>D</sub>
+  Generate secret y<sub>D</sub>, challenge c<sub>AS-D</sub>
+  Store y<sub>D</sub>, c<sub>D</sub>, m<sub>D</sub>, m<sub>curr</sub>, SEL
+end note
+
+D -> AS : y<sub>D</sub>, R<sub>D</sub>, c<sub>AS-D</sub>
+
+note over AS
+  Y<sub>D</sub><sup>H</sup> = H(y<sub>D</sub>)
+  T<sub>Acc</sub> = T<sub>Acc</sub> & Y<sub>D</sub><sup>H</sup>
+  R<sub>AS-D</sub> = BAPUF<sub>AS</sub>(c<sub>AS-D</sub>, SEL)
+  φ<sub>AS-D</sub> = R<sub>AS-D</sub> ⊕ R<sub>D</sub>
+  Store T<sub>Acc</sub>, {ID<sub>D</sub>, φ<sub>AS-D</sub>, c<sub>AS-D</sub>, m<sub>D</sub>, m<sub>curr</sub>, SEL}
+end note
+
+@enduml

@@ -1,0 +1,9 @@
+../../../os/net/ipv6/tcpip.c:108:1:tcpip_output	16	static
+../../../os/net/ipv6/tcpip.c:258:1:udp_attach	0	static
+../../../os/net/ipv6/tcpip.c:264:1:udp_new	8	static
+../../../os/net/ipv6/tcpip.c:278:1:udp_broadcast_new	32	static
+../../../os/net/ipv6/tcpip.c:433:1:tcpip_input	8	static
+../../../os/net/ipv6/tcpip.c:619:1:tcpip_ipv6_output	56	static
+../../../os/net/ipv6/tcpip.c:798:1:process_thread_tcpip_process	16	static
+../../../os/net/ipv6/tcpip.c:739:1:tcpip_poll_udp	0	static
+../../../os/net/ipv6/tcpip.c:754:1:tcpip_uipcall	0	static

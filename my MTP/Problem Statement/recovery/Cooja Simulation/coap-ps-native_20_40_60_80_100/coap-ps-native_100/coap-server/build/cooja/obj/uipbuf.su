@@ -1,0 +1,16 @@
+../../../os/net/ipv6/uipbuf.c:44:1:uipbuf_clear	16	static
+../../../os/net/ipv6/uipbuf.c:53:1:uipbuf_add_ext_hdr	16	static
+../../../os/net/ipv6/uipbuf.c:65:1:uipbuf_set_len	16	static
+../../../os/net/ipv6/uipbuf.c:76:1:uipbuf_set_len_field	16	static
+../../../os/net/ipv6/uipbuf.c:83:1:uipbuf_get_len_field	16	static
+../../../os/net/ipv6/uipbuf.c:91:1:uipbuf_get_next_header	16	static
+../../../os/net/ipv6/uipbuf.c:147:1:uipbuf_get_last_header	64	static
+../../../os/net/ipv6/uipbuf.c:162:1:uipbuf_search_header	64	static
+../../../os/net/ipv6/uipbuf.c:186:1:uipbuf_get_attr	16	static
+../../../os/net/ipv6/uipbuf.c:195:1:uipbuf_set_attr	16	static
+../../../os/net/ipv6/uipbuf.c:205:1:uipbuf_set_default_attr	16	static
+../../../os/net/ipv6/uipbuf.c:215:1:uipbuf_clear_attr	16	static
+../../../os/net/ipv6/uipbuf.c:222:1:uipbuf_set_attr_flag	16	static
+../../../os/net/ipv6/uipbuf.c:229:1:uipbuf_clr_attr_flag	16	static
+../../../os/net/ipv6/uipbuf.c:235:1:uipbuf_is_attr_flag	16	static
+../../../os/net/ipv6/uipbuf.c:241:1:uipbuf_init	16	static

@@ -1,0 +1,4 @@
+../../../os/net/mac/mac-sequence.c:75:1:mac_sequence_init	16	static
+../../../os/net/mac/mac-sequence.c:81:1:mac_sequence_set_dsn	16	static
+../../../os/net/mac/mac-sequence.c:87:1:mac_sequence_is_duplicate	48	static
+../../../os/net/mac/mac-sequence.c:116:1:mac_sequence_register_seqno	48	static
